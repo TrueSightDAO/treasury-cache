@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T22:48:36.176Z",
+  "generated_at": "2026-11-28T22:49:30.142Z",
   "source": "treasury-cache-publisher",
-  "trigger": "cron",
+  "trigger": "manual",
   "schema_version": 5,
   "items": [
     {
