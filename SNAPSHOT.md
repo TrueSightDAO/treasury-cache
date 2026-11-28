@@ -5,7 +5,7 @@
 
 | | |
 |---|---|
-| Generated at | `2026-11-28T19:08:43.890Z` |
+| Generated at | `2026-11-28T19:09:13.205Z` |
 | Trigger | `manual` |
 | Schema version | `5` |
 | Item types | 115 |
