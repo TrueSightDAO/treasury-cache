@@ -5,8 +5,8 @@
 
 | | |
 |---|---|
-| Generated at | `2026-11-28T22:48:36.176Z` |
-| Trigger | `cron` |
+| Generated at | `2026-11-28T22:49:30.142Z` |
+| Trigger | `manual` |
 | Schema version | `5` |
 | Item types | 115 |
 | Total units | 19512.09276776174 |
