@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T01:00:49.259Z",
+  "generated_at": "2026-11-29T01:01:12.948Z",
   "source": "treasury-cache-publisher",
-  "trigger": "sales_update_main",
+  "trigger": "process_sales",
   "schema_version": 5,
   "items": [
     {
@@ -12,10 +12,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 6996.96103349569,
-      "total_value_usd": 6996.96,
+      "total_quantity": 7006.96103349569,
+      "total_value_usd": 7006.96,
       "ledgers": {
-        "Main Ledger": 1830.8296972145333,
+        "Main Ledger": 1840.8296972145333,
         "AGL6": 1352.5853362811577,
         "AGL8": 68.00000000000003,
         "AGL13": 73.6,
@@ -135,10 +135,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 383,
-      "total_value_usd": -574.5,
+      "total_quantity": 384,
+      "total_value_usd": -576,
       "ledgers": {
-        "Main Ledger": 383
+        "Main Ledger": 384
       }
     },
     {
@@ -2058,10 +2058,10 @@
         },
         {
           "currency": "USD",
-          "amount": 1529.0096972145334,
+          "amount": 1539.0096972145334,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 1529.0096972145334
+          "total_value_usd": 1539.0096972145334
         },
         {
           "currency": "USD - provisions for voting rights cash out",
@@ -10922,12 +10922,6 @@
           "ledger_shortcut": "https://agroverse.shop/shipments/agl4"
         },
         {
-          "qr_code": "PLEDGE_20261129_7192c9be",
-          "status": "MINTED",
-          "currency": "SunMint Tree Planting Pledge - QR Code",
-          "ledger_shortcut": "https://agroverse.shop/agl4"
-        },
-        {
           "qr_code": "PLEDGE_20261129_31a2134a",
           "status": "MINTED",
           "currency": "SunMint Tree Planting Pledge - QR Code",
@@ -10960,10 +10954,10 @@
         },
         {
           "currency": "Cacao Tree To Be Planted",
-          "amount": 382,
+          "amount": 383,
           "ledger": "Main Ledger",
           "unit_cost_usd": -1.5,
-          "total_value_usd": -573
+          "total_value_usd": -574.5
         }
       ],
       "qr_codes": []
@@ -11368,10 +11362,10 @@
   ],
   "totals": {
     "item_types": 115,
-    "total_units": 19523.09276776174,
-    "total_value_usd": 37409.33,
+    "total_units": 19534.09276776174,
+    "total_value_usd": 37417.83,
     "ledgers_processed": 16,
     "managers_count": 45,
-    "qr_codes_assigned": 1317
+    "qr_codes_assigned": 1316
   }
 }
