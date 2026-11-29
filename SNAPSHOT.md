@@ -5,15 +5,15 @@
 
 | | |
 |---|---|
-| Generated at | `2026-11-29T00:56:11.188Z` |
-| Trigger | `manual` |
+| Generated at | `2026-11-29T00:58:38.432Z` |
+| Trigger | `process_sales` |
 | Schema version | `5` |
 | Item types | 115 |
 | Total units | 19512.09276776174 |
 | Total value USD | $37400.83 |
 | Ledgers processed | 16 |
 | Managers | 45 |
-| QR codes assigned | 1321 |
+| QR codes assigned | 1320 |
 
 ## Items (115, sorted by total quantity)
 
@@ -133,7 +133,7 @@
 | Winnowing and Cracking Machine from Rusty | — | — | 1 | $400.00 | $400.00 | Main Ledger: 1 |
 | Cacao Almonds KG - Organic | — | — | 0.6535149999999996 | $100.89 | $65.93 | Main Ledger: 0.6535149999999996 |
 | Caramelized Cacao Beans (KG) + CP340993299BR San Francisco AGL10 | — | — | 0.17 | $36.75 | $6.25 | AGL10: 0.17 |
-| ETH | — | — | 4.751602757091522e-14 | $1640.10 | $0.00 | Main Ledger: 4.751602757091522e-14 |
+| ETH | — | — | 4.751602757091522e-14 | $1640.37 | $0.00 | Main Ledger: 4.751602757091522e-14 |
 
 ## Per-ledger totals
 
@@ -192,7 +192,7 @@
 | Secrets of the Garden - Kirstin | 5 | 10 | 6 |
 | Shannon Barlow - Ponderosa | 2 | 6 | — |
 | Shuar Design Boutique | 3 | 37 | 29 |
-| Sophia Truesight | 1 | 5 | 117 |
+| Sophia Truesight | 1 | 5 | 116 |
 | SunMint Tree Planting Contract - agl4 | 2 | 384 | — |
 | Tess Walkowski | 2 | 13 | 9 |
 | The Enchanted Forest Boutique - Chris and Monique | 1 | 10 | — |
