@@ -5,21 +5,21 @@
 
 | | |
 |---|---|
-| Generated at | `2026-11-29T00:59:27.095Z` |
-| Trigger | `manual` |
+| Generated at | `2026-11-29T01:00:21.805Z` |
+| Trigger | `process_sales` |
 | Schema version | `5` |
 | Item types | 115 |
-| Total units | 19512.09276776174 |
-| Total value USD | $37400.83 |
+| Total units | 19523.09276776174 |
+| Total value USD | $37409.33 |
 | Ledgers processed | 16 |
 | Managers | 45 |
-| QR codes assigned | 1320 |
+| QR codes assigned | 1319 |
 
 ## Items (115, sorted by total quantity)
 
 | Currency | Inventory type | Unit format | Units | Unit cost USD | Total value USD | Ledgers |
 |---|---|---|---:|---:|---:|---|
-| USD | — | — | 6986.96103349569 | $1.00 | $6986.96 | AGL10: 347.83, AGL13: 73.6, AGL14: 764.5, AGL15: 2450.4959999999996, AGL6: 1352.5853362811577, AGL8: 68.00000000000003, BEC: 93.12, Main Ledger: 1820.8296972145333, SEF1: 16 |
+| USD | — | — | 6996.96103349569 | $1.00 | $6996.96 | AGL10: 347.83, AGL13: 73.6, AGL14: 764.5, AGL15: 2450.4959999999996, AGL6: 1352.5853362811577, AGL8: 68.00000000000003, BEC: 93.12, Main Ledger: 1830.8296972145333, SEF1: 16 |
 | Cacao Nibs Kraft Pouch - V2 | Packaging Material | Bulk | 2364 | $0.70 | $1662.65 | Main Ledger: 2364 |
 | AGL13 equity holdings | — | — | 2221.5297592375 | $1.00 | $2221.53 | AGL15: 2214.61, Main Ledger: 6.919759237499999 |
 | RMB (CNY, ¥) | — | — | 1000 | $0.15 | $150.00 | Main Ledger: 1000 |
@@ -27,7 +27,7 @@
 | Cacao Nibs Kraft Pouch - 20250219006 | Packaging Material | Bulk | 530 | $0.68 | $357.99 | Main Ledger: 530 |
 | Brazilian Reis | — | — | 456.8999999999983 | $0.23 | $106.14 | AGL8: 236.89999999999827, Main Ledger: 220 |
 | Caramelized Cacao Kraft Pouch - Alibaba:269035810001023771 | Packaging Material | Bulk | 427 | $0.74 | $313.97 | AGL10: 1, Main Ledger: 426 |
-| Cacao Tree To Be Planted | — | — | 382 | $-1.50 | $-573.00 | Main Ledger: 382 |
+| Cacao Tree To Be Planted | — | — | 383 | $-1.50 | $-574.50 | Main Ledger: 383 |
 | Ceremonial Cacao Kraft Pouch - Alibaba:269035810001023771 | Packaging Material | Bulk | 365 | $0.74 | $268.38 | Main Ledger: 365 |
 | Cacao Tree Planted - Unassigned | — | — | 324 | — | — | Main Ledger: 324 |
 | NovaGaia Tree Planting Pledge - QR Code | — | — | 297 | $7.00 | $2079.00 | SEF1: 297 |
@@ -147,7 +147,7 @@
 | AGL6 | 3 | 1369.5853362811577 |
 | AGL8 | 7 | 753.9153227979982 |
 | BEC | 1 | 93.12 |
-| Main Ledger | 97 | 10691.702108682597 |
+| Main Ledger | 97 | 10702.702108682597 |
 | PP1 | 1 | 10 |
 | SEF1 | 2 | 313 |
 
@@ -163,7 +163,7 @@
 | Edge and Node | 4 | 31 | — |
 | Elinor Janelle | 1 | 1 | 4 |
 | Elora - Eugene Oregon | 2 | 9 | — |
-| Gary Teh | 34 | 8499.45903677875 | 323 |
+| Gary Teh | 34 | 8509.45903677875 | 323 |
 | Gergana - The Way Home Shop | 1 | 5 | 5 |
 | Go Ask Alice - Niccolina Ammerman | 2 | 14 | 14 |
 | HackerDojo | 1 | 5 | 5 |
@@ -192,8 +192,8 @@
 | Secrets of the Garden - Kirstin | 5 | 10 | 6 |
 | Shannon Barlow - Ponderosa | 2 | 6 | — |
 | Shuar Design Boutique | 3 | 37 | 29 |
-| Sophia Truesight | 1 | 5 | 116 |
-| SunMint Tree Planting Contract - agl4 | 2 | 384 | — |
+| Sophia Truesight | 1 | 5 | 115 |
+| SunMint Tree Planting Contract - agl4 | 2 | 385 | — |
 | Tess Walkowski | 2 | 13 | 9 |
 | The Enchanted Forest Boutique - Chris and Monique | 1 | 10 | — |
 | The Whole Body Repair Clinic - Andrea / Leesa | 2 | 6 | 5 |
