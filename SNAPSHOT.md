@@ -5,7 +5,7 @@
 
 | | |
 |---|---|
-| Generated at | `2026-11-29T01:01:12.948Z` |
+| Generated at | `2026-11-29T01:02:08.335Z` |
 | Trigger | `process_sales` |
 | Schema version | `5` |
 | Item types | 115 |
@@ -13,7 +13,7 @@
 | Total value USD | $37417.83 |
 | Ledgers processed | 16 |
 | Managers | 45 |
-| QR codes assigned | 1316 |
+| QR codes assigned | 1313 |
 
 ## Items (115, sorted by total quantity)
 
@@ -192,7 +192,7 @@
 | Secrets of the Garden - Kirstin | 5 | 10 | 6 |
 | Shannon Barlow - Ponderosa | 2 | 6 | — |
 | Shuar Design Boutique | 3 | 37 | 29 |
-| Sophia Truesight | 1 | 5 | 112 |
+| Sophia Truesight | 1 | 5 | 109 |
 | SunMint Tree Planting Contract - agl4 | 2 | 386 | — |
 | Tess Walkowski | 2 | 13 | 9 |
 | The Enchanted Forest Boutique - Chris and Monique | 1 | 10 | — |
