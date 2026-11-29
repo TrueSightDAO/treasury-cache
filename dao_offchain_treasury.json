@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T00:56:11.188Z",
+  "generated_at": "2026-11-29T00:58:38.432Z",
   "source": "treasury-cache-publisher",
-  "trigger": "manual",
+  "trigger": "process_sales",
   "schema_version": 5,
   "items": [
     {
@@ -1614,7 +1614,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1640.0994,
+      "unit_cost_usd": 1640.3713,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2025,8 +2025,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1640.0994,
-          "total_value_usd": 7.793100830944152e-11
+          "unit_cost_usd": 1640.3713,
+          "total_value_usd": 7.794392791733804e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -10922,12 +10922,6 @@
           "ledger_shortcut": "https://agroverse.shop/shipments/agl4"
         },
         {
-          "qr_code": "PLEDGE_20261129_948f9c32",
-          "status": "MINTED",
-          "currency": "SunMint Tree Planting Pledge - QR Code",
-          "ledger_shortcut": "https://agroverse.shop/agl4"
-        },
-        {
           "qr_code": "PLEDGE_20261129_fa911c47",
           "status": "MINTED",
           "currency": "SunMint Tree Planting Pledge - QR Code",
@@ -11396,6 +11390,6 @@
     "total_value_usd": 37400.83,
     "ledgers_processed": 16,
     "managers_count": 45,
-    "qr_codes_assigned": 1321
+    "qr_codes_assigned": 1320
   }
 }
