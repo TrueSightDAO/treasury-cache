@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T13:09:19.971Z",
+  "generated_at": "2026-11-29T13:18:47.223Z",
   "source": "treasury-cache-publisher",
-  "trigger": "expense_processing",
+  "trigger": "manual",
   "schema_version": 5,
   "items": [
     {
@@ -12,10 +12,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7076.898417485309,
-      "total_value_usd": 7076.9,
+      "total_quantity": 7069.308417485309,
+      "total_value_usd": 7069.31,
       "ledgers": {
-        "Main Ledger": 1910.7670812041529,
+        "Main Ledger": 1903.177081204153,
         "AGL6": 1352.5853362811577,
         "AGL8": 68.00000000000003,
         "AGL13": 73.6,
@@ -279,6 +279,20 @@
       "total_value_usd": 1367.28,
       "ledgers": {
         "Main Ledger": 129
+      }
+    },
+    {
+      "currency": "Joyberg kraft cash envelope 6.5x3.2in (per piece, Amazon 111-8856757-9215427)",
+      "unit_weight_g": null,
+      "unit_cost_usd": 0.06325,
+      "inventory_type": null,
+      "unit_format": null,
+      "gtin": null,
+      "hs_code": null,
+      "total_quantity": 120,
+      "total_value_usd": 7.59,
+      "ledgers": {
+        "Main Ledger": 120
       }
     },
     {
@@ -1614,7 +1628,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1633.2230000000002,
+      "unit_cost_usd": 1632.3332,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2025,8 +2039,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1633.2230000000002,
-          "total_value_usd": 7.760426909745287e-11
+          "unit_cost_usd": 1632.3332,
+          "total_value_usd": 7.756198933612027e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -2058,10 +2072,10 @@
         },
         {
           "currency": "USD",
-          "amount": 1608.947081204153,
+          "amount": 1601.357081204153,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 1608.947081204153
+          "total_value_usd": 1601.357081204153
         },
         {
           "currency": "USD - provisions for voting rights cash out",
@@ -4763,6 +4777,13 @@
           "ledger": "Main Ledger",
           "unit_cost_usd": 0.0705,
           "total_value_usd": 6.2745
+        },
+        {
+          "currency": "Joyberg kraft cash envelope 6.5x3.2in (per piece, Amazon 111-8856757-9215427)",
+          "amount": 120,
+          "ledger": "Main Ledger",
+          "unit_cost_usd": 0.06325,
+          "total_value_usd": 7.59
         },
         {
           "currency": "Label Maker",
@@ -11337,8 +11358,8 @@
     }
   ],
   "totals": {
-    "item_types": 115,
-    "total_units": 19610.092767761744,
+    "item_types": 116,
+    "total_units": 19722.502767761744,
     "total_value_usd": 37474.63,
     "ledgers_processed": 16,
     "managers_count": 45,
