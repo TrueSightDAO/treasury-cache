@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T20:42:04.459Z",
+  "generated_at": "2026-11-30T20:48:39.112Z",
   "source": "treasury-cache-publisher",
-  "trigger": "movement",
+  "trigger": "cron",
   "schema_version": 5,
   "items": [
     {
@@ -730,6 +730,20 @@
       }
     },
     {
+      "currency": "Agroverse 81% Cacao Chocolate Bar 50g",
+      "unit_weight_g": null,
+      "unit_cost_usd": null,
+      "inventory_type": null,
+      "unit_format": null,
+      "gtin": null,
+      "hs_code": null,
+      "total_quantity": 12,
+      "total_value_usd": null,
+      "ledgers": {
+        "Main Ledger": 12
+      }
+    },
+    {
       "currency": "Ceremonial Cacao Kraft Pouch - Alibaba:269035810001023771 + 8 Ounce Package Kraft Pouch CP340992735BR | Kirsten 20260121",
       "unit_weight_g": 200,
       "unit_cost_usd": 8.493799803617641,
@@ -753,20 +767,6 @@
       "hs_code": null,
       "total_quantity": 10,
       "total_value_usd": 88.79,
-      "ledgers": {
-        "Main Ledger": 10
-      }
-    },
-    {
-      "currency": "Agroverse 81% Cacao Chocolate Bar 50g",
-      "unit_weight_g": null,
-      "unit_cost_usd": null,
-      "inventory_type": null,
-      "unit_format": null,
-      "gtin": null,
-      "hs_code": null,
-      "total_quantity": 10,
-      "total_value_usd": null,
       "ledgers": {
         "Main Ledger": 10
       }
@@ -1642,7 +1642,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1623.53,
+      "unit_cost_usd": 1629.3870000000002,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2053,8 +2053,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1623.53,
-          "total_value_usd": 7.714369624220799e-11
+          "unit_cost_usd": 1629.3870000000002,
+          "total_value_usd": 7.742199761569085e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -5379,7 +5379,7 @@
       "items": [
         {
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g",
-          "amount": 10,
+          "amount": 12,
           "ledger": "Main Ledger"
         }
       ],
@@ -11409,7 +11409,7 @@
   ],
   "totals": {
     "item_types": 117,
-    "total_units": 19752.502767761744,
+    "total_units": 19754.502767761744,
     "total_value_usd": 37494.63,
     "ledgers_processed": 16,
     "managers_count": 46,
