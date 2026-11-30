@@ -5,8 +5,8 @@
 
 | | |
 |---|---|
-| Generated at | `2026-11-30T20:41:36.855Z` |
-| Trigger | `manual` |
+| Generated at | `2026-11-30T20:42:04.459Z` |
+| Trigger | `movement` |
 | Schema version | `5` |
 | Item types | 117 |
 | Total units | 19752.502767761744 |
