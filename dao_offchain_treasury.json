@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T19:12:05.394Z",
+  "generated_at": "2026-11-30T19:15:51.870Z",
   "source": "treasury-cache-publisher",
-  "trigger": "movement",
+  "trigger": "manual",
   "schema_version": 5,
   "items": [
     {
@@ -753,6 +753,20 @@
       "hs_code": null,
       "total_quantity": 10,
       "total_value_usd": 88.79,
+      "ledgers": {
+        "Main Ledger": 10
+      }
+    },
+    {
+      "currency": "Agroverse 81% Cacao Chocolate Bar 50g",
+      "unit_weight_g": null,
+      "unit_cost_usd": null,
+      "inventory_type": null,
+      "unit_format": null,
+      "gtin": null,
+      "hs_code": null,
+      "total_quantity": 10,
+      "total_value_usd": null,
       "ledgers": {
         "Main Ledger": 10
       }
@@ -1628,7 +1642,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1628.0402000000001,
+      "unit_cost_usd": 1627.2924,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2039,8 +2053,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1628.0402000000001,
-          "total_value_usd": 7.735800302975834e-11
+          "unit_cost_usd": 1627.2924,
+          "total_value_usd": 7.73224705443408e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -5358,6 +5372,18 @@
           "ledger_shortcut": "https://agroverse.shop/agl4"
         }
       ]
+    },
+    {
+      "manager_name": "Linda Ford",
+      "manager_key": "Linda%20Ford",
+      "items": [
+        {
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g",
+          "amount": 10,
+          "ledger": "Main Ledger"
+        }
+      ],
+      "qr_codes": []
     },
     {
       "manager_name": "Lumin Earth Apothecary - Summer and Sierra",
@@ -11382,11 +11408,11 @@
     }
   ],
   "totals": {
-    "item_types": 116,
-    "total_units": 19742.502767761744,
+    "item_types": 117,
+    "total_units": 19752.502767761744,
     "total_value_usd": 37494.63,
     "ledgers_processed": 16,
-    "managers_count": 45,
+    "managers_count": 46,
     "qr_codes_assigned": 1316
   }
 }
