@@ -5,12 +5,12 @@
 
 | | |
 |---|---|
-| Generated at | `2026-11-30T22:46:50.898Z` |
+| Generated at | `2026-11-30T22:47:10.962Z` |
 | Trigger | `expense_processing` |
 | Schema version | `5` |
 | Item types | 117 |
-| Total units | 19756.502767761744 |
-| Total value USD | $37494.63 |
+| Total units | 19711.662767761743 |
+| Total value USD | $37449.79 |
 | Ledgers processed | 16 |
 | Managers | 46 |
 | QR codes assigned | 1316 |
@@ -19,7 +19,7 @@
 
 | Currency | Inventory type | Unit format | Units | Unit cost USD | Total value USD | Ledgers |
 |---|---|---|---:|---:|---:|---|
-| USD | — | — | 7089.246029526347 | $1.00 | $7089.25 | AGL10: 347.83, AGL13: 73.6, AGL14: 764.5, AGL15: 2450.4959999999996, AGL6: 1352.5853362811577, AGL8: 68.00000000000003, BEC: 93.12, Main Ledger: 1923.11469324519, SEF1: 16 |
+| USD | — | — | 7044.406029526347 | $1.00 | $7044.41 | AGL10: 347.83, AGL13: 73.6, AGL14: 764.5, AGL15: 2405.6559999999995, AGL6: 1352.5853362811577, AGL8: 68.00000000000003, BEC: 93.12, Main Ledger: 1923.11469324519, SEF1: 16 |
 | Cacao Nibs Kraft Pouch - V2 | Packaging Material | Bulk | 2364 | $0.70 | $1662.65 | Main Ledger: 2364 |
 | AGL13 equity holdings | — | — | 2221.5297592375 | $1.00 | $2221.53 | AGL15: 2214.61, Main Ledger: 6.919759237499999 |
 | RMB (CNY, ¥) | — | — | 1000 | $0.15 | $150.00 | Main Ledger: 1000 |
@@ -144,7 +144,7 @@
 | AGL10 | 4 | 354 |
 | AGL13 | 6 | 226.1 |
 | AGL14 | 1 | 764.5 |
-| AGL15 | 3 | 4828.17 |
+| AGL15 | 3 | 4783.33 |
 | AGL16 | 1 | 108 |
 | AGL6 | 3 | 1369.5853362811577 |
 | AGL8 | 7 | 753.9153227979982 |
@@ -165,7 +165,7 @@
 | Edge and Node | 4 | 31 | — |
 | Elinor Janelle | 1 | 1 | 4 |
 | Elora - Eugene Oregon | 2 | 9 | — |
-| Gary Teh | 34 | 8580.869036778748 | 326 |
+| Gary Teh | 34 | 8536.029036778747 | 326 |
 | Gergana - The Way Home Shop | 1 | 5 | 5 |
 | Go Ask Alice - Niccolina Ammerman | 2 | 14 | 14 |
 | HackerDojo | 1 | 5 | 5 |
