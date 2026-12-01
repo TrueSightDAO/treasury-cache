@@ -5,7 +5,7 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-01T20:46:45.740Z` |
+| Generated at | `2026-12-01T20:47:28.231Z` |
 | Trigger | `process_sales` |
 | Schema version | `5` |
 | Item types | 117 |
@@ -13,7 +13,7 @@
 | Total value USD | $37449.78 |
 | Ledgers processed | 16 |
 | Managers | 46 |
-| QR codes assigned | 1315 |
+| QR codes assigned | 1314 |
 
 ## Items (117, sorted by total quantity)
 
@@ -135,7 +135,7 @@
 | Winnowing and Cracking Machine from Rusty | — | — | 1 | $400.00 | $400.00 | Main Ledger: 1 |
 | Cacao Almonds KG - Organic | — | — | 0.6535149999999996 | $100.89 | $65.93 | Main Ledger: 0.6535149999999996 |
 | Caramelized Cacao Beans (KG) + CP340993299BR San Francisco AGL10 | — | — | 0.17 | $36.75 | $6.25 | AGL10: 0.17 |
-| ETH | — | — | 4.751602757091522e-14 | $1684.10 | $0.00 | Main Ledger: 4.751602757091522e-14 |
+| ETH | — | — | 4.751602757091522e-14 | $1684.36 | $0.00 | Main Ledger: 4.751602757091522e-14 |
 
 ## Per-ledger totals
 
@@ -165,7 +165,7 @@
 | Edge and Node | 4 | 31 | — |
 | Elinor Janelle | 1 | 1 | 4 |
 | Elora - Eugene Oregon | 2 | 9 | — |
-| Gary Teh | 34 | 8536.02903677875 | 325 |
+| Gary Teh | 34 | 8536.02903677875 | 324 |
 | Gergana - The Way Home Shop | 1 | 5 | 5 |
 | Go Ask Alice - Niccolina Ammerman | 2 | 14 | 14 |
 | HackerDojo | 1 | 5 | 5 |
