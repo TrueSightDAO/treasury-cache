@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T20:46:45.740Z",
+  "generated_at": "2026-12-01T20:47:28.231Z",
   "source": "treasury-cache-publisher",
   "trigger": "process_sales",
   "schema_version": 5,
@@ -1642,7 +1642,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1684.0981000000002,
+      "unit_cost_usd": 1684.3606,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2053,8 +2053,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1684.0981000000002,
-          "total_value_usd": 8.002165175172595e-11
+          "unit_cost_usd": 1684.3606,
+          "total_value_usd": 8.00341247089633e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -4012,12 +4012,6 @@
         },
         {
           "qr_code": "2024_20261027_32",
-          "status": "MINTED",
-          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
-          "ledger_shortcut": "https://agroverse.shop/shipments/agl4"
-        },
-        {
-          "qr_code": "2024_20261027_33",
           "status": "MINTED",
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
           "ledger_shortcut": "https://agroverse.shop/shipments/agl4"
@@ -11407,6 +11401,6 @@
     "total_value_usd": 37449.78,
     "ledgers_processed": 16,
     "managers_count": 46,
-    "qr_codes_assigned": 1315
+    "qr_codes_assigned": 1314
   }
 }
