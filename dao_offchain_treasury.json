@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T20:44:40.151Z",
+  "generated_at": "2026-12-01T20:46:45.740Z",
   "source": "treasury-cache-publisher",
   "trigger": "process_sales",
   "schema_version": 5,
@@ -1642,7 +1642,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1683.3700000000001,
+      "unit_cost_usd": 1684.0981000000002,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2053,8 +2053,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1683.3700000000001,
-          "total_value_usd": 7.998705533205156e-11
+          "unit_cost_usd": 1684.0981000000002,
+          "total_value_usd": 8.002165175172595e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -3670,12 +3670,6 @@
         },
         {
           "qr_code": "2025_20261025_6",
-          "status": "MINTED",
-          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
-          "ledger_shortcut": "https://agroverse.shop/shipments/agl13/index.html"
-        },
-        {
-          "qr_code": "2025_20261025_8",
           "status": "MINTED",
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
           "ledger_shortcut": "https://agroverse.shop/shipments/agl13/index.html"
@@ -11413,6 +11407,6 @@
     "total_value_usd": 37449.78,
     "ledgers_processed": 16,
     "managers_count": 46,
-    "qr_codes_assigned": 1316
+    "qr_codes_assigned": 1315
   }
 }
