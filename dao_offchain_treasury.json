@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-01T20:30:51.653Z",
+  "generated_at": "2026-12-01T20:44:40.151Z",
   "source": "treasury-cache-publisher",
-  "trigger": "manual",
+  "trigger": "process_sales",
   "schema_version": 5,
   "items": [
     {
@@ -1642,7 +1642,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1685.505,
+      "unit_cost_usd": 1683.3700000000001,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2053,8 +2053,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1685.505,
-          "total_value_usd": 8.008850205091547e-11
+          "unit_cost_usd": 1683.3700000000001,
+          "total_value_usd": 7.998705533205156e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -5204,6 +5204,12 @@
           "ledger_shortcut": "https://agroverse.shop/agl8"
         },
         {
+          "qr_code": "2024PAULO_20251036",
+          "status": "MINTED",
+          "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Paulo 2024 | Santos 018-2025 016-2025 || Ilheus - AGL8 + 047-3175-3223 - San Francisco",
+          "ledger_shortcut": "https://agroverse.shop/agl8"
+        },
+        {
           "qr_code": "2024OSCAR_20251011_3",
           "status": "MINTED",
           "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 + Cacao Mass Bar CP340993299BR  San Francisco",
@@ -6218,12 +6224,6 @@
           "status": "MINTED",
           "currency": "8 Ounce Package Kraft Pouch - Ilheus, Brazil 2024",
           "ledger_shortcut": "https://agroverse.shop/agl4"
-        },
-        {
-          "qr_code": "2024PAULO_20251036",
-          "status": "MINTED",
-          "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Paulo 2024 | Santos 018-2025 016-2025 || Ilheus - AGL8",
-          "ledger_shortcut": "https://agroverse.shop/agl8"
         },
         {
           "qr_code": "2024PAULO_20251037",
