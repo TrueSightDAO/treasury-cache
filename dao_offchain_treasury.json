@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-01T22:17:02.042Z",
+  "generated_at": "2026-12-01T22:44:32.878Z",
   "source": "treasury-cache-publisher",
-  "trigger": "sales_update_agl",
+  "trigger": "process_sales",
   "schema_version": 5,
   "items": [
     {
@@ -12,12 +12,12 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7052.803641567384,
-      "total_value_usd": 7052.8,
+      "total_quantity": 7077.993641567385,
+      "total_value_usd": 7077.99,
       "ledgers": {
         "Main Ledger": 1931.512305286227,
         "AGL6": 1352.5853362811577,
-        "AGL8": 68.00000000000003,
+        "AGL8": 93.19000000000003,
         "AGL13": 73.6,
         "AGL10": 347.83,
         "AGL14": 764.5,
@@ -247,10 +247,10 @@
       "unit_format": "Retail Ready",
       "gtin": null,
       "hs_code": "1803.1",
-      "total_quantity": 170,
-      "total_value_usd": 2355.96,
+      "total_quantity": 169,
+      "total_value_usd": 2342.1,
       "ledgers": {
-        "AGL8": 170
+        "AGL8": 169
       }
     },
     {
@@ -1642,7 +1642,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1675.8904,
+      "unit_cost_usd": 1659.3804,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -1937,10 +1937,10 @@
         },
         {
           "currency": "[AGL8] USD",
-          "amount": 2.842170943040401e-14,
+          "amount": 25.19000000000003,
           "ledger": "AGL8",
           "unit_cost_usd": 1,
-          "total_value_usd": 0
+          "total_value_usd": 25.19
         },
         {
           "currency": "[BEC] USD",
@@ -2053,8 +2053,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1675.8904,
-          "total_value_usd": 7.963165445223214e-11
+          "unit_cost_usd": 1659.3804,
+          "total_value_usd": 7.884716483703632e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -4616,14 +4616,14 @@
         },
         {
           "currency": "[AGL8] Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Paulo 2024 | Santos 018-2025 016-2025 || Ilheus - AGL8 + 047-3175-3223 - San Francisco",
-          "amount": 170,
+          "amount": 169,
           "ledger": "AGL8",
           "unit_weight_g": 200,
           "inventory_type": "Cacao Mass",
           "unit_format": "Retail Ready",
           "hs_code": "1803.1",
           "unit_cost_usd": 13.85857,
-          "total_value_usd": 2355.96
+          "total_value_usd": 2342.1
         },
         {
           "currency": "8 Ounce Package Kraft Pouch  CP340992735BR",
@@ -11391,8 +11391,8 @@
   ],
   "totals": {
     "item_types": 117,
-    "total_units": 19720.122767761743,
-    "total_value_usd": 37454.03,
+    "total_units": 19744.31276776174,
+    "total_value_usd": 37465.36,
     "ledgers_processed": 16,
     "managers_count": 46,
     "qr_codes_assigned": 1313
