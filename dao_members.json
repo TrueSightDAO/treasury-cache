@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T03:25:09.178Z",
+  "generated_at": "2026-12-02T03:25:03.641Z",
   "schema_version": 3,
   "source": "dao_members_cache_publisher",
   "trigger": "cron",
@@ -11,10 +11,10 @@
     "sentinels": 7
   },
   "dao_totals": {
-    "voting_rights_circulated": 2501791.0719001554,
-    "total_assets": 13812.53441,
+    "voting_rights_circulated": 2502899.252149198,
+    "total_assets": 13808.32541,
     "asset_per_circulated_voting_right": 0.00552,
-    "usd_provisions_for_cash_out": 59.78752
+    "usd_provisions_for_cash_out": 59.8499
   },
   "unjoined_governor_names": [],
   "contributors": [
@@ -25,7 +25,7 @@
         "member"
       ],
       "voting_rights": 10,
-      "total_voting_power_pct": "0.000003997136336570591",
+      "total_voting_power_pct": "0.00000399536656995409",
       "public_keys": []
     },
     {
@@ -35,7 +35,7 @@
         "member"
       ],
       "voting_rights": 100,
-      "total_voting_power_pct": "0.00003997136336570591",
+      "total_voting_power_pct": "0.000039953665699540904",
       "public_keys": []
     },
     {
@@ -45,7 +45,7 @@
         "member"
       ],
       "voting_rights": 10,
-      "total_voting_power_pct": "0.000003997136336570591",
+      "total_voting_power_pct": "0.00000399536656995409",
       "public_keys": []
     },
     {
@@ -55,7 +55,7 @@
         "member"
       ],
       "voting_rights": -3.329999999999984,
-      "total_voting_power_pct": "-0.0000013310464000780005",
+      "total_voting_power_pct": "-0.0000013304570677947058",
       "public_keys": []
     },
     {
@@ -65,7 +65,7 @@
         "member"
       ],
       "voting_rights": 100,
-      "total_voting_power_pct": "0.00003997136336570591",
+      "total_voting_power_pct": "0.000039953665699540904",
       "public_keys": []
     },
     {
@@ -75,7 +75,7 @@
         "member"
       ],
       "voting_rights": 750,
-      "total_voting_power_pct": "0.00029978522524279436",
+      "total_voting_power_pct": "0.0002996524927465568",
       "public_keys": []
     },
     {
@@ -85,7 +85,7 @@
         "member"
       ],
       "voting_rights": 250,
-      "total_voting_power_pct": "0.00009992840841426478",
+      "total_voting_power_pct": "0.00009988416424885227",
       "public_keys": []
     },
     {
@@ -95,7 +95,7 @@
         "member"
       ],
       "voting_rights": 8.33,
-      "total_voting_power_pct": "0.0000033296145683633028",
+      "total_voting_power_pct": "0.0000033281403527717573",
       "public_keys": []
     },
     {
@@ -105,7 +105,7 @@
         "member"
       ],
       "voting_rights": -8.329999999999927,
-      "total_voting_power_pct": "-0.0000033296145683632736",
+      "total_voting_power_pct": "-0.000003328140352771728",
       "public_keys": []
     },
     {
@@ -115,7 +115,7 @@
         "member"
       ],
       "voting_rights": 7050,
-      "total_voting_power_pct": "0.002817981117282267",
+      "total_voting_power_pct": "0.002816733431817634",
       "public_keys": []
     },
     {
@@ -135,7 +135,7 @@
         "member"
       ],
       "voting_rights": 375,
-      "total_voting_power_pct": "0.00014989261262139718",
+      "total_voting_power_pct": "0.0001498262463732784",
       "public_keys": []
     },
     {
@@ -145,7 +145,7 @@
         "member"
       ],
       "voting_rights": 10,
-      "total_voting_power_pct": "0.000003997136336570591",
+      "total_voting_power_pct": "0.00000399536656995409",
       "public_keys": []
     },
     {
@@ -155,7 +155,7 @@
         "member"
       ],
       "voting_rights": 14850,
-      "total_voting_power_pct": "0.005935747459807328",
+      "total_voting_power_pct": "0.005933119356381824",
       "public_keys": []
     },
     {
@@ -165,7 +165,7 @@
         "member"
       ],
       "voting_rights": 8.33,
-      "total_voting_power_pct": "0.0000033296145683633028",
+      "total_voting_power_pct": "0.0000033281403527717573",
       "public_keys": []
     },
     {
@@ -185,7 +185,7 @@
         "member"
       ],
       "voting_rights": 303.33,
-      "total_voting_power_pct": "0.00012124513649719574",
+      "total_voting_power_pct": "0.00012119145416641742",
       "public_keys": []
     },
     {
@@ -195,7 +195,7 @@
         "member"
       ],
       "voting_rights": 218.31999999999996,
-      "total_voting_power_pct": "0.00008726548050000914",
+      "total_voting_power_pct": "0.00008722684295523768",
       "public_keys": []
     },
     {
@@ -205,7 +205,7 @@
         "member"
       ],
       "voting_rights": 200,
-      "total_voting_power_pct": "0.00007994272673141183",
+      "total_voting_power_pct": "0.00007990733139908181",
       "public_keys": []
     },
     {
@@ -225,7 +225,7 @@
         "member"
       ],
       "voting_rights": 16.67,
-      "total_voting_power_pct": "0.000006663226273063177",
+      "total_voting_power_pct": "0.000006660276072113469",
       "public_keys": []
     },
     {
@@ -235,7 +235,7 @@
         "member"
       ],
       "voting_rights": 13739.009999999998,
-      "total_voting_power_pct": "0.005491669609950671",
+      "total_voting_power_pct": "0.005489238125826494",
       "public_keys": []
     },
     {
@@ -246,7 +246,7 @@
         "member"
       ],
       "voting_rights": 3421.409999999999,
-      "total_voting_power_pct": "0.0013675842233305982",
+      "total_voting_power_pct": "0.001366978713610662",
       "public_keys": []
     },
     {
@@ -256,7 +256,7 @@
         "member"
       ],
       "voting_rights": 291.65,
-      "total_voting_power_pct": "0.00011657648125608128",
+      "total_voting_power_pct": "0.00011652486601271103",
       "public_keys": []
     },
     {
@@ -266,7 +266,7 @@
         "member"
       ],
       "voting_rights": 500,
-      "total_voting_power_pct": "0.00019985681682852956",
+      "total_voting_power_pct": "0.00019976832849770453",
       "public_keys": []
     },
     {
@@ -276,7 +276,7 @@
         "member"
       ],
       "voting_rights": 30,
-      "total_voting_power_pct": "0.000011991409009711775",
+      "total_voting_power_pct": "0.000011986099709862271",
       "public_keys": []
     },
     {
@@ -306,7 +306,7 @@
         "member"
       ],
       "voting_rights": 956.6600000000001,
-      "total_voting_power_pct": "0.0003823900447743622",
+      "total_voting_power_pct": "0.00038222073828122805",
       "public_keys": []
     },
     {
@@ -316,7 +316,7 @@
         "member"
       ],
       "voting_rights": 600,
-      "total_voting_power_pct": "0.0002398281801942355",
+      "total_voting_power_pct": "0.00023972199419724542",
       "public_keys": []
     },
     {
@@ -326,7 +326,7 @@
         "member"
       ],
       "voting_rights": 24.990000000000002,
-      "total_voting_power_pct": "0.000009988843705089908",
+      "total_voting_power_pct": "0.000009984421058315272",
       "public_keys": []
     },
     {
@@ -346,7 +346,7 @@
         "member"
       ],
       "voting_rights": 50,
-      "total_voting_power_pct": "0.000019985681682852956",
+      "total_voting_power_pct": "0.000019976832849770452",
       "public_keys": []
     },
     {
@@ -356,13 +356,13 @@
         "member"
       ],
       "voting_rights": 400,
-      "total_voting_power_pct": "0.00015988545346282365",
+      "total_voting_power_pct": "0.00015981466279816361",
       "public_keys": [
         {
           "public_key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxtYZCQNxGqMPbmsslkC7T5g/aLx31+7iYSvxPbmH8kbk0E1wWYW0u2+wDMBwlJbkTIxKf+hNBIlnS6aFslmUeyaCJ9j54L9DEDFafIuxss+N/DUCZRevFq+x++fB3IdX3AaDHm3ZFBonfOdKbxMUOsmWZAxmN+9LVRTbnMAg8foVrmu1EoTxT3WO/U5aGPmfCsD4YVrxkU1wZObqw/0vV/1xdcki7Pvx9B6Y6tmhXauUq7MEK4WvBq3xdlRohoZVxVe3zsDErMUT9do4evjD4oia3qebsd0xQmdW8HLSgFv2wNEaHVvr3VyErOmanjpkST8eQmrDur66g0c1tnXTdQIDAQAB",
           "status": "ACTIVE",
           "created_at": "2025-08-27T16:02:14.000Z",
-          "last_active_at": "20261129 19:24:42"
+          "last_active_at": "20261130 19:24:45"
         }
       ]
     },
@@ -383,7 +383,7 @@
         "member"
       ],
       "voting_rights": 318.6700000000001,
-      "total_voting_power_pct": "0.00012737674363749507",
+      "total_voting_power_pct": "0.00012732034648472703",
       "public_keys": []
     },
     {
@@ -393,7 +393,7 @@
         "member"
       ],
       "voting_rights": 44820,
-      "total_voting_power_pct": "0.01791516506050939",
+      "total_voting_power_pct": "0.017907232966534233",
       "public_keys": []
     },
     {
@@ -403,7 +403,7 @@
         "member"
       ],
       "voting_rights": 7502,
-      "total_voting_power_pct": "0.0029986516796952577",
+      "total_voting_power_pct": "0.0029973240007795587",
       "public_keys": []
     },
     {
@@ -413,7 +413,7 @@
         "member"
       ],
       "voting_rights": 33.33,
-      "total_voting_power_pct": "0.00001332245540978978",
+      "total_voting_power_pct": "0.000013316556777656983",
       "public_keys": []
     },
     {
@@ -423,7 +423,7 @@
         "member"
       ],
       "voting_rights": 1558.33,
-      "total_voting_power_pct": "0.000622885746736805",
+      "total_voting_power_pct": "0.0006226099586956557",
       "public_keys": []
     },
     {
@@ -433,7 +433,7 @@
         "member"
       ],
       "voting_rights": 283.33,
-      "total_voting_power_pct": "0.00011325086382405455",
+      "total_voting_power_pct": "0.00011320072102650924",
       "public_keys": []
     },
     {
@@ -443,7 +443,7 @@
         "member"
       ],
       "voting_rights": 1,
-      "total_voting_power_pct": "3.9971363365705915e-7",
+      "total_voting_power_pct": "3.99536656995409e-7",
       "public_keys": []
     },
     {
@@ -453,7 +453,7 @@
         "member"
       ],
       "voting_rights": 1650,
-      "total_voting_power_pct": "0.0006595274955341476",
+      "total_voting_power_pct": "0.0006592354840424249",
       "public_keys": []
     },
     {
@@ -463,7 +463,7 @@
         "member"
       ],
       "voting_rights": 66.67,
-      "total_voting_power_pct": "0.000026648907955916133",
+      "total_voting_power_pct": "0.000026637108921883922",
       "public_keys": []
     },
     {
@@ -473,7 +473,7 @@
         "member"
       ],
       "voting_rights": 583.32,
-      "total_voting_power_pct": "0.00023316095678483576",
+      "total_voting_power_pct": "0.000233057722758562",
       "public_keys": []
     },
     {
@@ -493,7 +493,7 @@
         "member"
       ],
       "voting_rights": 7358,
-      "total_voting_power_pct": "0.002941092916448641",
+      "total_voting_power_pct": "0.00293979072217222",
       "public_keys": []
     },
     {
@@ -503,7 +503,7 @@
         "member"
       ],
       "voting_rights": 37560,
-      "total_voting_power_pct": "0.015013244080159142",
+      "total_voting_power_pct": "0.015006596836747564",
       "public_keys": []
     },
     {
@@ -513,7 +513,7 @@
         "member"
       ],
       "voting_rights": 30,
-      "total_voting_power_pct": "0.000011991409009711775",
+      "total_voting_power_pct": "0.000011986099709862271",
       "public_keys": []
     },
     {
@@ -523,7 +523,7 @@
         "member"
       ],
       "voting_rights": 100,
-      "total_voting_power_pct": "0.00003997136336570591",
+      "total_voting_power_pct": "0.000039953665699540904",
       "public_keys": []
     },
     {
@@ -533,7 +533,7 @@
         "member"
       ],
       "voting_rights": 8410,
-      "total_voting_power_pct": "0.0033615916590558673",
+      "total_voting_power_pct": "0.00336010328533139",
       "public_keys": []
     },
     {
@@ -543,7 +543,7 @@
         "member"
       ],
       "voting_rights": 8808.33,
-      "total_voting_power_pct": "0.0035208095907504834",
+      "total_voting_power_pct": "0.0035192507219123713",
       "public_keys": []
     },
     {
@@ -553,7 +553,7 @@
         "member"
       ],
       "voting_rights": 16.67,
-      "total_voting_power_pct": "0.000006663226273063177",
+      "total_voting_power_pct": "0.000006660276072113469",
       "public_keys": []
     },
     {
@@ -563,7 +563,7 @@
         "member"
       ],
       "voting_rights": 19693.16,
-      "total_voting_power_pct": "0.00787162454178985",
+      "total_voting_power_pct": "0.007868139312075709",
       "public_keys": []
     },
     {
@@ -573,7 +573,7 @@
         "member"
       ],
       "voting_rights": 266.65999999999997,
-      "total_voting_power_pct": "0.00010658763755099137",
+      "total_voting_power_pct": "0.00010654044495439576",
       "public_keys": []
     },
     {
@@ -583,7 +583,7 @@
         "member"
       ],
       "voting_rights": 50,
-      "total_voting_power_pct": "0.000019985681682852956",
+      "total_voting_power_pct": "0.000019976832849770452",
       "public_keys": []
     },
     {
@@ -593,7 +593,7 @@
         "member"
       ],
       "voting_rights": 25,
-      "total_voting_power_pct": "0.000009992840841426478",
+      "total_voting_power_pct": "0.000009988416424885226",
       "public_keys": []
     },
     {
@@ -603,7 +603,7 @@
         "member"
       ],
       "voting_rights": 33.5,
-      "total_voting_power_pct": "0.000013390406727511482",
+      "total_voting_power_pct": "0.000013384478009346202",
       "public_keys": []
     },
     {
@@ -613,7 +613,7 @@
         "member"
       ],
       "voting_rights": 533.34,
-      "total_voting_power_pct": "0.00021318326937465592",
+      "total_voting_power_pct": "0.00021308888064193148",
       "public_keys": []
     },
     {
@@ -633,7 +633,7 @@
         "member"
       ],
       "voting_rights": 3034.9399999999996,
-      "total_voting_power_pct": "0.001213106895331155",
+      "total_voting_power_pct": "0.0012125697817816465",
       "public_keys": []
     },
     {
@@ -643,7 +643,7 @@
         "member"
       ],
       "voting_rights": 10759,
-      "total_voting_power_pct": "0.004300518984516299",
+      "total_voting_power_pct": "0.0042986148926136055",
       "public_keys": []
     },
     {
@@ -653,7 +653,7 @@
         "member"
       ],
       "voting_rights": 425,
-      "total_voting_power_pct": "0.00016987829430425012",
+      "total_voting_power_pct": "0.00016980307922304883",
       "public_keys": []
     },
     {
@@ -663,7 +663,7 @@
         "member"
       ],
       "voting_rights": 408.33,
-      "total_voting_power_pct": "0.00016321506803118694",
+      "total_voting_power_pct": "0.00016314280315093537",
       "public_keys": []
     },
     {
@@ -673,7 +673,7 @@
         "member"
       ],
       "voting_rights": 10,
-      "total_voting_power_pct": "0.000003997136336570591",
+      "total_voting_power_pct": "0.00000399536656995409",
       "public_keys": []
     },
     {
@@ -683,7 +683,7 @@
         "member"
       ],
       "voting_rights": 30,
-      "total_voting_power_pct": "0.000011991409009711775",
+      "total_voting_power_pct": "0.000011986099709862271",
       "public_keys": []
     },
     {
@@ -693,7 +693,7 @@
         "member"
       ],
       "voting_rights": 635,
-      "total_voting_power_pct": "0.00025381815737223254",
+      "total_voting_power_pct": "0.00025370577719208473",
       "public_keys": []
     },
     {
@@ -703,7 +703,7 @@
         "member"
       ],
       "voting_rights": 33.34,
-      "total_voting_power_pct": "0.000013326452546126353",
+      "total_voting_power_pct": "0.000013320552144226939",
       "public_keys": []
     },
     {
@@ -723,7 +723,7 @@
         "member"
       ],
       "voting_rights": 850,
-      "total_voting_power_pct": "0.00033975658860850024",
+      "total_voting_power_pct": "0.00033960615844609766",
       "public_keys": []
     },
     {
@@ -733,7 +733,7 @@
         "member"
       ],
       "voting_rights": 10,
-      "total_voting_power_pct": "0.000003997136336570591",
+      "total_voting_power_pct": "0.00000399536656995409",
       "public_keys": []
     },
     {
@@ -743,7 +743,7 @@
         "member"
       ],
       "voting_rights": 10,
-      "total_voting_power_pct": "0.000003997136336570591",
+      "total_voting_power_pct": "0.00000399536656995409",
       "public_keys": []
     },
     {
@@ -753,7 +753,7 @@
         "member"
       ],
       "voting_rights": 716.6600000000001,
-      "total_voting_power_pct": "0.00028645877269666806",
+      "total_voting_power_pct": "0.0002863319406023299",
       "public_keys": []
     },
     {
@@ -773,7 +773,7 @@
         "member"
       ],
       "voting_rights": 1557,
-      "total_voting_power_pct": "0.000622354127604041",
+      "total_voting_power_pct": "0.0006220785749418519",
       "public_keys": []
     },
     {
@@ -783,7 +783,7 @@
         "member"
       ],
       "voting_rights": 100,
-      "total_voting_power_pct": "0.00003997136336570591",
+      "total_voting_power_pct": "0.000039953665699540904",
       "public_keys": []
     },
     {
@@ -793,7 +793,7 @@
         "member"
       ],
       "voting_rights": 2500,
-      "total_voting_power_pct": "0.0009992840841426477",
+      "total_voting_power_pct": "0.0009988416424885225",
       "public_keys": []
     },
     {
@@ -803,7 +803,7 @@
         "member"
       ],
       "voting_rights": 58.33,
-      "total_voting_power_pct": "0.00002331529625121626",
+      "total_voting_power_pct": "0.000023304973202542207",
       "public_keys": []
     },
     {
@@ -813,7 +813,7 @@
         "member"
       ],
       "voting_rights": 501,
-      "total_voting_power_pct": "0.00020025653046218663",
+      "total_voting_power_pct": "0.00020016786515469992",
       "public_keys": []
     },
     {
@@ -823,7 +823,7 @@
         "member"
       ],
       "voting_rights": 158.33,
-      "total_voting_power_pct": "0.00006328665961692218",
+      "total_voting_power_pct": "0.00006325863890208312",
       "public_keys": []
     },
     {
@@ -833,7 +833,7 @@
         "member"
       ],
       "voting_rights": 58.33,
-      "total_voting_power_pct": "0.00002331529625121626",
+      "total_voting_power_pct": "0.000023304973202542207",
       "public_keys": []
     },
     {
@@ -843,7 +843,7 @@
         "member"
       ],
       "voting_rights": 100,
-      "total_voting_power_pct": "0.00003997136336570591",
+      "total_voting_power_pct": "0.000039953665699540904",
       "public_keys": []
     },
     {
@@ -853,7 +853,7 @@
         "member"
       ],
       "voting_rights": 5000,
-      "total_voting_power_pct": "0.0019985681682852955",
+      "total_voting_power_pct": "0.001997683284977045",
       "public_keys": []
     },
     {
@@ -863,7 +863,7 @@
         "member"
       ],
       "voting_rights": 525,
-      "total_voting_power_pct": "0.00020984965766995605",
+      "total_voting_power_pct": "0.00020975674492258975",
       "public_keys": []
     },
     {
@@ -874,7 +874,7 @@
         "member"
       ],
       "voting_rights": 303.33,
-      "total_voting_power_pct": "0.00012124513649719574",
+      "total_voting_power_pct": "0.00012119145416641742",
       "public_keys": []
     },
     {
@@ -885,7 +885,7 @@
         "sentinel"
       ],
       "voting_rights": 6396.65,
-      "total_voting_power_pct": "0.0025568282147324273",
+      "total_voting_power_pct": "0.002555696156969683",
       "public_keys": [
         {
           "public_key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzLIMT5UgBLYEvfv1NRpTwJO9CuS/clkx1oxz/IYKu9p/4uW3WFLbiotp2aEOGSDkB69B4RkONGpVL7hMqmk57eizdoVLiEKXZXLzxIwzbOoo8hEOWwJ+30pBSwnz1jDDHfbcHu1oFsnBjSIvg8Vdv/VtEPsvGK3vVivHvnzRtwyscUaBtcLWSwzEgp02NLNFpBZNBiaB9bQCt+F2EXv9xuHO4SNxG1aN6uZYQEaTEdz5U3fZSWyk2ZEXojNSYhjoFMND2phAPlMaPESJrBhLwLSpgmQiBuYBsvCSxZSNvNcuZqUdtntu4XJnwTt0RhsnhuK/Xx48sfUbN69bUYa8UwIDAQAB",
@@ -902,7 +902,7 @@
         "member"
       ],
       "voting_rights": 8.33,
-      "total_voting_power_pct": "0.0000033296145683633028",
+      "total_voting_power_pct": "0.0000033281403527717573",
       "public_keys": []
     },
     {
@@ -912,7 +912,7 @@
         "member"
       ],
       "voting_rights": 1132.8899999999999,
-      "total_voting_power_pct": "0.0004528315784337457",
+      "total_voting_power_pct": "0.0004526310833435289",
       "public_keys": []
     },
     {
@@ -922,7 +922,7 @@
         "member"
       ],
       "voting_rights": 10,
-      "total_voting_power_pct": "0.000003997136336570591",
+      "total_voting_power_pct": "0.00000399536656995409",
       "public_keys": []
     },
     {
@@ -942,7 +942,7 @@
         "member"
       ],
       "voting_rights": 16.66,
-      "total_voting_power_pct": "0.0000066592291367266056",
+      "total_voting_power_pct": "0.000006656280705543515",
       "public_keys": []
     },
     {
@@ -952,7 +952,7 @@
         "member"
       ],
       "voting_rights": 200,
-      "total_voting_power_pct": "0.00007994272673141183",
+      "total_voting_power_pct": "0.00007990733139908181",
       "public_keys": []
     },
     {
@@ -972,7 +972,7 @@
         "member"
       ],
       "voting_rights": 100,
-      "total_voting_power_pct": "0.00003997136336570591",
+      "total_voting_power_pct": "0.000039953665699540904",
       "public_keys": []
     },
     {
@@ -982,7 +982,7 @@
         "member"
       ],
       "voting_rights": 498.33,
-      "total_voting_power_pct": "0.00019918929506032226",
+      "total_voting_power_pct": "0.0001991011022805222",
       "public_keys": []
     },
     {
@@ -992,7 +992,7 @@
         "member"
       ],
       "voting_rights": 928.3199999999999,
-      "total_voting_power_pct": "0.0003710621603965211",
+      "total_voting_power_pct": "0.00037089786942197807",
       "public_keys": []
     },
     {
@@ -1002,7 +1002,7 @@
         "member"
       ],
       "voting_rights": 10,
-      "total_voting_power_pct": "0.000003997136336570591",
+      "total_voting_power_pct": "0.00000399536656995409",
       "public_keys": []
     },
     {
@@ -1012,7 +1012,7 @@
         "member"
       ],
       "voting_rights": 368,
-      "total_voting_power_pct": "0.00014709461718579776",
+      "total_voting_power_pct": "0.00014702948977431054",
       "public_keys": []
     },
     {
@@ -1022,7 +1022,7 @@
         "member"
       ],
       "voting_rights": 7700,
-      "total_voting_power_pct": "0.003077794979159355",
+      "total_voting_power_pct": "0.00307643225886465",
       "public_keys": []
     },
     {
@@ -1032,7 +1032,7 @@
         "member"
       ],
       "voting_rights": 8.33,
-      "total_voting_power_pct": "0.0000033296145683633028",
+      "total_voting_power_pct": "0.0000033281403527717573",
       "public_keys": []
     },
     {
@@ -1052,7 +1052,7 @@
         "member"
       ],
       "voting_rights": 8.33,
-      "total_voting_power_pct": "0.0000033296145683633028",
+      "total_voting_power_pct": "0.0000033281403527717573",
       "public_keys": []
     },
     {
@@ -1062,7 +1062,7 @@
         "member"
       ],
       "voting_rights": 541,
-      "total_voting_power_pct": "0.00021624507580846899",
+      "total_voting_power_pct": "0.00021614933143451629",
       "public_keys": []
     },
     {
@@ -1073,7 +1073,7 @@
         "sentinel"
       ],
       "voting_rights": 1451.67,
-      "total_voting_power_pct": "0.000580252290570943",
+      "total_voting_power_pct": "0.0005799953788605255",
       "public_keys": [
         {
           "public_key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA6owTwrPjyqz1ZS/TkLogP2YTQ51ESUwsdpU7YRKD+J60FGSZYmxbLx5/nrjXuJeqzez54tubq49vkdiSrJzPCsjtP6D/nPJKki3dJnx/9hFWVu6NgmqlKvXQecAxd/0EhuMw2iEzCfZUr7vz5DOA/Hzd7V/VQCKhBYwD23+H+XqRDYzEwwOqnmaLLNj8sNh0GpCxz1CtdLSB6tm8x0aJkcjfx5A7M407ZccL3FrdHM26eI7R5v5kS4uOrYJBj27GmtAHRZOp4or9LLX991l6/7HHOhluXwpqmg2b1Rlww7gbriL66+dZbW5rpuo7PdDc6DJe4Ij4dJULqfBx0aI4UQIDAQAB",
@@ -1100,7 +1100,7 @@
         "member"
       ],
       "voting_rights": 250,
-      "total_voting_power_pct": "0.00009992840841426478",
+      "total_voting_power_pct": "0.00009988416424885227",
       "public_keys": []
     },
     {
@@ -1110,7 +1110,7 @@
         "member"
       ],
       "voting_rights": 2,
-      "total_voting_power_pct": "7.994272673141183e-7",
+      "total_voting_power_pct": "7.99073313990818e-7",
       "public_keys": []
     },
     {
@@ -1130,7 +1130,7 @@
         "member"
       ],
       "voting_rights": 100,
-      "total_voting_power_pct": "0.00003997136336570591",
+      "total_voting_power_pct": "0.000039953665699540904",
       "public_keys": []
     },
     {
@@ -1140,7 +1140,7 @@
         "member"
       ],
       "voting_rights": 2000,
-      "total_voting_power_pct": "0.0007994272673141182",
+      "total_voting_power_pct": "0.0007990733139908181",
       "public_keys": []
     },
     {
@@ -1150,7 +1150,7 @@
         "member"
       ],
       "voting_rights": 3550,
-      "total_voting_power_pct": "0.0014189833994825598",
+      "total_voting_power_pct": "0.001418355132333702",
       "public_keys": []
     },
     {
@@ -1170,7 +1170,7 @@
         "member"
       ],
       "voting_rights": 6100,
-      "total_voting_power_pct": "0.0024382531653080607",
+      "total_voting_power_pct": "0.002437173607671995",
       "public_keys": []
     },
     {
@@ -1180,7 +1180,7 @@
         "member"
       ],
       "voting_rights": 7642,
-      "total_voting_power_pct": "0.0030546115884072457",
+      "total_voting_power_pct": "0.003053259132758916",
       "public_keys": []
     },
     {
@@ -1190,7 +1190,7 @@
         "member"
       ],
       "voting_rights": 625,
-      "total_voting_power_pct": "0.00024982102103566193",
+      "total_voting_power_pct": "0.00024971041062213064",
       "public_keys": []
     },
     {
@@ -1200,7 +1200,7 @@
         "member"
       ],
       "voting_rights": 50,
-      "total_voting_power_pct": "0.000019985681682852956",
+      "total_voting_power_pct": "0.000019976832849770452",
       "public_keys": []
     },
     {
@@ -1210,7 +1210,7 @@
         "member"
       ],
       "voting_rights": 111,
-      "total_voting_power_pct": "0.00004436821333593357",
+      "total_voting_power_pct": "0.0000443485689264904",
       "public_keys": []
     },
     {
@@ -1220,7 +1220,7 @@
         "member"
       ],
       "voting_rights": 1575,
-      "total_voting_power_pct": "0.0006295489730098682",
+      "total_voting_power_pct": "0.0006292702347677693",
       "public_keys": []
     },
     {
@@ -1230,7 +1230,7 @@
         "member"
       ],
       "voting_rights": 1000,
-      "total_voting_power_pct": "0.0003997136336570591",
+      "total_voting_power_pct": "0.00039953665699540906",
       "public_keys": []
     },
     {
@@ -1240,7 +1240,7 @@
         "member"
       ],
       "voting_rights": 50,
-      "total_voting_power_pct": "0.000019985681682852956",
+      "total_voting_power_pct": "0.000019976832849770452",
       "public_keys": []
     },
     {
@@ -1250,7 +1250,7 @@
         "member"
       ],
       "voting_rights": 4042.67,
-      "total_voting_power_pct": "0.0016159103153763833",
+      "total_voting_power_pct": "0.0016151948571356302",
       "public_keys": []
     },
     {
@@ -1260,7 +1260,7 @@
         "member"
       ],
       "voting_rights": 9805,
-      "total_voting_power_pct": "0.003919192178007465",
+      "total_voting_power_pct": "0.003917456921839986",
       "public_keys": []
     },
     {
@@ -1270,7 +1270,7 @@
         "member"
       ],
       "voting_rights": 400,
-      "total_voting_power_pct": "0.00015988545346282365",
+      "total_voting_power_pct": "0.00015981466279816361",
       "public_keys": []
     },
     {
@@ -1280,7 +1280,7 @@
         "member"
       ],
       "voting_rights": 100,
-      "total_voting_power_pct": "0.00003997136336570591",
+      "total_voting_power_pct": "0.000039953665699540904",
       "public_keys": []
     },
     {
@@ -1290,7 +1290,7 @@
         "member"
       ],
       "voting_rights": 8.33,
-      "total_voting_power_pct": "0.0000033296145683633028",
+      "total_voting_power_pct": "0.0000033281403527717573",
       "public_keys": []
     },
     {
@@ -1300,7 +1300,7 @@
         "member"
       ],
       "voting_rights": 600,
-      "total_voting_power_pct": "0.0002398281801942355",
+      "total_voting_power_pct": "0.00023972199419724542",
       "public_keys": []
     },
     {
@@ -1310,7 +1310,7 @@
         "member"
       ],
       "voting_rights": 4208.32,
-      "total_voting_power_pct": "0.001682122878791675",
+      "total_voting_power_pct": "0.0016813781043669197",
       "public_keys": []
     },
     {
@@ -1321,7 +1321,7 @@
         "member"
       ],
       "voting_rights": 7971.0199999999995,
-      "total_voting_power_pct": "0.0031861253681530915",
+      "total_voting_power_pct": "0.0031847146836435454",
       "public_keys": [
         {
           "public_key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAu+WcdQ80UGc07EoCBuONfVs7yo53qwPrFCUFTx4uafMe8pA7uth0v/99yYg2rqvd2ax65PzbIE49b8xpZNvP6BiYhARWU8fQlhIeDDzgZ/ebLBQv58ViwZB4vb7tJTjmmOE88vyqu24puT4k8zZt9Trgoe148TrRyPwI3uciC1rFE1KFduea1D8DYAxpyqD6jMfO7rUx+QUMeVJ6Pt/ZdP+czIr4m5sPWxpXbkZX2gFiYiSg2Q4nyCBbDjmiev3eCrnahvUubtGZ5Uz1RNFt77NoF6MuzGrYYIe42bNZFoYM6/0tpaS59MFqsuP2byhGAeHadb7WnYIU5VI74qqijwIDAQAB",
@@ -1338,7 +1338,7 @@
         "member"
       ],
       "voting_rights": 100,
-      "total_voting_power_pct": "0.00003997136336570591",
+      "total_voting_power_pct": "0.000039953665699540904",
       "public_keys": []
     },
     {
@@ -1348,7 +1348,7 @@
         "member"
       ],
       "voting_rights": 25621.449999999924,
-      "total_voting_power_pct": "0.010241242879062628",
+      "total_voting_power_pct": "0.010236708480374992",
       "public_keys": []
     },
     {
@@ -1358,7 +1358,7 @@
         "member"
       ],
       "voting_rights": 10,
-      "total_voting_power_pct": "0.000003997136336570591",
+      "total_voting_power_pct": "0.00000399536656995409",
       "public_keys": []
     },
     {
@@ -1369,7 +1369,7 @@
         "sentinel"
       ],
       "voting_rights": 800.0000000000001,
-      "total_voting_power_pct": "0.00031977090692564736",
+      "total_voting_power_pct": "0.0003196293255963273",
       "public_keys": []
     },
     {
@@ -1379,7 +1379,7 @@
         "member"
       ],
       "voting_rights": 41.67,
-      "total_voting_power_pct": "0.000016656067114489653",
+      "total_voting_power_pct": "0.000016648692496998696",
       "public_keys": []
     },
     {
@@ -1389,7 +1389,7 @@
         "member"
       ],
       "voting_rights": 100,
-      "total_voting_power_pct": "0.00003997136336570591",
+      "total_voting_power_pct": "0.000039953665699540904",
       "public_keys": []
     },
     {
@@ -1409,7 +1409,7 @@
         "member"
       ],
       "voting_rights": 1180,
-      "total_voting_power_pct": "0.00047166208771532976",
+      "total_voting_power_pct": "0.00047145325525458265",
       "public_keys": []
     },
     {
@@ -1419,7 +1419,7 @@
         "member"
       ],
       "voting_rights": 14650,
-      "total_voting_power_pct": "0.005855804733075916",
+      "total_voting_power_pct": "0.0058532120249827424",
       "public_keys": []
     },
     {
@@ -1429,7 +1429,7 @@
         "member"
       ],
       "voting_rights": 16.67,
-      "total_voting_power_pct": "0.000006663226273063177",
+      "total_voting_power_pct": "0.000006660276072113469",
       "public_keys": []
     },
     {
@@ -1439,7 +1439,7 @@
         "member"
       ],
       "voting_rights": 250,
-      "total_voting_power_pct": "0.00009992840841426478",
+      "total_voting_power_pct": "0.00009988416424885227",
       "public_keys": []
     },
     {
@@ -1459,7 +1459,7 @@
         "member"
       ],
       "voting_rights": 200,
-      "total_voting_power_pct": "0.00007994272673141183",
+      "total_voting_power_pct": "0.00007990733139908181",
       "public_keys": []
     },
     {
@@ -1469,7 +1469,7 @@
         "member"
       ],
       "voting_rights": 100,
-      "total_voting_power_pct": "0.00003997136336570591",
+      "total_voting_power_pct": "0.000039953665699540904",
       "public_keys": []
     },
     {
@@ -1479,7 +1479,7 @@
         "member"
       ],
       "voting_rights": 500,
-      "total_voting_power_pct": "0.00019985681682852956",
+      "total_voting_power_pct": "0.00019976832849770453",
       "public_keys": []
     },
     {
@@ -1499,7 +1499,7 @@
         "member"
       ],
       "voting_rights": 300,
-      "total_voting_power_pct": "0.00011991409009711775",
+      "total_voting_power_pct": "0.00011986099709862271",
       "public_keys": []
     },
     {
@@ -1509,7 +1509,7 @@
         "member"
       ],
       "voting_rights": 66236.14298130003,
-      "total_voting_power_pct": "0.02647548939048395",
+      "total_voting_power_pct": "0.02646376713901854",
       "public_keys": []
     },
     {
@@ -1529,7 +1529,7 @@
         "member"
       ],
       "voting_rights": 325,
-      "total_voting_power_pct": "0.00012990693093854422",
+      "total_voting_power_pct": "0.00012984941352350794",
       "public_keys": []
     },
     {
@@ -1539,7 +1539,7 @@
         "member"
       ],
       "voting_rights": 2233.2099999999996,
-      "total_voting_power_pct": "0.0008926444838192808",
+      "total_voting_power_pct": "0.0008922492577687173",
       "public_keys": []
     },
     {
@@ -1559,7 +1559,7 @@
         "member"
       ],
       "voting_rights": 50,
-      "total_voting_power_pct": "0.000019985681682852956",
+      "total_voting_power_pct": "0.000019976832849770452",
       "public_keys": []
     },
     {
@@ -1569,7 +1569,7 @@
         "member"
       ],
       "voting_rights": 2500,
-      "total_voting_power_pct": "0.0009992840841426477",
+      "total_voting_power_pct": "0.0009988416424885225",
       "public_keys": []
     },
     {
@@ -1579,7 +1579,7 @@
         "member"
       ],
       "voting_rights": 8.33,
-      "total_voting_power_pct": "0.0000033296145683633028",
+      "total_voting_power_pct": "0.0000033281403527717573",
       "public_keys": [
         {
           "public_key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwG3Aju3ccffgmXcyLRHf85KXdi0aS3Piq8yiacsX8WNG1cxh6ucxdtbymFXBB8+TgAww+9UOj+heth4ovsdgWGm4ceDRmERdEvBazV+VtQE4xlVAZJ+CVCcJ0nHwsw126SJZNySE7YRls2l7h421My5qS2sNtxzsRRgO3sNBBSCb4X1FSR8O0F/mQHSIewCzqsotfNwIaI0eBNxkTjwtpqgqjsMAUYg3Nwn0ASxqUFIR8lLYUvnz45CY/5G0Vu56bZa7pbz12OZv3XGlmXZZ0Yy6TNrvRIW5AonueGE0IYVkoEDhWCW87EgxB+yiVA7NzYcY+pJXpPTy4pIrJL47OwIDAQAB",
@@ -1596,7 +1596,7 @@
         "member"
       ],
       "voting_rights": 23835,
-      "total_voting_power_pct": "0.009527174458216004",
+      "total_voting_power_pct": "0.009522956219485575",
       "public_keys": []
     },
     {
@@ -1606,7 +1606,7 @@
         "member"
       ],
       "voting_rights": 8671,
-      "total_voting_power_pct": "0.0034659169174403597",
+      "total_voting_power_pct": "0.0034643823528071917",
       "public_keys": []
     },
     {
@@ -1626,7 +1626,7 @@
         "member"
       ],
       "voting_rights": 67736.66,
-      "total_voting_power_pct": "0.027075266500392773",
+      "total_voting_power_pct": "0.027063278692434644",
       "public_keys": [
         {
           "public_key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAz0o7Op4N8eyBeDJe6+PZqXQNuOZTyZLCQW20em/Mfx6WS8lO12/mlL2JCysDaLQsrXKklJ+OshBKdHf5S0UhxyQQNzi0XuakuZiaGEO6WUfycDBtFx+9R145vTsdtyxmwbhaWPZS6WI5eMLWYGEk9HYJEf2s/kgAndirOW2Vi9XaPsfcbxo6YkOBW+B5huzBJllYg6+akT1Bv2au21GD13ykRA8Lk4b7vxy8NYMKT3C+2ludwwx/LKIdt6zi1UXUEJCz1y4GRFIUP6XTGQfwn/EJfqR/oMviwvhve3Yi9z7jiCXTrnsueObGHVO9KMjlz6vHumKS0byC0DukKmdHOQIDAQAB",
@@ -1643,8 +1643,8 @@
         "governor",
         "member"
       ],
-      "voting_rights": 1040384.9185534297,
-      "total_voting_power_pct": "0.4158560361969949",
+      "voting_rights": 1040396.3553048001,
+      "total_voting_power_pct": "0.4156764817486876",
       "public_keys": [
         {
           "public_key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvqRyznTL3PdBJcdY3gLiSk+ZotZd5ZB19sPEB1HYlQQFSmxl/mCSy+mJ8l0cVJD9Rr8oej0Catp8ChVlsTs7oWnd/3Kwi4Pdu54NKlcI8d3UXsnhI3kGINqnW7QPk22rGri6hhvIOyjwRxy2aYCPdqZdkiIRIvRS+nc4fSTNbtvfm8qazse8f8WJRivws85JbuhEvES0Yp5aBMpm41HFLJQd+IvT8PQznshpSL8io7dsKn1/rhsVE9Ng8aPI1BaDAMzIGzhMfJD6FvVxOkl9VtSPI8a7uJypuDj6pxC5QwXcciVAkvVfvjLrOFt88wyT7rMzhKomXBRYSfZiL9eYdQIDAQAB",
@@ -2105,7 +2105,7 @@
         "member"
       ],
       "voting_rights": 33450,
-      "total_voting_power_pct": "0.013370421045828628",
+      "total_voting_power_pct": "0.013364501176496433",
       "public_keys": []
     },
     {
@@ -2125,7 +2125,7 @@
         "member"
       ],
       "voting_rights": -1969.9412679163215,
-      "total_voting_power_pct": "-0.0007874123822898271",
+      "total_voting_power_pct": "-0.0007870637486605845",
       "public_keys": []
     },
     {
@@ -2135,7 +2135,7 @@
         "member"
       ],
       "voting_rights": 100,
-      "total_voting_power_pct": "0.00003997136336570591",
+      "total_voting_power_pct": "0.000039953665699540904",
       "public_keys": []
     },
     {
@@ -2145,7 +2145,7 @@
         "member"
       ],
       "voting_rights": 10250,
-      "total_voting_power_pct": "0.004097064744984856",
+      "total_voting_power_pct": "0.004095250734202942",
       "public_keys": []
     },
     {
@@ -2155,7 +2155,7 @@
         "member"
       ],
       "voting_rights": 10,
-      "total_voting_power_pct": "0.000003997136336570591",
+      "total_voting_power_pct": "0.00000399536656995409",
       "public_keys": []
     },
     {
@@ -2175,7 +2175,7 @@
         "member"
       ],
       "voting_rights": 200,
-      "total_voting_power_pct": "0.00007994272673141183",
+      "total_voting_power_pct": "0.00007990733139908181",
       "public_keys": []
     },
     {
@@ -2185,7 +2185,7 @@
         "member"
       ],
       "voting_rights": 601,
-      "total_voting_power_pct": "0.00024022789382789254",
+      "total_voting_power_pct": "0.00024012153085424084",
       "public_keys": []
     },
     {
@@ -2195,7 +2195,7 @@
         "member"
       ],
       "voting_rights": 16.66,
-      "total_voting_power_pct": "0.0000066592291367266056",
+      "total_voting_power_pct": "0.000006656280705543515",
       "public_keys": []
     },
     {
@@ -2205,7 +2205,7 @@
         "member"
       ],
       "voting_rights": 1436,
-      "total_voting_power_pct": "0.0005739887779315369",
+      "total_voting_power_pct": "0.0005737346394454073",
       "public_keys": []
     },
     {
@@ -2215,7 +2215,7 @@
         "member"
       ],
       "voting_rights": 3787.25,
-      "total_voting_power_pct": "0.0015138154590676972",
+      "total_voting_power_pct": "0.001513145204205863",
       "public_keys": []
     },
     {
@@ -2235,7 +2235,7 @@
         "member"
       ],
       "voting_rights": 125,
-      "total_voting_power_pct": "0.00004996420420713239",
+      "total_voting_power_pct": "0.00004994208212442613",
       "public_keys": []
     },
     {
@@ -2245,7 +2245,7 @@
         "member"
       ],
       "voting_rights": 5425,
-      "total_voting_power_pct": "0.0021684464625895458",
+      "total_voting_power_pct": "0.002167486364200094",
       "public_keys": []
     },
     {
@@ -2255,7 +2255,7 @@
         "member"
       ],
       "voting_rights": 1730,
-      "total_voting_power_pct": "0.0006915045862267123",
+      "total_voting_power_pct": "0.0006911984166020576",
       "public_keys": []
     },
     {
@@ -2265,7 +2265,7 @@
         "member"
       ],
       "voting_rights": 9875,
-      "total_voting_power_pct": "0.003947172132363459",
+      "total_voting_power_pct": "0.003945424487829664",
       "public_keys": []
     },
     {
@@ -2285,7 +2285,7 @@
         "member"
       ],
       "voting_rights": 100,
-      "total_voting_power_pct": "0.00003997136336570591",
+      "total_voting_power_pct": "0.000039953665699540904",
       "public_keys": []
     },
     {
@@ -2295,7 +2295,7 @@
         "member"
       ],
       "voting_rights": 125,
-      "total_voting_power_pct": "0.00004996420420713239",
+      "total_voting_power_pct": "0.00004994208212442613",
       "public_keys": []
     },
     {
@@ -2305,7 +2305,7 @@
         "member"
       ],
       "voting_rights": 216.67000000000002,
-      "total_voting_power_pct": "0.000086605953004475",
+      "total_voting_power_pct": "0.00008656760747119528",
       "public_keys": [
         {
           "public_key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqyl4/zsmqguaLuxVh5U1qE9VW60WHL3w3pCoPHagHyKSrVc3AeDpkwEVQ/IzVYSnObJ4aTSEKNjk05HmKuAbdR25BlLo/CSelPWCDq60RpQ0HdufrkU3/icV2mBQu/eD5WUTKyTn4JK4cuv3OUWme2cb2bMUatD9b4yZMBR/377TPFV4mlv4w6kAx1fXq96eN96vGpHlN2I+Xe3nuUwy6Hh2oyTK+MFWpkCrpjyEZZvbDU0/p75Lh3UvViJeXHwml2VlZUULZafTEb/dnz+TU4KP2/Bbm2YQcovrTK0aRqJJ0IXYluMSo00UhYzP943MMCQ1GZzaLItmo1tDqhlM2wIDAQAB",
@@ -2322,7 +2322,7 @@
         "member"
       ],
       "voting_rights": 1535,
-      "total_voting_power_pct": "0.0006135604276635857",
+      "total_voting_power_pct": "0.0006132887684879529",
       "public_keys": []
     },
     {
@@ -2332,7 +2332,7 @@
         "member"
       ],
       "voting_rights": 50,
-      "total_voting_power_pct": "0.000019985681682852956",
+      "total_voting_power_pct": "0.000019976832849770452",
       "public_keys": []
     },
     {
@@ -2352,7 +2352,7 @@
         "member"
       ],
       "voting_rights": 5666.879999999999,
-      "total_voting_power_pct": "0.002265129196298515",
+      "total_voting_power_pct": "0.002264126290794143",
       "public_keys": []
     },
     {
@@ -2362,7 +2362,7 @@
         "member"
       ],
       "voting_rights": 1010,
-      "total_voting_power_pct": "0.0004037107699936297",
+      "total_voting_power_pct": "0.0004035320235653631",
       "public_keys": []
     },
     {
@@ -2372,7 +2372,7 @@
         "member"
       ],
       "voting_rights": 57.08,
-      "total_voting_power_pct": "0.000022815654209144933",
+      "total_voting_power_pct": "0.00002280555238129795",
       "public_keys": []
     },
     {
@@ -2382,8 +2382,8 @@
         "governor",
         "member"
       ],
-      "voting_rights": 65219.44140074462,
-      "total_voting_power_pct": "0.02606909990737527",
+      "voting_rights": 66316.18489841702,
+      "total_voting_power_pct": "0.026495746819002967",
       "public_keys": []
     },
     {
@@ -2403,7 +2403,7 @@
         "member"
       ],
       "voting_rights": 8.33,
-      "total_voting_power_pct": "0.0000033296145683633028",
+      "total_voting_power_pct": "0.0000033281403527717573",
       "public_keys": []
     },
     {
@@ -2413,7 +2413,7 @@
         "member"
       ],
       "voting_rights": 608.3499999999998,
-      "total_voting_power_pct": "0.00024316578903527185",
+      "total_voting_power_pct": "0.000243058125283157",
       "public_keys": []
     },
     {
@@ -2433,7 +2433,7 @@
         "member"
       ],
       "voting_rights": 3.33,
-      "total_voting_power_pct": "0.0000013310464000780069",
+      "total_voting_power_pct": "0.0000013304570677947122",
       "public_keys": []
     },
     {
@@ -2443,7 +2443,7 @@
         "member"
       ],
       "voting_rights": 11944.73,
-      "total_voting_power_pct": "0.004774471431352484",
+      "total_voting_power_pct": "0.004772357492912772",
       "public_keys": []
     },
     {
@@ -2463,7 +2463,7 @@
         "member"
       ],
       "voting_rights": 3000,
-      "total_voting_power_pct": "0.0011991409009711775",
+      "total_voting_power_pct": "0.0011986099709862272",
       "public_keys": []
     },
     {
@@ -2473,7 +2473,7 @@
         "member"
       ],
       "voting_rights": 25,
-      "total_voting_power_pct": "0.000009992840841426478",
+      "total_voting_power_pct": "0.000009988416424885226",
       "public_keys": []
     },
     {
@@ -2483,7 +2483,7 @@
         "member"
       ],
       "voting_rights": 663.34,
-      "total_voting_power_pct": "0.0002651460417500736",
+      "total_voting_power_pct": "0.00026502864605133466",
       "public_keys": []
     },
     {
@@ -2503,7 +2503,7 @@
         "member"
       ],
       "voting_rights": 100,
-      "total_voting_power_pct": "0.00003997136336570591",
+      "total_voting_power_pct": "0.000039953665699540904",
       "public_keys": []
     },
     {
@@ -2523,7 +2523,7 @@
         "member"
       ],
       "voting_rights": 8939.33,
-      "total_voting_power_pct": "0.0035731720767595582",
+      "total_voting_power_pct": "0.00357159002397877",
       "public_keys": []
     },
     {
@@ -2543,7 +2543,7 @@
         "member"
       ],
       "voting_rights": 10,
-      "total_voting_power_pct": "0.000003997136336570591",
+      "total_voting_power_pct": "0.00000399536656995409",
       "public_keys": []
     },
     {
@@ -2553,7 +2553,7 @@
         "member"
       ],
       "voting_rights": 375,
-      "total_voting_power_pct": "0.00014989261262139718",
+      "total_voting_power_pct": "0.0001498262463732784",
       "public_keys": []
     },
     {
@@ -2563,7 +2563,7 @@
         "member"
       ],
       "voting_rights": 10,
-      "total_voting_power_pct": "0.000003997136336570591",
+      "total_voting_power_pct": "0.00000399536656995409",
       "public_keys": []
     },
     {
@@ -2573,7 +2573,7 @@
         "member"
       ],
       "voting_rights": 500,
-      "total_voting_power_pct": "0.00019985681682852956",
+      "total_voting_power_pct": "0.00019976832849770453",
       "public_keys": []
     },
     {
@@ -2583,7 +2583,7 @@
         "member"
       ],
       "voting_rights": 9118.33,
-      "total_voting_power_pct": "0.003644720817184172",
+      "total_voting_power_pct": "0.003643107085580948",
       "public_keys": []
     },
     {
@@ -2593,7 +2593,7 @@
         "member"
       ],
       "voting_rights": 20.840000000000003,
-      "total_voting_power_pct": "0.000008330032125413113",
+      "total_voting_power_pct": "0.000008326343931784326",
       "public_keys": []
     },
     {
@@ -2603,7 +2603,7 @@
         "member"
       ],
       "voting_rights": 10,
-      "total_voting_power_pct": "0.000003997136336570591",
+      "total_voting_power_pct": "0.00000399536656995409",
       "public_keys": []
     },
     {
@@ -2613,7 +2613,7 @@
         "member"
       ],
       "voting_rights": 50,
-      "total_voting_power_pct": "0.000019985681682852956",
+      "total_voting_power_pct": "0.000019976832849770452",
       "public_keys": []
     },
     {
@@ -2623,7 +2623,7 @@
         "member"
       ],
       "voting_rights": 38665,
-      "total_voting_power_pct": "0.015454927645350192",
+      "total_voting_power_pct": "0.015448084842727491",
       "public_keys": []
     },
     {
@@ -2633,7 +2633,7 @@
         "member"
       ],
       "voting_rights": 3199.3199999999997,
-      "total_voting_power_pct": "0.0012788118224317023",
+      "total_voting_power_pct": "0.0012782456174585519",
       "public_keys": []
     },
     {
@@ -2643,7 +2643,7 @@
         "member"
       ],
       "voting_rights": 133.32999999999998,
-      "total_voting_power_pct": "0.000053293818775495686",
+      "total_voting_power_pct": "0.00005327022247719788",
       "public_keys": []
     },
     {
@@ -2663,7 +2663,7 @@
         "member"
       ],
       "voting_rights": 1000,
-      "total_voting_power_pct": "0.0003997136336570591",
+      "total_voting_power_pct": "0.00039953665699540906",
       "public_keys": []
     },
     {
@@ -2683,7 +2683,7 @@
         "member"
       ],
       "voting_rights": 1,
-      "total_voting_power_pct": "3.9971363365705915e-7",
+      "total_voting_power_pct": "3.99536656995409e-7",
       "public_keys": []
     },
     {
@@ -2693,7 +2693,7 @@
         "member"
       ],
       "voting_rights": 557.7400000000001,
-      "total_voting_power_pct": "0.0002229362820358882",
+      "total_voting_power_pct": "0.0002228375750726195",
       "public_keys": []
     },
     {
@@ -2703,7 +2703,7 @@
         "member"
       ],
       "voting_rights": 8.33,
-      "total_voting_power_pct": "0.0000033296145683633028",
+      "total_voting_power_pct": "0.0000033281403527717573",
       "public_keys": []
     },
     {
@@ -2723,7 +2723,7 @@
         "member"
       ],
       "voting_rights": 200,
-      "total_voting_power_pct": "0.00007994272673141183",
+      "total_voting_power_pct": "0.00007990733139908181",
       "public_keys": []
     },
     {
@@ -2750,7 +2750,7 @@
         "member"
       ],
       "voting_rights": 75,
-      "total_voting_power_pct": "0.000029978522524279436",
+      "total_voting_power_pct": "0.000029965249274655678",
       "public_keys": []
     },
     {
@@ -2760,7 +2760,7 @@
         "member"
       ],
       "voting_rights": 3100,
-      "total_voting_power_pct": "0.0012391122643368832",
+      "total_voting_power_pct": "0.001238563636685768",
       "public_keys": []
     },
     {
@@ -2780,7 +2780,7 @@
         "member"
       ],
       "voting_rights": 83.33,
-      "total_voting_power_pct": "0.00003330813709264274",
+      "total_voting_power_pct": "0.00003329338962742744",
       "public_keys": []
     },
     {
@@ -2807,7 +2807,7 @@
         "member"
       ],
       "voting_rights": 200,
-      "total_voting_power_pct": "0.00007994272673141183",
+      "total_voting_power_pct": "0.00007990733139908181",
       "public_keys": []
     },
     {
@@ -2817,7 +2817,7 @@
         "member"
       ],
       "voting_rights": 3467.3556299999996,
-      "total_voting_power_pct": "0.0013859493180485613",
+      "total_voting_power_pct": "0.0013853356770244102",
       "public_keys": []
     },
     {
@@ -2827,7 +2827,7 @@
         "member"
       ],
       "voting_rights": 351,
-      "total_voting_power_pct": "0.00014029948541362776",
+      "total_voting_power_pct": "0.00014023736660538858",
       "public_keys": []
     },
     {
@@ -2837,7 +2837,7 @@
         "member"
       ],
       "voting_rights": 100,
-      "total_voting_power_pct": "0.00003997136336570591",
+      "total_voting_power_pct": "0.000039953665699540904",
       "public_keys": []
     },
     {
@@ -2847,7 +2847,7 @@
         "member"
       ],
       "voting_rights": 200,
-      "total_voting_power_pct": "0.00007994272673141183",
+      "total_voting_power_pct": "0.00007990733139908181",
       "public_keys": []
     },
     {
@@ -2857,7 +2857,7 @@
         "member"
       ],
       "voting_rights": 25,
-      "total_voting_power_pct": "0.000009992840841426478",
+      "total_voting_power_pct": "0.000009988416424885226",
       "public_keys": []
     },
     {
@@ -2877,7 +2877,7 @@
         "member"
       ],
       "voting_rights": 58360,
-      "total_voting_power_pct": "0.02332728766022597",
+      "total_voting_power_pct": "0.023316959302252072",
       "public_keys": []
     },
     {
@@ -2887,7 +2887,7 @@
         "member"
       ],
       "voting_rights": 750,
-      "total_voting_power_pct": "0.00029978522524279436",
+      "total_voting_power_pct": "0.0002996524927465568",
       "public_keys": []
     },
     {
@@ -2897,7 +2897,7 @@
         "member"
       ],
       "voting_rights": 100,
-      "total_voting_power_pct": "0.00003997136336570591",
+      "total_voting_power_pct": "0.000039953665699540904",
       "public_keys": []
     },
     {
@@ -2908,7 +2908,7 @@
         "member"
       ],
       "voting_rights": 10279.220000000001,
-      "total_voting_power_pct": "0.004108744377360316",
+      "total_voting_power_pct": "0.004106925195320349",
       "public_keys": []
     },
     {
@@ -2918,7 +2918,7 @@
         "member"
       ],
       "voting_rights": 11350,
-      "total_voting_power_pct": "0.004536749742007621",
+      "total_voting_power_pct": "0.004534741056897893",
       "public_keys": []
     },
     {
@@ -2929,7 +2929,7 @@
         "sentinel"
       ],
       "voting_rights": 125,
-      "total_voting_power_pct": "0.00004996420420713239",
+      "total_voting_power_pct": "0.00004994208212442613",
       "public_keys": [
         {
           "public_key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtXffJY0bbI7BVP/i3B5UEHJkvmG2Y1Jf/dS4lqNTVqwC/fb65P7NphrnTMxkTCbah2NjPJDNaQlQiYRIG69x677/+CckZr7ZeSvCvyVOqV6bEZpCc8dmKn8AkqW3K7EWenWkxTKBOBL3cVqS42SAsAY3bHLzcZqs/8H7DPDRJZKsTOkTUjS/en4kbHELmfnAjgYpARIuFOdhfeBWI3qys96xvGaMBOtDLhAyIlnmtACMXRwp3f2pU/+HMP1KfH5HBV/4QKeP9WF19gNhfmS43QufTd0hjfinb6KgCRSzs/z/8dZHyWc+2O4yJX0obvO11sx1sgpwHmNw5z4s4YYhzwIDAQAB",
@@ -2947,7 +2947,7 @@
         "member"
       ],
       "voting_rights": 24831.390000000003,
-      "total_voting_power_pct": "0.009925445125655562",
+      "total_voting_power_pct": "0.009921050549149232",
       "public_keys": [
         {
           "public_key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA9syaiNpSzEZ50tZDySq/5yf48KpJGJBj4TY0p3v+Osp8fZjTgXM0r50KTTuNzXoSmQROU98H0qiKwy6RrhLxz4tdin2xOanXHqGll2MWjsOJniJrMlZtxIZ2Rv2M8gegE1y26LgnTHasNEb4YkT/w1GzLihlu2c3SfIPShrqdvEeQ3hJ55JJ9c+JhBDPpgEos6P6RLJ68JWHz+YwVAm32rDBCo8RJFBLV70wLqaHyWn26YB2pZ4lwG2YUu8JazfDD4kB9qkfeHAzlJSV+RvxhqCCBiZC7l2MgSZDMLSRcCJccN84Oy6BbWZR+MJdKV8ljSW/YqUSeudBLjSCfReoLQIDAQAB",
@@ -2970,7 +2970,7 @@
         "member"
       ],
       "voting_rights": 100,
-      "total_voting_power_pct": "0.00003997136336570591",
+      "total_voting_power_pct": "0.000039953665699540904",
       "public_keys": []
     },
     {
@@ -2990,7 +2990,7 @@
         "member"
       ],
       "voting_rights": 10145,
-      "total_voting_power_pct": "0.004055094813450865",
+      "total_voting_power_pct": "0.004053299385218425",
       "public_keys": []
     },
     {
@@ -3000,7 +3000,7 @@
         "member"
       ],
       "voting_rights": 50,
-      "total_voting_power_pct": "0.000019985681682852956",
+      "total_voting_power_pct": "0.000019976832849770452",
       "public_keys": []
     },
     {
@@ -3010,7 +3010,7 @@
         "member"
       ],
       "voting_rights": 10,
-      "total_voting_power_pct": "0.000003997136336570591",
+      "total_voting_power_pct": "0.00000399536656995409",
       "public_keys": []
     },
     {
@@ -3030,7 +3030,7 @@
         "member"
       ],
       "voting_rights": 30,
-      "total_voting_power_pct": "0.000011991409009711775",
+      "total_voting_power_pct": "0.000011986099709862271",
       "public_keys": []
     },
     {
@@ -3040,7 +3040,7 @@
         "member"
       ],
       "voting_rights": 100,
-      "total_voting_power_pct": "0.00003997136336570591",
+      "total_voting_power_pct": "0.000039953665699540904",
       "public_keys": []
     },
     {
@@ -3060,7 +3060,7 @@
         "member"
       ],
       "voting_rights": 50,
-      "total_voting_power_pct": "0.000019985681682852956",
+      "total_voting_power_pct": "0.000019976832849770452",
       "public_keys": []
     },
     {
@@ -3070,7 +3070,7 @@
         "member"
       ],
       "voting_rights": 1000,
-      "total_voting_power_pct": "0.0003997136336570591",
+      "total_voting_power_pct": "0.00039953665699540906",
       "public_keys": []
     },
     {
@@ -3080,7 +3080,7 @@
         "member"
       ],
       "voting_rights": 572,
-      "total_voting_power_pct": "0.00022863619845183783",
+      "total_voting_power_pct": "0.00022853496780137397",
       "public_keys": []
     },
     {
@@ -3090,7 +3090,7 @@
         "member"
       ],
       "voting_rights": 40,
-      "total_voting_power_pct": "0.000015988545346282364",
+      "total_voting_power_pct": "0.00001598146627981636",
       "public_keys": []
     },
     {
@@ -3130,7 +3130,7 @@
         "member"
       ],
       "voting_rights": 8.660000000000013,
-      "total_voting_power_pct": "0.000003461520067470137",
+      "total_voting_power_pct": "0.0000034599874495802472",
       "public_keys": []
     },
     {
@@ -3140,7 +3140,7 @@
         "member"
       ],
       "voting_rights": 2,
-      "total_voting_power_pct": "7.994272673141183e-7",
+      "total_voting_power_pct": "7.99073313990818e-7",
       "public_keys": []
     },
     {
@@ -3150,7 +3150,7 @@
         "member"
       ],
       "voting_rights": 24.990000000000002,
-      "total_voting_power_pct": "0.000009988843705089908",
+      "total_voting_power_pct": "0.000009984421058315272",
       "public_keys": []
     },
     {
@@ -3160,7 +3160,7 @@
         "member"
       ],
       "voting_rights": 1,
-      "total_voting_power_pct": "3.9971363365705915e-7",
+      "total_voting_power_pct": "3.99536656995409e-7",
       "public_keys": []
     },
     {
@@ -3170,7 +3170,7 @@
         "member"
       ],
       "voting_rights": 800,
-      "total_voting_power_pct": "0.0003197709069256473",
+      "total_voting_power_pct": "0.00031962932559632723",
       "public_keys": []
     },
     {
@@ -3181,7 +3181,7 @@
         "member"
       ],
       "voting_rights": 425,
-      "total_voting_power_pct": "0.00016987829430425012",
+      "total_voting_power_pct": "0.00016980307922304883",
       "public_keys": []
     },
     {
@@ -3191,7 +3191,7 @@
         "member"
       ],
       "voting_rights": 75,
-      "total_voting_power_pct": "0.000029978522524279436",
+      "total_voting_power_pct": "0.000029965249274655678",
       "public_keys": []
     },
     {
@@ -3201,7 +3201,7 @@
         "member"
       ],
       "voting_rights": 25,
-      "total_voting_power_pct": "0.000009992840841426478",
+      "total_voting_power_pct": "0.000009988416424885226",
       "public_keys": []
     },
     {
@@ -3231,7 +3231,7 @@
         "member"
       ],
       "voting_rights": 1075,
-      "total_voting_power_pct": "0.00042969215618133855",
+      "total_voting_power_pct": "0.00042950190627006474",
       "public_keys": []
     },
     {
@@ -3241,7 +3241,7 @@
         "member"
       ],
       "voting_rights": 225,
-      "total_voting_power_pct": "0.00008993556757283831",
+      "total_voting_power_pct": "0.00008989574782396704",
       "public_keys": []
     },
     {
@@ -3251,7 +3251,7 @@
         "member"
       ],
       "voting_rights": 33.33,
-      "total_voting_power_pct": "0.00001332245540978978",
+      "total_voting_power_pct": "0.000013316556777656983",
       "public_keys": []
     },
     {
@@ -3261,7 +3261,7 @@
         "member"
       ],
       "voting_rights": 102,
-      "total_voting_power_pct": "0.00004077079063302003",
+      "total_voting_power_pct": "0.000040752739013531724",
       "public_keys": []
     },
     {
@@ -3281,7 +3281,7 @@
         "member"
       ],
       "voting_rights": 50,
-      "total_voting_power_pct": "0.000019985681682852956",
+      "total_voting_power_pct": "0.000019976832849770452",
       "public_keys": [
         {
           "public_key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtauVtN8jJ/bf8tyS9aoICRtmyxhE5+h6VaVyNZmeCnwnBGt2WdTaqGqcFM+ydNKN2tRDNa79kbcRHz2uNWiDA8EU+k9+9qwVCYRSmyZK/EB3DWWiELghgNfLnImaIA6EiqekTT1UuJAkjv7kfuiK9wWDwcnA+9CGaGc5z3YDjB8JlTrqCPJa7XyWP0kim9KIeTyqsyy3LQxEUuuD4Hpu2A+DJl5JGpzf/D07hk+4LiddH7chqJ7y+s+DWG+1LlH3l/66hCGoQ0dCAr4uv8u6atqpizulnFwneR8xPpo5D6O80szkrg0LUC3pUuLtFPrrBQzUIjty/QzQqGuAwyhjmQIDAQAB",
@@ -3298,7 +3298,7 @@
         "member"
       ],
       "voting_rights": 1510,
-      "total_voting_power_pct": "0.0006035675868221593",
+      "total_voting_power_pct": "0.0006033003520630677",
       "public_keys": []
     },
     {
@@ -3308,7 +3308,7 @@
         "member"
       ],
       "voting_rights": 50,
-      "total_voting_power_pct": "0.000019985681682852956",
+      "total_voting_power_pct": "0.000019976832849770452",
       "public_keys": []
     },
     {
@@ -3328,7 +3328,7 @@
         "member"
       ],
       "voting_rights": 30036.19289420004,
-      "total_voting_power_pct": "0.012005875802965037",
+      "total_voting_power_pct": "0.012000560097817943",
       "public_keys": [
         {
           "public_key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA6ZczaX6AGlJ+M46Oa+ehrqYNp45cPfU3OKbU9kjVr1w5iA8/7H3qLxCnzRiyyCdBaebSwGBXMlKgzLx4AIvWJX+5/VvLbP1eoyAH5NoYlm9VGlNh6ILlCUalTHbGWS1W1kiV7qIpkMSYgZ6sUrMpB7DZDTqH0LZHBRqXsRewRaQcwVYb4dR6/FtqgQvCP0R+bMo6gFnAv1OZF/6sW1RSXftNpHov4r1R1yJY7zuz34AParz1SHo2S8Lfx9x6LKG0WHG5pZ9OUkIKQYguUEo+kDBfUx8ZQbxETmFGqbrx+eUOQWrDyePXRo5k+8YnfOoBuMahZLqkseHovqXjMWu8EQIDAQAB",
@@ -3357,7 +3357,7 @@
         "member"
       ],
       "voting_rights": 20,
-      "total_voting_power_pct": "0.000007994272673141182",
+      "total_voting_power_pct": "0.00000799073313990818",
       "public_keys": []
     },
     {
@@ -3394,7 +3394,7 @@
         "member"
       ],
       "voting_rights": 10,
-      "total_voting_power_pct": "0.000003997136336570591",
+      "total_voting_power_pct": "0.00000399536656995409",
       "public_keys": []
     },
     {
@@ -3404,7 +3404,7 @@
         "member"
       ],
       "voting_rights": 75,
-      "total_voting_power_pct": "0.000029978522524279436",
+      "total_voting_power_pct": "0.000029965249274655678",
       "public_keys": []
     },
     {
@@ -3414,7 +3414,7 @@
         "member"
       ],
       "voting_rights": 3,
-      "total_voting_power_pct": "0.0000011991409009711775",
+      "total_voting_power_pct": "0.0000011986099709862271",
       "public_keys": []
     },
     {
@@ -3434,7 +3434,7 @@
         "member"
       ],
       "voting_rights": 50,
-      "total_voting_power_pct": "0.000019985681682852956",
+      "total_voting_power_pct": "0.000019976832849770452",
       "public_keys": []
     },
     {
@@ -3444,7 +3444,7 @@
         "member"
       ],
       "voting_rights": 333.33,
-      "total_voting_power_pct": "0.0001332365455069075",
+      "total_voting_power_pct": "0.0001331775538762797",
       "public_keys": []
     },
     {
@@ -3484,7 +3484,7 @@
         "member"
       ],
       "voting_rights": 1000,
-      "total_voting_power_pct": "0.0003997136336570591",
+      "total_voting_power_pct": "0.00039953665699540906",
       "public_keys": []
     },
     {
@@ -3494,7 +3494,7 @@
         "member"
       ],
       "voting_rights": 3000,
-      "total_voting_power_pct": "0.0011991409009711775",
+      "total_voting_power_pct": "0.0011986099709862272",
       "public_keys": []
     },
     {
@@ -3504,7 +3504,7 @@
         "member"
       ],
       "voting_rights": 8555.14,
-      "total_voting_power_pct": "0.003419606095844853",
+      "total_voting_power_pct": "0.0034180920357277035",
       "public_keys": []
     },
     {
@@ -3534,7 +3534,7 @@
         "member"
       ],
       "voting_rights": 20,
-      "total_voting_power_pct": "0.000007994272673141182",
+      "total_voting_power_pct": "0.00000799073313990818",
       "public_keys": []
     },
     {
@@ -3544,7 +3544,7 @@
         "member"
       ],
       "voting_rights": 22383,
-      "total_voting_power_pct": "0.008946790262145954",
+      "total_voting_power_pct": "0.00894282899352824",
       "public_keys": []
     },
     {
@@ -3554,7 +3554,7 @@
         "member"
       ],
       "voting_rights": 1010,
-      "total_voting_power_pct": "0.0004037107699936297",
+      "total_voting_power_pct": "0.0004035320235653631",
       "public_keys": []
     },
     {
@@ -3564,7 +3564,7 @@
         "member"
       ],
       "voting_rights": 616.6700000000001,
-      "total_voting_power_pct": "0.00024649140646729867",
+      "total_voting_power_pct": "0.00024638227026935894",
       "public_keys": []
     },
     {
@@ -3574,7 +3574,7 @@
         "member"
       ],
       "voting_rights": 50,
-      "total_voting_power_pct": "0.000019985681682852956",
+      "total_voting_power_pct": "0.000019976832849770452",
       "public_keys": []
     },
     {
@@ -3584,7 +3584,7 @@
         "member"
       ],
       "voting_rights": 33.33,
-      "total_voting_power_pct": "0.00001332245540978978",
+      "total_voting_power_pct": "0.000013316556777656983",
       "public_keys": []
     },
     {
@@ -3594,7 +3594,7 @@
         "member"
       ],
       "voting_rights": 100,
-      "total_voting_power_pct": "0.00003997136336570591",
+      "total_voting_power_pct": "0.000039953665699540904",
       "public_keys": []
     },
     {
@@ -3604,7 +3604,7 @@
         "member"
       ],
       "voting_rights": 1218,
-      "total_voting_power_pct": "0.000486851205794298",
+      "total_voting_power_pct": "0.0004866356482204082",
       "public_keys": []
     },
     {
@@ -3614,7 +3614,7 @@
         "member"
       ],
       "voting_rights": 2675,
-      "total_voting_power_pct": "0.0010692339700326332",
+      "total_voting_power_pct": "0.0010687605574627192",
       "public_keys": []
     },
     {
@@ -3624,7 +3624,7 @@
         "member"
       ],
       "voting_rights": 10266,
-      "total_voting_power_pct": "0.004103460163123369",
+      "total_voting_power_pct": "0.004101643320714869",
       "public_keys": []
     },
     {
@@ -3634,7 +3634,7 @@
         "member"
       ],
       "voting_rights": 330,
-      "total_voting_power_pct": "0.00013190549910682952",
+      "total_voting_power_pct": "0.000131847096808485",
       "public_keys": []
     },
     {
@@ -3644,7 +3644,7 @@
         "member"
       ],
       "voting_rights": 1014.9900000000001,
-      "total_voting_power_pct": "0.0004057053410255785",
+      "total_voting_power_pct": "0.0004055257114837703",
       "public_keys": []
     },
     {
@@ -3654,7 +3654,7 @@
         "member"
       ],
       "voting_rights": 1779.8300000000004,
-      "total_voting_power_pct": "0.0007114223165918437",
+      "total_voting_power_pct": "0.000711107328220139",
       "public_keys": []
     },
     {
@@ -3664,7 +3664,7 @@
         "member"
       ],
       "voting_rights": 8850,
-      "total_voting_power_pct": "0.0035374656578649735",
+      "total_voting_power_pct": "0.00353589941440937",
       "public_keys": []
     },
     {
@@ -3684,7 +3684,7 @@
         "member"
       ],
       "voting_rights": 50,
-      "total_voting_power_pct": "0.000019985681682852956",
+      "total_voting_power_pct": "0.000019976832849770452",
       "public_keys": []
     },
     {
@@ -3694,7 +3694,7 @@
         "member"
       ],
       "voting_rights": 324.25,
-      "total_voting_power_pct": "0.00012960714571330143",
+      "total_voting_power_pct": "0.00012954976103076137",
       "public_keys": []
     },
     {
@@ -3704,7 +3704,7 @@
         "member"
       ],
       "voting_rights": 50,
-      "total_voting_power_pct": "0.000019985681682852956",
+      "total_voting_power_pct": "0.000019976832849770452",
       "public_keys": []
     },
     {
@@ -3715,7 +3715,7 @@
         "sentinel"
       ],
       "voting_rights": 250,
-      "total_voting_power_pct": "0.00009992840841426478",
+      "total_voting_power_pct": "0.00009988416424885227",
       "public_keys": []
     },
     {
@@ -3725,7 +3725,7 @@
         "member"
       ],
       "voting_rights": 24.990000000000002,
-      "total_voting_power_pct": "0.000009988843705089908",
+      "total_voting_power_pct": "0.000009984421058315272",
       "public_keys": []
     },
     {
@@ -3736,7 +3736,7 @@
         "member"
       ],
       "voting_rights": 2322.4733333333343,
-      "total_voting_power_pct": "0.0009283242551382893",
+      "total_voting_power_pct": "0.0009279132315609846",
       "public_keys": []
     },
     {
@@ -3746,7 +3746,7 @@
         "member"
       ],
       "voting_rights": 100,
-      "total_voting_power_pct": "0.00003997136336570591",
+      "total_voting_power_pct": "0.000039953665699540904",
       "public_keys": []
     },
     {
@@ -3756,7 +3756,7 @@
         "member"
       ],
       "voting_rights": 225,
-      "total_voting_power_pct": "0.00008993556757283831",
+      "total_voting_power_pct": "0.00008989574782396704",
       "public_keys": []
     },
     {
@@ -3766,7 +3766,7 @@
         "member"
       ],
       "voting_rights": 8.33,
-      "total_voting_power_pct": "0.0000033296145683633028",
+      "total_voting_power_pct": "0.0000033281403527717573",
       "public_keys": []
     },
     {
@@ -3786,7 +3786,7 @@
         "member"
       ],
       "voting_rights": 3775,
-      "total_voting_power_pct": "0.0015089189670553982",
+      "total_voting_power_pct": "0.001508250880157669",
       "public_keys": []
     },
     {
@@ -3796,7 +3796,7 @@
         "member"
       ],
       "voting_rights": 7730,
-      "total_voting_power_pct": "0.003089786388169067",
+      "total_voting_power_pct": "0.003088418358574512",
       "public_keys": []
     },
     {
@@ -3806,7 +3806,7 @@
         "member"
       ],
       "voting_rights": 18260,
-      "total_voting_power_pct": "0.0072987709505779",
+      "total_voting_power_pct": "0.0072955393567361694",
       "public_keys": []
     },
     {
@@ -3816,7 +3816,7 @@
         "member"
       ],
       "voting_rights": 800,
-      "total_voting_power_pct": "0.0003197709069256473",
+      "total_voting_power_pct": "0.00031962932559632723",
       "public_keys": []
     },
     {
@@ -3836,7 +3836,7 @@
         "member"
       ],
       "voting_rights": 16.66,
-      "total_voting_power_pct": "0.0000066592291367266056",
+      "total_voting_power_pct": "0.000006656280705543515",
       "public_keys": []
     },
     {
@@ -3846,7 +3846,7 @@
         "member"
       ],
       "voting_rights": 58590,
-      "total_voting_power_pct": "0.023419221795967095",
+      "total_voting_power_pct": "0.023408852733361015",
       "public_keys": []
     },
     {
@@ -3856,7 +3856,7 @@
         "member"
       ],
       "voting_rights": 75,
-      "total_voting_power_pct": "0.000029978522524279436",
+      "total_voting_power_pct": "0.000029965249274655678",
       "public_keys": []
     },
     {
@@ -3886,7 +3886,7 @@
         "member"
       ],
       "voting_rights": 200,
-      "total_voting_power_pct": "0.00007994272673141183",
+      "total_voting_power_pct": "0.00007990733139908181",
       "public_keys": []
     },
     {
@@ -3896,7 +3896,7 @@
         "member"
       ],
       "voting_rights": 155,
-      "total_voting_power_pct": "0.00006195561321684416",
+      "total_voting_power_pct": "0.0000619281818342884",
       "public_keys": []
     },
     {
@@ -3906,7 +3906,7 @@
         "member"
       ],
       "voting_rights": 50,
-      "total_voting_power_pct": "0.000019985681682852956",
+      "total_voting_power_pct": "0.000019976832849770452",
       "public_keys": []
     },
     {
@@ -3916,7 +3916,7 @@
         "member"
       ],
       "voting_rights": 50,
-      "total_voting_power_pct": "0.000019985681682852956",
+      "total_voting_power_pct": "0.000019976832849770452",
       "public_keys": []
     },
     {
@@ -3936,7 +3936,7 @@
         "member"
       ],
       "voting_rights": 416.67,
-      "total_voting_power_pct": "0.00016654867973588683",
+      "total_voting_power_pct": "0.0001664749388702771",
       "public_keys": []
     },
     {
@@ -3946,7 +3946,7 @@
         "member"
       ],
       "voting_rights": 1850,
-      "total_voting_power_pct": "0.0007394702222655594",
+      "total_voting_power_pct": "0.0007391428154415067",
       "public_keys": []
     },
     {
@@ -3966,7 +3966,7 @@
         "member"
       ],
       "voting_rights": 30243,
-      "total_voting_power_pct": "0.012088539422690439",
+      "total_voting_power_pct": "0.012083187117512155",
       "public_keys": []
     },
     {
@@ -3976,7 +3976,7 @@
         "member"
       ],
       "voting_rights": 5000,
-      "total_voting_power_pct": "0.0019985681682852955",
+      "total_voting_power_pct": "0.001997683284977045",
       "public_keys": []
     },
     {
@@ -3986,7 +3986,7 @@
         "member"
       ],
       "voting_rights": 158.33,
-      "total_voting_power_pct": "0.00006328665961692218",
+      "total_voting_power_pct": "0.00006325863890208312",
       "public_keys": []
     },
     {
@@ -3996,7 +3996,7 @@
         "member"
       ],
       "voting_rights": 16.66,
-      "total_voting_power_pct": "0.0000066592291367266056",
+      "total_voting_power_pct": "0.000006656280705543515",
       "public_keys": []
     },
     {
@@ -4016,7 +4016,7 @@
         "member"
       ],
       "voting_rights": 375,
-      "total_voting_power_pct": "0.00014989261262139718",
+      "total_voting_power_pct": "0.0001498262463732784",
       "public_keys": []
     },
     {
@@ -4026,7 +4026,7 @@
         "member"
       ],
       "voting_rights": 166.67000000000002,
-      "total_voting_power_pct": "0.00006662027132162205",
+      "total_voting_power_pct": "0.00006659077462142484",
       "public_keys": [
         {
           "public_key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAkUqth1W3tAA95M3tscNvGrNcdE5ElIHpwLF+FvRZnUEtEgt3ICamtU6cNKmf+eb+MKJldt5+w3FHbbjRuZkUiqztr2nF5uK62Hoi0raFuKkekrE64Nk9JKu7fnHps8w6VIVoshKpe+E+pse6NjBY9vEgawrw1EkJWTNtsXg8MBiiLj+TiawOBc0EQJTT4z7oNU4N5bxhtMYqIBPQ/Q75JFOByT2KC8zHR9KesCV4qzi8o26w/lOL25ozfxPGuKMGVOptgvFWKcUBuVpyC/+YCQzyJ9KvHJg93pghVAUduc6ruMRIlsoKkvUy96/912vlJqSWRe+926KKg+AZVpo5BwIDAQAB",
@@ -4069,7 +4069,7 @@
         "member"
       ],
       "voting_rights": 1000,
-      "total_voting_power_pct": "0.0003997136336570591",
+      "total_voting_power_pct": "0.00039953665699540906",
       "public_keys": []
     },
     {
@@ -4089,7 +4089,7 @@
         "member"
       ],
       "voting_rights": 2978.58,
-      "total_voting_power_pct": "0.0011905790349382433",
+      "total_voting_power_pct": "0.0011900518957933853",
       "public_keys": []
     },
     {
@@ -4109,7 +4109,7 @@
         "member"
       ],
       "voting_rights": 11661,
-      "total_voting_power_pct": "0.004661060682074967",
+      "total_voting_power_pct": "0.004658996957223465",
       "public_keys": []
     },
     {
@@ -4129,7 +4129,7 @@
         "member"
       ],
       "voting_rights": 5432.66,
-      "total_voting_power_pct": "0.0021715082690233587",
+      "total_voting_power_pct": "0.002170546814992679",
       "public_keys": []
     },
     {
@@ -4172,7 +4172,7 @@
         "member"
       ],
       "voting_rights": 1200,
-      "total_voting_power_pct": "0.000479656360388471",
+      "total_voting_power_pct": "0.00047944398839449084",
       "public_keys": []
     },
     {
@@ -4183,7 +4183,7 @@
         "member"
       ],
       "voting_rights": 9836.92,
-      "total_voting_power_pct": "0.003931951037193798",
+      "total_voting_power_pct": "0.003930210131931279",
       "public_keys": []
     },
     {
@@ -4210,7 +4210,7 @@
         "member"
       ],
       "voting_rights": 1600,
-      "total_voting_power_pct": "0.0006395418138512946",
+      "total_voting_power_pct": "0.0006392586511926545",
       "public_keys": []
     },
     {
@@ -4220,7 +4220,7 @@
         "member"
       ],
       "voting_rights": 120,
-      "total_voting_power_pct": "0.0000479656360388471",
+      "total_voting_power_pct": "0.000047944398839449084",
       "public_keys": []
     },
     {
@@ -4230,7 +4230,7 @@
         "member"
       ],
       "voting_rights": 11045,
-      "total_voting_power_pct": "0.0044148370837422185",
+      "total_voting_power_pct": "0.004412882376514293",
       "public_keys": []
     },
     {
@@ -4240,7 +4240,7 @@
         "member"
       ],
       "voting_rights": 50,
-      "total_voting_power_pct": "0.000019985681682852956",
+      "total_voting_power_pct": "0.000019976832849770452",
       "public_keys": []
     },
     {
@@ -4270,7 +4270,7 @@
         "member"
       ],
       "voting_rights": 966.67,
-      "total_voting_power_pct": "0.00038639117824726936",
+      "total_voting_power_pct": "0.00038622010021775206",
       "public_keys": []
     },
     {
@@ -4280,7 +4280,7 @@
         "member"
       ],
       "voting_rights": 651.34,
-      "total_voting_power_pct": "0.0002603494781461889",
+      "total_voting_power_pct": "0.0002602342061673897",
       "public_keys": []
     },
     {
@@ -4290,7 +4290,7 @@
         "member"
       ],
       "voting_rights": 1310,
-      "total_voting_power_pct": "0.0005236248600907474",
+      "total_voting_power_pct": "0.0005233930206639859",
       "public_keys": []
     },
     {
@@ -4301,7 +4301,7 @@
         "sentinel"
       ],
       "voting_rights": 27689.149999999994,
-      "total_voting_power_pct": "0.011067730759375357",
+      "total_voting_power_pct": "0.011062830426044428",
       "public_keys": [
         {
           "public_key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAo0ByUI93AXx1PjK2O5AOCGPNwMkAWPlznMShm4Iv4qvVcYvGZDL0kUDtKAPs9S19/B+iuPAT6u13x2mCPFMB0jJmBRodm1bznbzq+Yt7D2pMExpeAyc+lWnuImUUs94tx1A5AnLvmI+UboDC10WEhPdv9rww9+olsUT7SezJfwxejAeesRMeRdQ45Uof88117NU+1ZK6+xKIMQ3cqu/wK8BtluzpzRzvwcIKh9GyFBosviXBQ72BkReWK7h8+fhVh3qx6FaXmWNvzOsU/9Y3YqFc+albZOzh3GGAuJzyfyaPsejUS6ok2yMzWtUFEzPt8iwyW4F5w0rGZRvA1SqzEwIDAQAB",
@@ -4324,7 +4324,7 @@
         "member"
       ],
       "voting_rights": 25,
-      "total_voting_power_pct": "0.000009992840841426478",
+      "total_voting_power_pct": "0.000009988416424885226",
       "public_keys": []
     },
     {
@@ -4334,7 +4334,7 @@
         "member"
       ],
       "voting_rights": 891.66,
-      "total_voting_power_pct": "0.0003564086585866533",
+      "total_voting_power_pct": "0.0003562508555765264",
       "public_keys": []
     },
     {
@@ -4344,7 +4344,7 @@
         "member"
       ],
       "voting_rights": 5875,
-      "total_voting_power_pct": "0.0023483175977352224",
+      "total_voting_power_pct": "0.002347277859848028",
       "public_keys": []
     },
     {
@@ -4354,7 +4354,7 @@
         "member"
       ],
       "voting_rights": 10960.66,
-      "total_voting_power_pct": "0.004381125235879582",
+      "total_voting_power_pct": "0.0043791854548633",
       "public_keys": []
     },
     {
@@ -4364,7 +4364,7 @@
         "member"
       ],
       "voting_rights": 2558.34,
-      "total_voting_power_pct": "0.0010226033775302006",
+      "total_voting_power_pct": "0.0010221506110576347",
       "public_keys": []
     },
     {
@@ -4444,7 +4444,7 @@
         "member"
       ],
       "voting_rights": 450,
-      "total_voting_power_pct": "0.00017987113514567662",
+      "total_voting_power_pct": "0.00017979149564793407",
       "public_keys": []
     },
     {
@@ -4454,7 +4454,7 @@
         "member"
       ],
       "voting_rights": 8.33,
-      "total_voting_power_pct": "0.0000033296145683633028",
+      "total_voting_power_pct": "0.0000033281403527717573",
       "public_keys": []
     },
     {
@@ -4494,7 +4494,7 @@
         "member"
       ],
       "voting_rights": 2669.8999999999996,
-      "total_voting_power_pct": "0.001067195430500982",
+      "total_voting_power_pct": "0.0010667229205120424",
       "public_keys": []
     },
     {
@@ -4504,7 +4504,7 @@
         "member"
       ],
       "voting_rights": 5200,
-      "total_voting_power_pct": "0.0020785108950167074",
+      "total_voting_power_pct": "0.002077590616376127",
       "public_keys": []
     },
     {
@@ -4574,7 +4574,7 @@
         "member"
       ],
       "voting_rights": 1850,
-      "total_voting_power_pct": "0.0007394702222655594",
+      "total_voting_power_pct": "0.0007391428154415067",
       "public_keys": []
     },
     {
@@ -4584,7 +4584,7 @@
         "member"
       ],
       "voting_rights": 1100,
-      "total_voting_power_pct": "0.00043968499702276505",
+      "total_voting_power_pct": "0.0004394903226949499",
       "public_keys": []
     },
     {
@@ -4594,7 +4594,7 @@
         "member"
       ],
       "voting_rights": 277.67,
-      "total_voting_power_pct": "0.00011098848465755561",
+      "total_voting_power_pct": "0.00011093934354791523",
       "public_keys": []
     },
     {
@@ -4604,7 +4604,7 @@
         "member"
       ],
       "voting_rights": 15009.67,
-      "total_voting_power_pct": "0.005999569735693351",
+      "total_voting_power_pct": "0.005996913374404281",
       "public_keys": []
     },
     {
@@ -4614,7 +4614,7 @@
         "member"
       ],
       "voting_rights": 9569.82,
-      "total_voting_power_pct": "0.0038251875256439974",
+      "total_voting_power_pct": "0.003823493890847805",
       "public_keys": []
     },
     {
@@ -4624,7 +4624,7 @@
         "member"
       ],
       "voting_rights": 6285.33,
-      "total_voting_power_pct": "0.0025123320930337235",
+      "total_voting_power_pct": "0.002511219736312954",
       "public_keys": []
     },
     {
@@ -4634,7 +4634,7 @@
         "member"
       ],
       "voting_rights": 652.78,
-      "total_voting_power_pct": "0.00026092506577865505",
+      "total_voting_power_pct": "0.0002608095389534631",
       "public_keys": []
     },
     {
@@ -4645,7 +4645,7 @@
         "sentinel"
       ],
       "voting_rights": 18.33,
-      "total_voting_power_pct": "0.000007326750904933893",
+      "total_voting_power_pct": "0.000007323506922725847",
       "public_keys": [
         {
           "public_key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA4WhcrS0l8HjG3kAoE0jBGm0PG8ArIfiLLcE4p9LGL1Z4iuFXOr0+wftjxKerBdqbznLqI0A0tRiNpMEFZMimN15DszxUYEusUM/4I2a8brwGgv4sg+IiJNQ+Q7MxzGB2A3jaRSIDIyxCEKN/Xto/rYbtbiffgk7ZS0dfnenuvnNwFWv7uU8e0vAIh0xqGumagBH8Fa1NhjACQQGifyRdwFq719M+Ll4dHfhnkE1UhjnqOhAUSB6nW1J4nACKEGFMRG04beNu8cxj8CKzdRCFnkcVILwo7Gxg8ErhveBgI4eEouTZz5ZhX+C1v6m6wSukXveJiGz7HPi7hzBeSOEU9wIDAQAB",
@@ -4746,7 +4746,7 @@
         "member"
       ],
       "voting_rights": 10202.240000000005,
-      "total_voting_power_pct": "0.004077974421841397",
+      "total_voting_power_pct": "0.004076168863464844",
       "public_keys": []
     },
     {
@@ -4756,7 +4756,7 @@
         "member"
       ],
       "voting_rights": 608.34,
-      "total_voting_power_pct": "0.00024316179189893535",
+      "total_voting_power_pct": "0.00024305412991658715",
       "public_keys": []
     },
     {
@@ -4786,7 +4786,7 @@
         "member"
       ],
       "voting_rights": 62228.00000000001,
-      "total_voting_power_pct": "0.02487337999521148",
+      "total_voting_power_pct": "0.024862367091510316",
       "public_keys": []
     },
     {
@@ -4796,7 +4796,7 @@
         "member"
       ],
       "voting_rights": 250,
-      "total_voting_power_pct": "0.00009992840841426478",
+      "total_voting_power_pct": "0.00009988416424885227",
       "public_keys": []
     },
     {
@@ -4806,7 +4806,7 @@
         "member"
       ],
       "voting_rights": 50,
-      "total_voting_power_pct": "0.000019985681682852956",
+      "total_voting_power_pct": "0.000019976832849770452",
       "public_keys": []
     },
     {
@@ -4816,7 +4816,7 @@
         "member"
       ],
       "voting_rights": 504,
-      "total_voting_power_pct": "0.0002014556713631578",
+      "total_voting_power_pct": "0.00020136647512568616",
       "public_keys": []
     },
     {
@@ -4826,7 +4826,7 @@
         "member"
       ],
       "voting_rights": 77,
-      "total_voting_power_pct": "0.00003077794979159355",
+      "total_voting_power_pct": "0.000030764322588646495",
       "public_keys": []
     },
     {
@@ -4836,7 +4836,7 @@
         "member"
       ],
       "voting_rights": 10161.33,
-      "total_voting_power_pct": "0.004061622137088485",
+      "total_voting_power_pct": "0.0040598238188271595",
       "public_keys": []
     },
     {
@@ -4846,7 +4846,7 @@
         "member"
       ],
       "voting_rights": 5250,
-      "total_voting_power_pct": "0.0020984965766995605",
+      "total_voting_power_pct": "0.0020975674492258976",
       "public_keys": []
     },
     {
@@ -4856,7 +4856,7 @@
         "member"
       ],
       "voting_rights": 403,
-      "total_voting_power_pct": "0.00016108459436379484",
+      "total_voting_power_pct": "0.00016101327276914985",
       "public_keys": []
     },
     {
@@ -4866,7 +4866,7 @@
         "member"
       ],
       "voting_rights": 16.67,
-      "total_voting_power_pct": "0.000006663226273063177",
+      "total_voting_power_pct": "0.000006660276072113469",
       "public_keys": []
     },
     {
@@ -4876,7 +4876,7 @@
         "member"
       ],
       "voting_rights": 316.67,
-      "total_voting_power_pct": "0.00012657731637018093",
+      "total_voting_power_pct": "0.00012652127317073618",
       "public_keys": []
     },
     {
@@ -4886,7 +4886,7 @@
         "member"
       ],
       "voting_rights": 1235,
-      "total_voting_power_pct": "0.000493646337566468",
+      "total_voting_power_pct": "0.0004934277713893302",
       "public_keys": []
     },
     {
@@ -4896,7 +4896,7 @@
         "member"
       ],
       "voting_rights": 50692.408375,
-      "total_voting_power_pct": "0.020262446750398785",
+      "total_voting_power_pct": "0.020253475377193575",
       "public_keys": []
     },
     {
@@ -4906,7 +4906,7 @@
         "member"
       ],
       "voting_rights": 1000,
-      "total_voting_power_pct": "0.0003997136336570591",
+      "total_voting_power_pct": "0.00039953665699540906",
       "public_keys": []
     },
     {
@@ -4926,7 +4926,7 @@
         "member"
       ],
       "voting_rights": 335,
-      "total_voting_power_pct": "0.0001339040672751148",
+      "total_voting_power_pct": "0.00013384478009346204",
       "public_keys": []
     },
     {
@@ -4936,7 +4936,7 @@
         "member"
       ],
       "voting_rights": 16.66,
-      "total_voting_power_pct": "0.0000066592291367266056",
+      "total_voting_power_pct": "0.000006656280705543515",
       "public_keys": []
     },
     {
@@ -4946,7 +4946,7 @@
         "member"
       ],
       "voting_rights": 175.00000000000003,
-      "total_voting_power_pct": "0.00006994988588998536",
+      "total_voting_power_pct": "0.00006991891497419659",
       "public_keys": []
     },
     {
@@ -4956,7 +4956,7 @@
         "member"
       ],
       "voting_rights": 1050,
-      "total_voting_power_pct": "0.0004196993153399121",
+      "total_voting_power_pct": "0.0004195134898451795",
       "public_keys": []
     },
     {
@@ -4966,7 +4966,7 @@
         "member"
       ],
       "voting_rights": 198.34000000000003,
-      "total_voting_power_pct": "0.00007927920209954112",
+      "total_voting_power_pct": "0.00007924410054846944",
       "public_keys": []
     },
     {
@@ -4976,7 +4976,7 @@
         "member"
       ],
       "voting_rights": 5000,
-      "total_voting_power_pct": "0.0019985681682852955",
+      "total_voting_power_pct": "0.001997683284977045",
       "public_keys": []
     },
     {
@@ -4986,7 +4986,7 @@
         "member"
       ],
       "voting_rights": 1300,
-      "total_voting_power_pct": "0.0005196277237541769",
+      "total_voting_power_pct": "0.0005193976540940318",
       "public_keys": []
     },
     {
@@ -4996,7 +4996,7 @@
         "member"
       ],
       "voting_rights": 25,
-      "total_voting_power_pct": "0.000009992840841426478",
+      "total_voting_power_pct": "0.000009988416424885226",
       "public_keys": []
     },
     {
@@ -5006,7 +5006,7 @@
         "member"
       ],
       "voting_rights": 150,
-      "total_voting_power_pct": "0.00005995704504855887",
+      "total_voting_power_pct": "0.000059930498549311355",
       "public_keys": []
     },
     {
@@ -5016,7 +5016,7 @@
         "member"
       ],
       "voting_rights": 100,
-      "total_voting_power_pct": "0.00003997136336570591",
+      "total_voting_power_pct": "0.000039953665699540904",
       "public_keys": []
     },
     {
@@ -5026,7 +5026,7 @@
         "member"
       ],
       "voting_rights": 100,
-      "total_voting_power_pct": "0.00003997136336570591",
+      "total_voting_power_pct": "0.000039953665699540904",
       "public_keys": []
     },
     {
@@ -5036,7 +5036,7 @@
         "member"
       ],
       "voting_rights": 10,
-      "total_voting_power_pct": "0.000003997136336570591",
+      "total_voting_power_pct": "0.00000399536656995409",
       "public_keys": []
     },
     {
@@ -5046,7 +5046,7 @@
         "member"
       ],
       "voting_rights": 50,
-      "total_voting_power_pct": "0.000019985681682852956",
+      "total_voting_power_pct": "0.000019976832849770452",
       "public_keys": []
     },
     {
@@ -5056,7 +5056,7 @@
         "member"
       ],
       "voting_rights": 5100,
-      "total_voting_power_pct": "0.0020385395316510017",
+      "total_voting_power_pct": "0.0020376369506765863",
       "public_keys": []
     },
     {
@@ -5066,7 +5066,7 @@
         "member"
       ],
       "voting_rights": 5278.33,
-      "total_voting_power_pct": "0.002109820463941065",
+      "total_voting_power_pct": "0.0021088863227185775",
       "public_keys": []
     }
   ]
