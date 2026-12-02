@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T18:48:51.071Z",
+  "generated_at": "2026-12-02T19:06:19.542Z",
   "source": "treasury-cache-publisher",
-  "trigger": "cron",
+  "trigger": "manual",
   "schema_version": 5,
   "items": [
     {
@@ -1234,7 +1234,7 @@
       }
     },
     {
-      "currency": "Label Maker",
+      "currency": "SUPVAN T50M Pro Bluetooth Label Maker (ASIN B0DQKVML4J)",
       "unit_weight_g": null,
       "unit_cost_usd": 44.99,
       "inventory_type": null,
@@ -1642,7 +1642,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1665.9566,
+      "unit_cost_usd": 1665.8553000000002,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2053,8 +2053,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1665.9566,
-          "total_value_usd": 7.915963973754818e-11
+          "unit_cost_usd": 1665.8553000000002,
+          "total_value_usd": 7.915482636395526e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -2071,18 +2071,18 @@
           "total_value_usd": 6.3
         },
         {
-          "currency": "Label Maker",
-          "amount": 1,
-          "ledger": "Main Ledger",
-          "unit_cost_usd": 44.99,
-          "total_value_usd": 44.99
-        },
-        {
           "currency": "RMB (CNY, ¥)",
           "amount": 1000,
           "ledger": "Main Ledger",
           "unit_cost_usd": 0.15,
           "total_value_usd": 150
+        },
+        {
+          "currency": "SUPVAN T50M Pro Bluetooth Label Maker (ASIN B0DQKVML4J)",
+          "amount": 1,
+          "ledger": "Main Ledger",
+          "unit_cost_usd": 44.99,
+          "total_value_usd": 44.99
         },
         {
           "currency": "USD",
@@ -4812,13 +4812,6 @@
           "total_value_usd": 7.59
         },
         {
-          "currency": "Label Maker",
-          "amount": 1,
-          "ledger": "Main Ledger",
-          "unit_cost_usd": 44.99,
-          "total_value_usd": 44.99
-        },
-        {
           "currency": "Main Ledger equity holdings",
           "amount": 7.534848947499999,
           "ledger": "Main Ledger",
@@ -4839,6 +4832,13 @@
           "ledger": "Main Ledger",
           "unit_cost_usd": 0.554,
           "total_value_usd": 19.39
+        },
+        {
+          "currency": "SUPVAN T50M Pro Bluetooth Label Maker (ASIN B0DQKVML4J)",
+          "amount": 1,
+          "ledger": "Main Ledger",
+          "unit_cost_usd": 44.99,
+          "total_value_usd": 44.99
         },
         {
           "currency": "Sticker Mule 4x2in custom rectangle label (per piece, order R384751187)",
