@@ -5,15 +5,15 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-03T18:49:07.786Z` |
-| Trigger | `cron` |
+| Generated at | `2026-12-03T19:48:13.993Z` |
+| Trigger | `process_sales` |
 | Schema version | `5` |
 | Item types | 117 |
 | Total units | 19744.31276776174 |
 | Total value USD | $37465.36 |
 | Ledgers processed | 16 |
 | Managers | 46 |
-| QR codes assigned | 1313 |
+| QR codes assigned | 1312 |
 
 ## Items (117, sorted by total quantity)
 
@@ -135,7 +135,7 @@
 | Winnowing and Cracking Machine from Rusty | — | — | 1 | $400.00 | $400.00 | Main Ledger: 1 |
 | Cacao Almonds KG - Organic | — | — | 0.6535149999999996 | $100.89 | $65.93 | Main Ledger: 0.6535149999999996 |
 | Caramelized Cacao Beans (KG) + CP340993299BR San Francisco AGL10 | — | — | 0.17 | $36.75 | $6.25 | AGL10: 0.17 |
-| ETH | — | — | 4.751602757091522e-14 | $1576.77 | $0.00 | Main Ledger: 4.751602757091522e-14 |
+| ETH | — | — | 4.751602757091522e-14 | $1573.00 | $0.00 | Main Ledger: 4.751602757091522e-14 |
 
 ## Per-ledger totals
 
@@ -174,7 +174,7 @@
 | Jae Nice | 1 | 7 | 8 |
 | Jenifer Runnion | 1 | 10 | 10 |
 | Kelly Springer | 2 | 10 | 9 |
-| Kirsten Ritschel | 33 | 1645.5546081849998 | 85 |
+| Kirsten Ritschel | 33 | 1645.5546081849998 | 84 |
 | Linda Ford | 1 | 14 | — |
 | Lumin Earth Apothecary - Summer and Sierra | 2 | 72.91 | 2 |
 | Matheus Reis | 22 | 1271.585122798 | 268 |
