@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T19:49:46.064Z",
+  "generated_at": "2026-12-03T20:48:37.412Z",
   "source": "treasury-cache-publisher",
-  "trigger": "sales_update_agl",
+  "trigger": "cron",
   "schema_version": 5,
   "items": [
     {
@@ -12,12 +12,12 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7077.993641567385,
-      "total_value_usd": 7077.99,
+      "total_quantity": 7107.993641567385,
+      "total_value_usd": 7107.99,
       "ledgers": {
         "Main Ledger": 1931.512305286227,
         "AGL6": 1352.5853362811577,
-        "AGL8": 93.19000000000003,
+        "AGL8": 123.19000000000003,
         "AGL13": 73.6,
         "AGL10": 347.83,
         "AGL14": 764.5,
@@ -1642,7 +1642,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1575.5911,
+      "unit_cost_usd": 1603.4245,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -1937,10 +1937,10 @@
         },
         {
           "currency": "[AGL8] USD",
-          "amount": 25.19000000000003,
+          "amount": 55.190000000000026,
           "ledger": "AGL8",
           "unit_cost_usd": 1,
-          "total_value_usd": 25.19
+          "total_value_usd": 55.19
         },
         {
           "currency": "[BEC] USD",
@@ -2053,8 +2053,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1575.5911,
-          "total_value_usd": 7.486583014808864e-11
+          "unit_cost_usd": 1603.4245,
+          "total_value_usd": 7.618836274988095e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -11385,8 +11385,8 @@
   ],
   "totals": {
     "item_types": 117,
-    "total_units": 19744.31276776174,
-    "total_value_usd": 37465.36,
+    "total_units": 19774.31276776174,
+    "total_value_usd": 37495.36,
     "ledgers_processed": 16,
     "managers_count": 46,
     "qr_codes_assigned": 1312
