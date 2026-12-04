@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T22:49:21.727Z",
+  "generated_at": "2026-12-04T22:54:45.425Z",
   "source": "treasury-cache-publisher",
-  "trigger": "expense_processing",
+  "trigger": "process_sales",
   "schema_version": 5,
   "items": [
     {
@@ -12,10 +12,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7107.92989207413,
-      "total_value_usd": 7107.93,
+      "total_quantity": 7095.969892074129,
+      "total_value_usd": 7095.97,
       "ledgers": {
-        "Main Ledger": 1931.448555792973,
+        "Main Ledger": 1919.4885557929729,
         "AGL6": 1352.5853362811577,
         "AGL8": 123.19000000000003,
         "AGL13": 73.6,
@@ -1642,7 +1642,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1447.5818000000002,
+      "unit_cost_usd": 1418.0429000000001,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2053,8 +2053,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1447.5818000000002,
-          "total_value_usd": 6.878333671995508e-11
+          "unit_cost_usd": 1418.0429000000001,
+          "total_value_usd": 6.737976553314058e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -2086,10 +2086,10 @@
         },
         {
           "currency": "USD",
-          "amount": 1609.628555792973,
+          "amount": 1597.668555792973,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 1609.628555792973
+          "total_value_usd": 1597.668555792973
         },
         {
           "currency": "USD - provisions for voting rights cash out",
@@ -2635,6 +2635,18 @@
           "status": "MINTED",
           "currency": "8 Ounce Package Kraft Pouch - Ilheus, Brazil 2024",
           "ledger_shortcut": "https://agroverse.shop/shipments/agl4"
+        },
+        {
+          "qr_code": "2024PAULO_20251002",
+          "status": "MINTED",
+          "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Paulo 2024 | Santos 018-2025 016-2025 || Ilheus - AGL8 + 047-3175-3223 - San Francisco",
+          "ledger_shortcut": "https://agroverse.shop/agl8"
+        },
+        {
+          "qr_code": "2024PAULO_20251003",
+          "status": "MINTED",
+          "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Paulo 2024 | Santos 018-2025 016-2025 || Ilheus - AGL8 + 047-3175-3223 - San Francisco",
+          "ledger_shortcut": "https://agroverse.shop/agl8"
         },
         {
           "qr_code": "2024OS_2025051022_N_2",
@@ -4980,24 +4992,6 @@
           "status": "MINTED",
           "currency": "8 Ounce Package Kraft Pouch - Ilheus, Brazil 2024",
           "ledger_shortcut": "https://agroverse.shop/shipments/agl4"
-        },
-        {
-          "qr_code": "2024PAULO_20251001",
-          "status": "MINTED",
-          "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Paulo 2024 | Santos 018-2025 016-2025 || Ilheus - AGL8 + 047-3175-3223 - San Francisco",
-          "ledger_shortcut": "https://agroverse.shop/agl8"
-        },
-        {
-          "qr_code": "2024PAULO_20251002",
-          "status": "MINTED",
-          "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Paulo 2024 | Santos 018-2025 016-2025 || Ilheus - AGL8 + 047-3175-3223 - San Francisco",
-          "ledger_shortcut": "https://agroverse.shop/agl8"
-        },
-        {
-          "qr_code": "2024PAULO_20251003",
-          "status": "MINTED",
-          "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Paulo 2024 | Santos 018-2025 016-2025 || Ilheus - AGL8 + 047-3175-3223 - San Francisco",
-          "ledger_shortcut": "https://agroverse.shop/agl8"
         },
         {
           "qr_code": "2024PAULO_20251004",
@@ -11385,10 +11379,10 @@
   ],
   "totals": {
     "item_types": 117,
-    "total_units": 19774.312767761745,
-    "total_value_usd": 37495.36,
+    "total_units": 19762.352767761742,
+    "total_value_usd": 37483.4,
     "ledgers_processed": 16,
     "managers_count": 46,
-    "qr_codes_assigned": 1312
+    "qr_codes_assigned": 1311
   }
 }
