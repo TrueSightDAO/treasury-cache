@@ -5,15 +5,15 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-04T22:54:45.425Z` |
-| Trigger | `process_sales` |
+| Generated at | `2026-12-04T22:55:12.640Z` |
+| Trigger | `sales_update_agl` |
 | Schema version | `5` |
 | Item types | 117 |
 | Total units | 19762.352767761742 |
 | Total value USD | $37483.40 |
 | Ledgers processed | 16 |
 | Managers | 46 |
-| QR codes assigned | 1311 |
+| QR codes assigned | 1308 |
 
 ## Items (117, sorted by total quantity)
 
@@ -165,7 +165,7 @@
 | Edge and Node | 4 | 31 | — |
 | Elinor Janelle | 1 | 1 | 4 |
 | Elora - Eugene Oregon | 2 | 9 | — |
-| Gary Teh | 34 | 8586.719036778748 | 326 |
+| Gary Teh | 34 | 8586.719036778748 | 323 |
 | Gergana - The Way Home Shop | 1 | 5 | 5 |
 | Go Ask Alice - Niccolina Ammerman | 2 | 14 | 14 |
 | HackerDojo | 1 | 5 | 5 |
