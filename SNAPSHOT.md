@@ -5,11 +5,11 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-04T02:48:35.518Z` |
+| Generated at | `2026-12-04T03:48:36.771Z` |
 | Trigger | `cron` |
 | Schema version | `5` |
 | Item types | 117 |
-| Total units | 19774.31276776174 |
+| Total units | 19774.312767761745 |
 | Total value USD | $37495.36 |
 | Ledgers processed | 16 |
 | Managers | 46 |
@@ -19,7 +19,7 @@
 
 | Currency | Inventory type | Unit format | Units | Unit cost USD | Total value USD | Ledgers |
 |---|---|---|---:|---:|---:|---|
-| USD | — | — | 7107.993641567385 | $1.00 | $7107.99 | AGL10: 347.83, AGL13: 73.6, AGL14: 764.5, AGL15: 2405.6559999999995, AGL6: 1352.5853362811577, AGL8: 123.19000000000003, BEC: 93.12, Main Ledger: 1931.512305286227, SEF1: 16 |
+| USD | — | — | 7107.92989207413 | $1.00 | $7107.93 | AGL10: 347.83, AGL13: 73.6, AGL14: 764.5, AGL15: 2405.6559999999995, AGL6: 1352.5853362811577, AGL8: 123.19000000000003, BEC: 93.12, Main Ledger: 1931.448555792973, SEF1: 16 |
 | Cacao Nibs Kraft Pouch - V2 | Packaging Material | Bulk | 2364 | $0.70 | $1662.65 | Main Ledger: 2364 |
 | AGL13 equity holdings | — | — | 2221.5297592375 | $1.00 | $2221.53 | AGL15: 2214.61, Main Ledger: 6.919759237499999 |
 | RMB (CNY, ¥) | — | — | 1000 | $0.15 | $150.00 | Main Ledger: 1000 |
@@ -51,7 +51,7 @@
 | Joyberg kraft cash envelope 6.5x3.2in (per piece, Amazon 111-2611520-6121033) | — | — | 89 | $0.07 | $6.27 | Main Ledger: 89 |
 | Cacao Nibs (KG) - Ilheus, Brazil 2024 + 047-3175-3223 - San Francisco | Cacao Nib | Bulk | 74 | $42.08 | $3114.13 | Main Ledger: 74 |
 | USDT | — | — | 66.9280758999999 | $1.00 | $66.93 | Main Ledger: 66.9280758999999 |
-| USD - provisions for voting rights cash out | — | — | 59.84990431136777 | $1.00 | $59.85 | Main Ledger: 59.84990431136777 |
+| USD - provisions for voting rights cash out | — | — | 59.91365380462185 | $1.00 | $59.91 | Main Ledger: 59.91365380462185 |
 | Cacao Mass Bar (loose grams) - AGL2 | Cacao Mass | Bulk | 50 | $0.03 | $1.55 | Main Ledger: 50 |
 | Chocolate Mold from Rusty | — | — | 50 | $10.00 | $500.00 | Main Ledger: 50 |
 | Ceremonial Cacao Kraft Pouch - 20250219006 + Cacao Mass Bar CP340993299BR  San Francisco | — | — | 38 | $9.02 | $342.73 | Main Ledger: 38 |
@@ -135,7 +135,7 @@
 | Winnowing and Cracking Machine from Rusty | — | — | 1 | $400.00 | $400.00 | Main Ledger: 1 |
 | Cacao Almonds KG - Organic | — | — | 0.6535149999999996 | $100.89 | $65.93 | Main Ledger: 0.6535149999999996 |
 | Caramelized Cacao Beans (KG) + CP340993299BR San Francisco AGL10 | — | — | 0.17 | $36.75 | $6.25 | AGL10: 0.17 |
-| ETH | — | — | 4.751602757091522e-14 | $1590.22 | $0.00 | Main Ledger: 4.751602757091522e-14 |
+| ETH | — | — | 4.751602757091522e-14 | $1591.99 | $0.00 | Main Ledger: 4.751602757091522e-14 |
 
 ## Per-ledger totals
 
