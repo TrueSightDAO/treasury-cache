@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T22:58:11.179Z",
+  "generated_at": "2026-12-04T22:58:28.920Z",
   "source": "treasury-cache-publisher",
-  "trigger": "sales_update_agl",
+  "trigger": "process_sales",
   "schema_version": 5,
   "items": [
     {
@@ -12,12 +12,12 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7135.969892074129,
-      "total_value_usd": 7135.97,
+      "total_quantity": 7155.969892074129,
+      "total_value_usd": 7155.97,
       "ledgers": {
         "Main Ledger": 1919.4885557929729,
         "AGL6": 1352.5853362811577,
-        "AGL8": 163.19000000000003,
+        "AGL8": 183.19000000000003,
         "AGL13": 73.6,
         "AGL10": 347.83,
         "AGL14": 764.5,
@@ -1937,10 +1937,10 @@
         },
         {
           "currency": "[AGL8] USD",
-          "amount": 95.19000000000003,
+          "amount": 115.19000000000003,
           "ledger": "AGL8",
           "unit_cost_usd": 1,
-          "total_value_usd": 95.19
+          "total_value_usd": 115.19
         },
         {
           "currency": "[BEC] USD",
@@ -11349,8 +11349,8 @@
   ],
   "totals": {
     "item_types": 117,
-    "total_units": 19802.352767761742,
-    "total_value_usd": 37523.4,
+    "total_units": 19822.352767761742,
+    "total_value_usd": 37543.4,
     "ledgers_processed": 16,
     "managers_count": 46,
     "qr_codes_assigned": 1306
