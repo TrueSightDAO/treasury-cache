@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:48:39.230Z",
+  "generated_at": "2026-12-04T20:48:37.378Z",
   "source": "treasury-cache-publisher",
   "trigger": "cron",
   "schema_version": 5,
@@ -1642,7 +1642,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1549.1544000000001,
+      "unit_cost_usd": 1524.595,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2053,8 +2053,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1549.1544000000001,
-          "total_value_usd": 7.360966318200463e-11
+          "unit_cost_usd": 1524.595,
+          "total_value_usd": 7.244269805447949e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
