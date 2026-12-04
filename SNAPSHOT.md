@@ -5,8 +5,8 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-04T22:48:37.041Z` |
-| Trigger | `cron` |
+| Generated at | `2026-12-04T22:49:21.727Z` |
+| Trigger | `expense_processing` |
 | Schema version | `5` |
 | Item types | 117 |
 | Total units | 19774.312767761745 |
