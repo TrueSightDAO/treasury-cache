@@ -5,7 +5,7 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-04T22:57:58.056Z` |
+| Generated at | `2026-12-04T22:58:11.179Z` |
 | Trigger | `sales_update_agl` |
 | Schema version | `5` |
 | Item types | 117 |
