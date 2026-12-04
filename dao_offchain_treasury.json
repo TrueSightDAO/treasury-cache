@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T22:48:37.041Z",
+  "generated_at": "2026-12-04T22:49:21.727Z",
   "source": "treasury-cache-publisher",
-  "trigger": "cron",
+  "trigger": "expense_processing",
   "schema_version": 5,
   "items": [
     {
