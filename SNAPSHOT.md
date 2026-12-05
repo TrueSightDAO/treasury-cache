@@ -5,12 +5,12 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-05T02:38:15.198Z` |
-| Trigger | `process_sales` |
+| Generated at | `2026-12-05T02:40:14.820Z` |
+| Trigger | `capital_injection` |
 | Schema version | `5` |
 | Item types | 117 |
-| Total units | 19880.352767761742 |
-| Total value USD | $37595.22 |
+| Total units | 24269.712767761743 |
+| Total value USD | $41984.58 |
 | Ledgers processed | 16 |
 | Managers | 46 |
 | QR codes assigned | 1306 |
@@ -19,7 +19,7 @@
 
 | Currency | Inventory type | Unit format | Units | Unit cost USD | Total value USD | Ledgers |
 |---|---|---|---:|---:|---:|---|
-| USD | — | — | 7215.969892074129 | $1.00 | $7215.97 | AGL10: 347.83, AGL13: 93.6, AGL14: 764.5, AGL15: 2405.6559999999995, AGL6: 1352.5853362811577, AGL8: 213.19000000000003, BEC: 93.12, Main Ledger: 1929.4885557929729, SEF1: 16 |
+| USD | — | — | 11605.329892074129 | $1.00 | $11605.33 | AGL10: 347.83, AGL13: 93.6, AGL14: 764.5, AGL15: 2405.6559999999995, AGL16: 4389.36, AGL6: 1352.5853362811577, AGL8: 213.19000000000003, BEC: 93.12, Main Ledger: 1929.4885557929729, SEF1: 16 |
 | Cacao Nibs Kraft Pouch - V2 | Packaging Material | Bulk | 2364 | $0.70 | $1662.65 | Main Ledger: 2364 |
 | AGL13 equity holdings | — | — | 2221.5297592375 | $1.00 | $2221.53 | AGL15: 2214.61, Main Ledger: 6.919759237499999 |
 | RMB (CNY, ¥) | — | — | 1000 | $0.15 | $150.00 | Main Ledger: 1000 |
@@ -135,7 +135,7 @@
 | Winnowing and Cracking Machine from Rusty | — | — | 1 | $400.00 | $400.00 | Main Ledger: 1 |
 | Cacao Almonds KG - Organic | — | — | 0.6535149999999996 | $100.89 | $65.93 | Main Ledger: 0.6535149999999996 |
 | Caramelized Cacao Beans (KG) + CP340993299BR San Francisco AGL10 | — | — | 0.17 | $36.75 | $6.25 | AGL10: 0.17 |
-| ETH | — | — | 4.751602757091522e-14 | $1383.10 | $0.00 | Main Ledger: 4.751602757091522e-14 |
+| ETH | — | — | 4.751602757091522e-14 | $1382.58 | $0.00 | Main Ledger: 4.751602757091522e-14 |
 
 ## Per-ledger totals
 
@@ -145,7 +145,7 @@
 | AGL13 | 6 | 244.1 |
 | AGL14 | 1 | 764.5 |
 | AGL15 | 3 | 4783.33 |
-| AGL16 | 1 | 108 |
+| AGL16 | 2 | 4497.36 |
 | AGL6 | 3 | 1369.5853362811577 |
 | AGL8 | 7 | 898.1053227979983 |
 | BEC | 1 | 93.12 |
@@ -195,7 +195,7 @@
 | Secrets of the Garden - Kirstin | 5 | 10 | 6 |
 | Shannon Barlow - Ponderosa | 2 | 6 | — |
 | Shuar Design Boutique | 3 | 37 | 29 |
-| Sophia Truesight | 1 | 25 | 109 |
+| Sophia Truesight | 2 | 4414.36 | 109 |
 | SunMint Tree Planting Contract - agl4 | 2 | 395 | — |
 | Tess Walkowski | 2 | 13 | 9 |
 | The Enchanted Forest Boutique - Chris and Monique | 1 | 10 | — |
