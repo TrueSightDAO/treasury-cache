@@ -5,12 +5,12 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-05T00:11:08.397Z` |
-| Trigger | `sales_update_agl` |
+| Generated at | `2026-12-05T00:15:00.956Z` |
+| Trigger | `manual` |
 | Schema version | `5` |
 | Item types | 117 |
-| Total units | 19862.352767761742 |
-| Total value USD | $37579.19 |
+| Total units | 19880.352767761742 |
+| Total value USD | $37595.22 |
 | Ledgers processed | 16 |
 | Managers | 46 |
 | QR codes assigned | 1306 |
@@ -19,7 +19,7 @@
 
 | Currency | Inventory type | Unit format | Units | Unit cost USD | Total value USD | Ledgers |
 |---|---|---|---:|---:|---:|---|
-| USD | — | — | 7195.969892074129 | $1.00 | $7195.97 | AGL10: 347.83, AGL13: 73.6, AGL14: 764.5, AGL15: 2405.6559999999995, AGL6: 1352.5853362811577, AGL8: 213.19000000000003, BEC: 93.12, Main Ledger: 1929.4885557929729, SEF1: 16 |
+| USD | — | — | 7215.969892074129 | $1.00 | $7215.97 | AGL10: 347.83, AGL13: 93.6, AGL14: 764.5, AGL15: 2405.6559999999995, AGL6: 1352.5853362811577, AGL8: 213.19000000000003, BEC: 93.12, Main Ledger: 1929.4885557929729, SEF1: 16 |
 | Cacao Nibs Kraft Pouch - V2 | Packaging Material | Bulk | 2364 | $0.70 | $1662.65 | Main Ledger: 2364 |
 | AGL13 equity holdings | — | — | 2221.5297592375 | $1.00 | $2221.53 | AGL15: 2214.61, Main Ledger: 6.919759237499999 |
 | RMB (CNY, ¥) | — | — | 1000 | $0.15 | $150.00 | Main Ledger: 1000 |
@@ -59,8 +59,8 @@
 | RLAVBL 7x5x4 corrugated ship box (50ct, Amazon 111-6184462-4075467) | — | — | 35 | $0.55 | $19.39 | Main Ledger: 35 |
 | 1 Gallon Zip Loc Bags | — | — | 34 | $0.14 | $4.78 | Main Ledger: 34 |
 | Sticker Mule 4x2in custom rectangle label (per piece, order R384751187) | — | — | 34 | $0.55 | $18.84 | Main Ledger: 34 |
-| Agroverse 81% Cacao Chocolate Bar 50g \| Vivi Cacao Nibs \| Kirsten 20261025 \| San Francisco - AGL13 | — | — | 33 | $1.99 | $65.57 | AGL13: 33 |
 | Agroverse 81% Cacao Chocolate Bar 50g \| Oscar Cacao Nibs \| Kirsten 20261027 \| San Francisco - MAIN | — | — | 31 | $2.71 | $83.98 | Main Ledger: 31 |
+| Agroverse 81% Cacao Chocolate Bar 50g \| Vivi Cacao Nibs \| Kirsten 20261025 \| San Francisco - AGL13 | — | — | 31 | $1.99 | $61.60 | AGL13: 31 |
 | Chocolate Mold MHC-CL082 (58 x 125 mm) - Dongguan MHC Industrial Co Ltd | — | — | 30 | $1.27 | $38.10 | Main Ledger: 30 |
 | Chocolate Mold - 4 X 6 slots | — | — | 26 | $1.19 | $30.94 | Main Ledger: 26 |
 | 8 Ounce Package Kraft Pouch CP340993268BR - Switzerland | — | — | 24 | $9.95 | $238.87 | Main Ledger: 24 |
@@ -135,14 +135,14 @@
 | Winnowing and Cracking Machine from Rusty | — | — | 1 | $400.00 | $400.00 | Main Ledger: 1 |
 | Cacao Almonds KG - Organic | — | — | 0.6535149999999996 | $100.89 | $65.93 | Main Ledger: 0.6535149999999996 |
 | Caramelized Cacao Beans (KG) + CP340993299BR San Francisco AGL10 | — | — | 0.17 | $36.75 | $6.25 | AGL10: 0.17 |
-| ETH | — | — | 4.751602757091522e-14 | $1409.39 | $0.00 | Main Ledger: 4.751602757091522e-14 |
+| ETH | — | — | 4.751602757091522e-14 | $1401.98 | $0.00 | Main Ledger: 4.751602757091522e-14 |
 
 ## Per-ledger totals
 
 | Ledger | Distinct items | Total units |
 |---|---:|---:|
 | AGL10 | 4 | 354 |
-| AGL13 | 6 | 226.1 |
+| AGL13 | 6 | 244.1 |
 | AGL14 | 1 | 764.5 |
 | AGL15 | 3 | 4783.33 |
 | AGL16 | 1 | 108 |
@@ -165,7 +165,7 @@
 | Edge and Node | 4 | 31 | — |
 | Elinor Janelle | 1 | 1 | 4 |
 | Elora - Eugene Oregon | 2 | 9 | — |
-| Gary Teh | 34 | 8685.719036778748 | 321 |
+| Gary Teh | 34 | 8703.719036778748 | 321 |
 | Gergana - The Way Home Shop | 1 | 5 | 5 |
 | Go Ask Alice - Niccolina Ammerman | 2 | 14 | 14 |
 | HackerDojo | 1 | 5 | 5 |
