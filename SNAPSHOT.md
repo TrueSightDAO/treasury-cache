@@ -5,7 +5,7 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-06T18:54:57.764Z` |
+| Generated at | `2026-12-06T18:55:43.658Z` |
 | Trigger | `movement` |
 | Schema version | `5` |
 | Item types | 117 |
@@ -165,7 +165,7 @@
 | Edge and Node | 4 | 31 | — |
 | Elinor Janelle | 1 | 1 | 4 |
 | Elora - Eugene Oregon | 2 | 9 | — |
-| Gary Teh | 35 | 9108.529036778747 | 321 |
+| Gary Teh | 35 | 9176.529036778747 | 321 |
 | Gergana - The Way Home Shop | 1 | 5 | 5 |
 | Go Ask Alice - Niccolina Ammerman | 2 | 14 | 14 |
 | HackerDojo | 1 | 5 | 5 |
@@ -189,7 +189,7 @@
 | Queen Hippie Gypsy - Lily | 1 | 8 | 8 |
 | RAVEN things collected | 1 | 1 | — |
 | Rune Shields | 2 | 5 | 5 |
-| Sacred Earth Farms | 3 | 458.5 | 297 |
+| Sacred Earth Farms | 2 | 390.5 | 297 |
 | Sammi Whitchurch | 1 | 5 | 5 |
 | Santos José Carlos | 1 | 1 | — |
 | Secrets of the Garden - Kirstin | 5 | 10 | 6 |
