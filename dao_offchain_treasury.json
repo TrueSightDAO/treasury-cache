@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:54:57.764Z",
+  "generated_at": "2026-12-06T18:55:43.658Z",
   "source": "treasury-cache-publisher",
   "trigger": "movement",
   "schema_version": 5,
@@ -1945,10 +1945,10 @@
         },
         {
           "currency": "[AGL8] USD",
-          "amount": 145.19000000000003,
+          "amount": 213.19000000000003,
           "ledger": "AGL8",
           "unit_cost_usd": 1,
-          "total_value_usd": 145.19
+          "total_value_usd": 213.19
         },
         {
           "currency": "[BEC] USD",
@@ -8080,13 +8080,6 @@
       "manager_name": "Sacred Earth Farms",
       "manager_key": "Sacred%20Earth%20Farms",
       "items": [
-        {
-          "currency": "[AGL8] USD",
-          "amount": 68,
-          "ledger": "AGL8",
-          "unit_cost_usd": 1,
-          "total_value_usd": 68
-        },
         {
           "currency": "USD",
           "amount": 93.5,
