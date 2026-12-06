@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T18:55:43.658Z",
+  "generated_at": "2026-12-06T19:48:35.952Z",
   "source": "treasury-cache-publisher",
-  "trigger": "movement",
+  "trigger": "cron",
   "schema_version": 5,
   "items": [
     {
@@ -1643,7 +1643,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1442.3958,
+      "unit_cost_usd": 1442.5515,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2061,8 +2061,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1442.3958,
-          "total_value_usd": 6.853691860097231e-11
+          "unit_cost_usd": 1442.5515,
+          "total_value_usd": 6.854431684646511e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -2094,10 +2094,10 @@
         },
         {
           "currency": "USD",
-          "amount": 1937.1564676834892,
+          "amount": 2030.6564676834892,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 1937.1564676834892
+          "total_value_usd": 2030.6564676834892
         },
         {
           "currency": "USD - provisions for voting rights cash out",
@@ -8080,13 +8080,6 @@
       "manager_name": "Sacred Earth Farms",
       "manager_key": "Sacred%20Earth%20Farms",
       "items": [
-        {
-          "currency": "USD",
-          "amount": 93.5,
-          "ledger": "Main Ledger",
-          "unit_cost_usd": 1,
-          "total_value_usd": 93.5
-        },
         {
           "currency": "[SEF1] NovaGaia Tree Planting Pledge - QR Code",
           "amount": 297,
