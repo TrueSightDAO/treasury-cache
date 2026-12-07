@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T22:45:00.455Z",
+  "generated_at": "2026-12-07T22:45:24.840Z",
   "source": "treasury-cache-publisher",
-  "trigger": "sales_update_main",
+  "trigger": "process_sales",
   "schema_version": 5,
   "items": [
     {
@@ -12,10 +12,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7167.001759909906,
-      "total_value_usd": 7167,
+      "total_quantity": 7184.001759909905,
+      "total_value_usd": 7184,
       "ledgers": {
-        "Main Ledger": 2191.500423628748,
+        "Main Ledger": 2208.5004236287477,
         "AGL6": 1352.5853362811577,
         "AGL8": 209.74000000000004,
         "AGL13": 93.6,
@@ -136,10 +136,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 393,
-      "total_value_usd": -589.5,
+      "total_quantity": 394,
+      "total_value_usd": -591,
       "ledgers": {
-        "Main Ledger": 393
+        "Main Ledger": 394
       }
     },
     {
@@ -675,20 +675,6 @@
       }
     },
     {
-      "currency": "Ceremonial Cacao Kraft Pouch - Alibaba:269035810001023771 | Cacao Mass | 200 grams | Oscar 2024 | CP340993988BR San Francisco | Kirsten 20251124 | San Francisco - AGL4",
-      "unit_weight_g": 200,
-      "unit_cost_usd": 8.375283531111112,
-      "inventory_type": null,
-      "unit_format": null,
-      "gtin": null,
-      "hs_code": "1803.1",
-      "total_quantity": 17,
-      "total_value_usd": 142.38,
-      "ledgers": {
-        "Main Ledger": 17
-      }
-    },
-    {
       "currency": "8 Ounce Package Kraft Pouch - Ilheus, Brazil 2024 + CP340993838BR - Zurich",
       "unit_weight_g": null,
       "unit_cost_usd": 9.45,
@@ -698,6 +684,20 @@
       "hs_code": null,
       "total_quantity": 16,
       "total_value_usd": 151.2,
+      "ledgers": {
+        "Main Ledger": 16
+      }
+    },
+    {
+      "currency": "Ceremonial Cacao Kraft Pouch - Alibaba:269035810001023771 | Cacao Mass | 200 grams | Oscar 2024 | CP340993988BR San Francisco | Kirsten 20251124 | San Francisco - AGL4",
+      "unit_weight_g": 200,
+      "unit_cost_usd": 8.375283531111112,
+      "inventory_type": null,
+      "unit_format": null,
+      "gtin": null,
+      "hs_code": "1803.1",
+      "total_quantity": 16,
+      "total_value_usd": 134,
       "ledgers": {
         "Main Ledger": 16
       }
@@ -2094,10 +2094,10 @@
         },
         {
           "currency": "USD",
-          "amount": 1963.1804236287476,
+          "amount": 1980.1804236287476,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 1963.1804236287476
+          "total_value_usd": 1980.1804236287476
         },
         {
           "currency": "USD - provisions for voting rights cash out",
@@ -9970,15 +9970,6 @@
           "total_value_usd": 41.577201898055556
         },
         {
-          "currency": "Ceremonial Cacao Kraft Pouch - Alibaba:269035810001023771 | Cacao Mass | 200 grams | Oscar 2024 | CP340993988BR San Francisco | Kirsten 20251124 | San Francisco - AGL4",
-          "amount": 1,
-          "ledger": "Main Ledger",
-          "unit_weight_g": 200,
-          "hs_code": "1803.1",
-          "unit_cost_usd": 8.375283531111112,
-          "total_value_usd": 8.375283531111112
-        },
-        {
           "currency": "Ceremonial Cacao Kraft Pouch - Alibaba:269035810001023771 | Cacao Mass | 200 grams | Oscar 2024 | CP340993988BR San Francisco | Kirsten 20251211 | San Francisco - AGL4",
           "amount": 1,
           "ledger": "Main Ledger",
@@ -9988,26 +9979,7 @@
           "total_value_usd": 8.375283531111112
         }
       ],
-      "qr_codes": [
-        {
-          "qr_code": "2024SJ_20250508_7",
-          "status": "ON CONSIGNMENT",
-          "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 + Cacao Mass Bar CP327946643BR - AGL6",
-          "ledger_shortcut": "https://agroverse.shop/agl6"
-        },
-        {
-          "qr_code": "2024OSCAR_20251124_37",
-          "status": "ON CONSIGNMENT",
-          "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Oscar 2024 | CP340993988BR San Francisco | Kirsten 20251124 | San Francisco - AGL4",
-          "ledger_shortcut": "https://agroverse.shop/agl4"
-        },
-        {
-          "qr_code": "2024OSCAR_20251212_1",
-          "status": "ON CONSIGNMENT",
-          "currency": "Ceremonial Cacao Kraft Pouch - Alibaba:269035810001023771 | Cacao Mass | 200 grams | Oscar 2024 | CP340993988BR San Francisco | Kirsten 20251211 | San Francisco - AGL4",
-          "ledger_shortcut": "https://agroverse.shop/agl4"
-        }
-      ]
+      "qr_codes": []
     },
     {
       "manager_name": "Shannon Barlow - Ponderosa",
@@ -10917,10 +10889,10 @@
         },
         {
           "currency": "Cacao Tree To Be Planted",
-          "amount": 392,
+          "amount": 393,
           "ledger": "Main Ledger",
           "unit_cost_usd": -1.5,
-          "total_value_usd": -588
+          "total_value_usd": -589.5
         }
       ],
       "qr_codes": []
@@ -11325,10 +11297,10 @@
   ],
   "totals": {
     "item_types": 117,
-    "total_units": 19831.762767761742,
-    "total_value_usd": 37546.63,
+    "total_units": 19848.762767761742,
+    "total_value_usd": 37553.75,
     "ledgers_processed": 16,
     "managers_count": 46,
-    "qr_codes_assigned": 1303
+    "qr_codes_assigned": 1300
   }
 }
