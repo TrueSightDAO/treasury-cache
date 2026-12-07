@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T22:48:10.752Z",
+  "generated_at": "2026-12-07T22:48:38.223Z",
   "source": "treasury-cache-publisher",
-  "trigger": "process_sales",
+  "trigger": "cron",
   "schema_version": 5,
   "items": [
     {
@@ -12,10 +12,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7252.001759909905,
-      "total_value_usd": 7252,
+      "total_quantity": 7269.001759909905,
+      "total_value_usd": 7269,
       "ledgers": {
-        "Main Ledger": 2259.5004236287477,
+        "Main Ledger": 2276.5004236287477,
         "AGL6": 1369.5853362811577,
         "AGL8": 209.74000000000004,
         "AGL13": 93.6,
@@ -136,10 +136,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 397,
-      "total_value_usd": -595.5,
+      "total_quantity": 398,
+      "total_value_usd": -597,
       "ledgers": {
-        "Main Ledger": 397
+        "Main Ledger": 398
       }
     },
     {
@@ -773,20 +773,6 @@
       }
     },
     {
-      "currency": "Ceremonial Cacao Kraft Pouch - Alibaba:269035810001023771 | Cacao Mass | 200 grams | Oscar 2024 | CP340993988BR San Francisco | Kirsten 20251211 | San Francisco - AGL4",
-      "unit_weight_g": 200,
-      "unit_cost_usd": 8.375283531111112,
-      "inventory_type": null,
-      "unit_format": null,
-      "gtin": null,
-      "hs_code": "1803.1",
-      "total_quantity": 10,
-      "total_value_usd": 83.75,
-      "ledgers": {
-        "Main Ledger": 10
-      }
-    },
-    {
       "currency": "Cacao Almonds KG from Paulo's farm - AGL8 + 047-3175-3223 - San Francisco",
       "unit_weight_g": 1000,
       "unit_cost_usd": 35.6728499,
@@ -812,6 +798,20 @@
       "total_value_usd": 0,
       "ledgers": {
         "PP1": 10
+      }
+    },
+    {
+      "currency": "Ceremonial Cacao Kraft Pouch - Alibaba:269035810001023771 | Cacao Mass | 200 grams | Oscar 2024 | CP340993988BR San Francisco | Kirsten 20251211 | San Francisco - AGL4",
+      "unit_weight_g": 200,
+      "unit_cost_usd": 8.375283531111112,
+      "inventory_type": null,
+      "unit_format": null,
+      "gtin": null,
+      "hs_code": "1803.1",
+      "total_quantity": 9,
+      "total_value_usd": 75.38,
+      "ledgers": {
+        "Main Ledger": 9
       }
     },
     {
@@ -2094,10 +2094,10 @@
         },
         {
           "currency": "USD",
-          "amount": 2031.1804236287476,
+          "amount": 2048.1804236287476,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 2031.1804236287476
+          "total_value_usd": 2048.1804236287476
         },
         {
           "currency": "USD - provisions for voting rights cash out",
@@ -9957,15 +9957,6 @@
           "hs_code": "1803.1",
           "unit_cost_usd": 8.315440379611111,
           "total_value_usd": 16.630880759222222
-        },
-        {
-          "currency": "Ceremonial Cacao Kraft Pouch - Alibaba:269035810001023771 | Cacao Mass | 200 grams | Oscar 2024 | CP340993988BR San Francisco | Kirsten 20251211 | San Francisco - AGL4",
-          "amount": 1,
-          "ledger": "Main Ledger",
-          "unit_weight_g": 200,
-          "hs_code": "1803.1",
-          "unit_cost_usd": 8.375283531111112,
-          "total_value_usd": 8.375283531111112
         }
       ],
       "qr_codes": []
@@ -10878,10 +10869,10 @@
         },
         {
           "currency": "Cacao Tree To Be Planted",
-          "amount": 396,
+          "amount": 397,
           "ledger": "Main Ledger",
           "unit_cost_usd": -1.5,
-          "total_value_usd": -594
+          "total_value_usd": -595.5
         }
       ],
       "qr_codes": []
@@ -11286,8 +11277,8 @@
   ],
   "totals": {
     "item_types": 117,
-    "total_units": 19915.762767761742,
-    "total_value_usd": 37583.79,
+    "total_units": 19932.762767761742,
+    "total_value_usd": 37590.92,
     "ledgers_processed": 16,
     "managers_count": 46,
     "qr_codes_assigned": 1300
