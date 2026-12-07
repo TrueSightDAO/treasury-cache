@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T22:47:09.350Z",
+  "generated_at": "2026-12-07T22:47:37.114Z",
   "source": "treasury-cache-publisher",
   "trigger": "process_sales",
   "schema_version": 5,
@@ -12,10 +12,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7201.001759909905,
-      "total_value_usd": 7201,
+      "total_quantity": 7252.001759909905,
+      "total_value_usd": 7252,
       "ledgers": {
-        "Main Ledger": 2208.5004236287477,
+        "Main Ledger": 2259.5004236287477,
         "AGL6": 1369.5853362811577,
         "AGL8": 209.74000000000004,
         "AGL13": 93.6,
@@ -136,10 +136,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 394,
-      "total_value_usd": -591,
+      "total_quantity": 397,
+      "total_value_usd": -595.5,
       "ledgers": {
-        "Main Ledger": 394
+        "Main Ledger": 397
       }
     },
     {
@@ -941,20 +941,6 @@
       }
     },
     {
-      "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Oscar 2024 | CP340993988BR San Francisco | Kirsten 20251124 | San Francisco - AGL4",
-      "unit_weight_g": 200,
-      "unit_cost_usd": 8.315440379611111,
-      "inventory_type": null,
-      "unit_format": null,
-      "gtin": null,
-      "hs_code": "1803.1",
-      "total_quantity": 5,
-      "total_value_usd": 41.58,
-      "ledgers": {
-        "Main Ledger": 5
-      }
-    },
-    {
       "currency": "Large Cardboard Box for Moving Packaging 60x40x50",
       "unit_weight_g": null,
       "unit_cost_usd": 2.6549706239999997,
@@ -1202,6 +1188,20 @@
       "hs_code": null,
       "total_quantity": 2,
       "total_value_usd": null,
+      "ledgers": {
+        "Main Ledger": 2
+      }
+    },
+    {
+      "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Oscar 2024 | CP340993988BR San Francisco | Kirsten 20251124 | San Francisco - AGL4",
+      "unit_weight_g": 200,
+      "unit_cost_usd": 8.315440379611111,
+      "inventory_type": null,
+      "unit_format": null,
+      "gtin": null,
+      "hs_code": "1803.1",
+      "total_quantity": 2,
+      "total_value_usd": 16.63,
       "ledgers": {
         "Main Ledger": 2
       }
@@ -2094,10 +2094,10 @@
         },
         {
           "currency": "USD",
-          "amount": 1980.1804236287476,
+          "amount": 2031.1804236287476,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 1980.1804236287476
+          "total_value_usd": 2031.1804236287476
         },
         {
           "currency": "USD - provisions for voting rights cash out",
@@ -9951,12 +9951,12 @@
         },
         {
           "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Oscar 2024 | CP340993988BR San Francisco | Kirsten 20251124 | San Francisco - AGL4",
-          "amount": 5,
+          "amount": 2,
           "ledger": "Main Ledger",
           "unit_weight_g": 200,
           "hs_code": "1803.1",
           "unit_cost_usd": 8.315440379611111,
-          "total_value_usd": 41.577201898055556
+          "total_value_usd": 16.630880759222222
         },
         {
           "currency": "Ceremonial Cacao Kraft Pouch - Alibaba:269035810001023771 | Cacao Mass | 200 grams | Oscar 2024 | CP340993988BR San Francisco | Kirsten 20251211 | San Francisco - AGL4",
@@ -10878,10 +10878,10 @@
         },
         {
           "currency": "Cacao Tree To Be Planted",
-          "amount": 393,
+          "amount": 396,
           "ledger": "Main Ledger",
           "unit_cost_usd": -1.5,
-          "total_value_usd": -589.5
+          "total_value_usd": -594
         }
       ],
       "qr_codes": []
@@ -11286,8 +11286,8 @@
   ],
   "totals": {
     "item_types": 117,
-    "total_units": 19864.762767761742,
-    "total_value_usd": 37562.24,
+    "total_units": 19915.762767761742,
+    "total_value_usd": 37583.79,
     "ledgers_processed": 16,
     "managers_count": 46,
     "qr_codes_assigned": 1300
