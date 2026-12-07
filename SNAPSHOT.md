@@ -5,12 +5,12 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-07T22:46:38.925Z` |
+| Generated at | `2026-12-07T22:47:09.350Z` |
 | Trigger | `process_sales` |
 | Schema version | `5` |
 | Item types | 117 |
-| Total units | 19848.762767761742 |
-| Total value USD | $37553.75 |
+| Total units | 19864.762767761742 |
+| Total value USD | $37562.24 |
 | Ledgers processed | 16 |
 | Managers | 46 |
 | QR codes assigned | 1300 |
@@ -19,7 +19,7 @@
 
 | Currency | Inventory type | Unit format | Units | Unit cost USD | Total value USD | Ledgers |
 |---|---|---|---:|---:|---:|---|
-| USD | — | — | 7184.001759909905 | $1.00 | $7184.00 | AGL10: 347.83, AGL13: 93.6, AGL14: 764.5, AGL15: 2023.0559999999996, AGL16: 75.06999999999994, AGL6: 1352.5853362811577, AGL8: 209.74000000000004, BEC: 93.12, Main Ledger: 2208.5004236287477, SEF1: 16 |
+| USD | — | — | 7201.001759909905 | $1.00 | $7201.00 | AGL10: 347.83, AGL13: 93.6, AGL14: 764.5, AGL15: 2023.0559999999996, AGL16: 75.06999999999994, AGL6: 1369.5853362811577, AGL8: 209.74000000000004, BEC: 93.12, Main Ledger: 2208.5004236287477, SEF1: 16 |
 | Cacao Nibs Kraft Pouch - V2 | Packaging Material | Bulk | 2364 | $0.70 | $1662.65 | Main Ledger: 2364 |
 | AGL13 equity holdings | — | — | 2221.5297592375 | $1.00 | $2221.53 | AGL15: 2214.61, Main Ledger: 6.919759237499999 |
 | RMB (CNY, ¥) | — | — | 1000 | $0.15 | $150.00 | Main Ledger: 1000 |
@@ -77,7 +77,7 @@
 | Cacao Almonds KG from Paulo's farm - AGL8 + 047-3175-3223 - San Francisco | Cacao Bean | Bulk | 10 | $35.67 | $356.73 | AGL8: 10 |
 | SunMint Tree Planting Pledge - QR Code | — | — | 10 | $0.00 | $0.00 | PP1: 10 |
 | Ceremonial Cacao Kraft Pouch - Alibaba:269035810001023771 \| Cacao Mass \| 200 grams \| Santa Ana 2023 \| Kirsten 20251227 \| San Francisco - AGL2 | Cacao Mass | Retail Ready | 9 | $2.40 | $21.64 | Main Ledger: 9 |
-| Ceremonial Cacao Kraft Pouch - 20250219006 + Cacao Mass Bar CP327946643BR - AGL6 | Cacao Mass | Retail Ready | 9 | $8.52 | $76.65 | AGL6: 9 |
+| Ceremonial Cacao Kraft Pouch - 20250219006 + Cacao Mass Bar CP327946643BR - AGL6 | Cacao Mass | Retail Ready | 8 | $8.52 | $68.14 | AGL6: 8 |
 | 8 Ounce Package Kraft Pouch - AGL6 | — | — | 8 | $9.21 | $73.71 | AGL6: 8 |
 | Main Ledger equity holdings | — | — | 7.534848947499999 | $1.00 | $7.53 | Main Ledger: 7.534848947499999 |
 | 8 Ounce Package Kraft Pouch - CP340992695BR + v2 bags | — | — | 7 | $8.34 | $58.41 | Main Ledger: 7 |
@@ -135,7 +135,7 @@
 | Winnowing and Cracking Machine from Rusty | — | — | 1 | $400.00 | $400.00 | Main Ledger: 1 |
 | Cacao Almonds KG - Organic | — | — | 0.6535149999999996 | $100.89 | $65.93 | Main Ledger: 0.6535149999999996 |
 | Caramelized Cacao Beans (KG) + CP340993299BR San Francisco AGL10 | — | — | 0.17 | $36.75 | $6.25 | AGL10: 0.17 |
-| ETH | — | — | 4.751602757091522e-14 | $1456.70 | $0.00 | Main Ledger: 4.751602757091522e-14 |
+| ETH | — | — | 4.751602757091522e-14 | $1458.02 | $0.00 | Main Ledger: 4.751602757091522e-14 |
 
 ## Per-ledger totals
 
@@ -146,7 +146,7 @@
 | AGL14 | 1 | 764.5 |
 | AGL15 | 3 | 4400.73 |
 | AGL16 | 2 | 183.06999999999994 |
-| AGL6 | 3 | 1369.5853362811577 |
+| AGL6 | 3 | 1385.5853362811577 |
 | AGL8 | 7 | 894.6553227979982 |
 | BEC | 1 | 93.12 |
 | Main Ledger | 99 | 11222.002108682596 |
@@ -165,7 +165,7 @@
 | Edge and Node | 4 | 31 | — |
 | Elinor Janelle | 1 | 1 | 4 |
 | Elora - Eugene Oregon | 2 | 9 | — |
-| Gary Teh | 35 | 8833.62903677875 | 321 |
+| Gary Teh | 35 | 8850.62903677875 | 321 |
 | Gergana - The Way Home Shop | 1 | 5 | 5 |
 | Go Ask Alice - Niccolina Ammerman | 2 | 14 | 14 |
 | HackerDojo | 1 | 5 | 5 |
@@ -192,7 +192,7 @@
 | Sacred Earth Farms | 1 | 297 | 297 |
 | Sammi Whitchurch | 1 | 5 | 5 |
 | Santos José Carlos | 1 | 1 | — |
-| Secrets of the Garden - Kirstin | 4 | 9 | — |
+| Secrets of the Garden - Kirstin | 3 | 8 | — |
 | Shannon Barlow - Ponderosa | 2 | 6 | — |
 | Shuar Design Boutique | 3 | 37 | 29 |
 | Sophia Truesight | 1 | 25 | 109 |
