@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T21:48:35.547Z",
+  "generated_at": "2026-12-07T22:26:13.239Z",
   "source": "treasury-cache-publisher",
-  "trigger": "cron",
+  "trigger": "expense_processing",
   "schema_version": 5,
   "items": [
     {
@@ -12,10 +12,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7234.351759909905,
-      "total_value_usd": 7234.35,
+      "total_quantity": 7212.3717599099045,
+      "total_value_usd": 7212.37,
       "ledgers": {
-        "Main Ledger": 2258.8504236287476,
+        "Main Ledger": 2236.8704236287476,
         "AGL6": 1352.5853362811577,
         "AGL8": 209.74000000000004,
         "AGL13": 93.6,
@@ -1643,7 +1643,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1448.1642000000002,
+      "unit_cost_usd": 1449.7395000000001,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2061,8 +2061,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1448.1642000000002,
-          "total_value_usd": 6.881101005441239e-11
+          "unit_cost_usd": 1449.7395000000001,
+          "total_value_usd": 6.888586205264485e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -2094,10 +2094,10 @@
         },
         {
           "currency": "USD",
-          "amount": 2030.5304236287473,
+          "amount": 2008.5504236287472,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 2030.5304236287473
+          "total_value_usd": 2008.5504236287472
         },
         {
           "currency": "USD - provisions for voting rights cash out",
@@ -11343,8 +11343,8 @@
   ],
   "totals": {
     "item_types": 117,
-    "total_units": 19899.112767761744,
-    "total_value_usd": 37613.98,
+    "total_units": 19877.13276776174,
+    "total_value_usd": 37592,
     "ledgers_processed": 16,
     "managers_count": 46,
     "qr_codes_assigned": 1306
