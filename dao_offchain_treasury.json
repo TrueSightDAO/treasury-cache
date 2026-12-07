@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T22:46:38.925Z",
+  "generated_at": "2026-12-07T22:47:09.350Z",
   "source": "treasury-cache-publisher",
   "trigger": "process_sales",
   "schema_version": 5,
@@ -12,11 +12,11 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7184.001759909905,
-      "total_value_usd": 7184,
+      "total_quantity": 7201.001759909905,
+      "total_value_usd": 7201,
       "ledgers": {
         "Main Ledger": 2208.5004236287477,
-        "AGL6": 1352.5853362811577,
+        "AGL6": 1369.5853362811577,
         "AGL8": 209.74000000000004,
         "AGL13": 93.6,
         "AGL10": 347.83,
@@ -836,10 +836,10 @@
       "unit_format": "Retail Ready",
       "gtin": null,
       "hs_code": "1803.1",
-      "total_quantity": 9,
-      "total_value_usd": 76.65,
+      "total_quantity": 8,
+      "total_value_usd": 68.14,
       "ledgers": {
-        "AGL6": 9
+        "AGL6": 8
       }
     },
     {
@@ -1643,7 +1643,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1456.6997000000001,
+      "unit_cost_usd": 1458.0186,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -1911,10 +1911,10 @@
         },
         {
           "currency": "[AGL6] USD",
-          "amount": 1327.5853362811577,
+          "amount": 1344.5853362811577,
           "ledger": "AGL6",
           "unit_cost_usd": 1,
-          "total_value_usd": 1327.59
+          "total_value_usd": 1344.59
         },
         {
           "currency": "[AGL8] Brazilian Reis",
@@ -2061,8 +2061,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1456.6997000000001,
-          "total_value_usd": 6.921658310774394e-11
+          "unit_cost_usd": 1458.0186,
+          "total_value_usd": 6.927925199650722e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -9941,17 +9941,6 @@
       "manager_key": "Secrets%20of%20the%20Garden%20-%20Kirstin",
       "items": [
         {
-          "currency": "[AGL6] Ceremonial Cacao Kraft Pouch - 20250219006 + Cacao Mass Bar CP327946643BR - AGL6",
-          "amount": 1,
-          "ledger": "AGL6",
-          "unit_weight_g": 200,
-          "inventory_type": "Cacao Mass",
-          "unit_format": "Retail Ready",
-          "hs_code": "1803.1",
-          "unit_cost_usd": 8.517187353,
-          "total_value_usd": 8.52
-        },
-        {
           "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 + Cacao Mass Bar CP340993299BR  San Francisco",
           "amount": 2,
           "ledger": "Main Ledger",
@@ -11297,8 +11286,8 @@
   ],
   "totals": {
     "item_types": 117,
-    "total_units": 19848.762767761742,
-    "total_value_usd": 37553.75,
+    "total_units": 19864.762767761742,
+    "total_value_usd": 37562.24,
     "ledgers_processed": 16,
     "managers_count": 46,
     "qr_codes_assigned": 1300
