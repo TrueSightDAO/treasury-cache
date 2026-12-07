@@ -5,7 +5,7 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-07T21:43:02.843Z` |
+| Generated at | `2026-12-07T21:43:16.731Z` |
 | Trigger | `expense_processing` |
 | Schema version | `5` |
 | Item types | 117 |
