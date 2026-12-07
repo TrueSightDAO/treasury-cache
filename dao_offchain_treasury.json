@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T20:48:38.700Z",
+  "generated_at": "2026-12-07T21:29:31.490Z",
   "source": "treasury-cache-publisher",
-  "trigger": "cron",
+  "trigger": "manual",
   "schema_version": 5,
   "items": [
     {
@@ -12,12 +12,12 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7237.801759909905,
-      "total_value_usd": 7237.8,
+      "total_quantity": 7234.351759909905,
+      "total_value_usd": 7234.35,
       "ledgers": {
         "Main Ledger": 2258.8504236287476,
         "AGL6": 1352.5853362811577,
-        "AGL8": 213.19000000000003,
+        "AGL8": 209.74000000000004,
         "AGL13": 93.6,
         "AGL10": 347.83,
         "AGL14": 764.5,
@@ -1643,7 +1643,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1458.2087000000001,
+      "unit_cost_usd": 1451.958,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -1945,10 +1945,10 @@
         },
         {
           "currency": "[AGL8] USD",
-          "amount": 213.19000000000003,
+          "amount": 209.74000000000004,
           "ledger": "AGL8",
           "unit_cost_usd": 1,
-          "total_value_usd": 213.19
+          "total_value_usd": 209.74
         },
         {
           "currency": "[BEC] USD",
@@ -2061,8 +2061,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1458.2087000000001,
-          "total_value_usd": 6.928828479334845e-11
+          "unit_cost_usd": 1451.958,
+          "total_value_usd": 6.899127635981093e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -11343,8 +11343,8 @@
   ],
   "totals": {
     "item_types": 117,
-    "total_units": 19902.56276776174,
-    "total_value_usd": 37617.43,
+    "total_units": 19899.112767761744,
+    "total_value_usd": 37613.98,
     "ledgers_processed": 16,
     "managers_count": 46,
     "qr_codes_assigned": 1306
