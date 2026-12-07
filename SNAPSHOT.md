@@ -5,21 +5,21 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-07T22:27:52.724Z` |
-| Trigger | `expense_processing` |
+| Generated at | `2026-12-07T22:44:30.450Z` |
+| Trigger | `process_sales` |
 | Schema version | `5` |
 | Item types | 117 |
-| Total units | 19806.682767761744 |
-| Total value USD | $37521.55 |
+| Total units | 19831.762767761742 |
+| Total value USD | $37546.63 |
 | Ledgers processed | 16 |
 | Managers | 46 |
-| QR codes assigned | 1306 |
+| QR codes assigned | 1305 |
 
 ## Items (117, sorted by total quantity)
 
 | Currency | Inventory type | Unit format | Units | Unit cost USD | Total value USD | Ledgers |
 |---|---|---|---:|---:|---:|---|
-| USD | — | — | 7141.921759909905 | $1.00 | $7141.92 | AGL10: 347.83, AGL13: 93.6, AGL14: 764.5, AGL15: 2023.0559999999996, AGL16: 75.06999999999994, AGL6: 1352.5853362811577, AGL8: 209.74000000000004, BEC: 93.12, Main Ledger: 2166.420423628748, SEF1: 16 |
+| USD | — | — | 7167.001759909906 | $1.00 | $7167.00 | AGL10: 347.83, AGL13: 93.6, AGL14: 764.5, AGL15: 2023.0559999999996, AGL16: 75.06999999999994, AGL6: 1352.5853362811577, AGL8: 209.74000000000004, BEC: 93.12, Main Ledger: 2191.500423628748, SEF1: 16 |
 | Cacao Nibs Kraft Pouch - V2 | Packaging Material | Bulk | 2364 | $0.70 | $1662.65 | Main Ledger: 2364 |
 | AGL13 equity holdings | — | — | 2221.5297592375 | $1.00 | $2221.53 | AGL15: 2214.61, Main Ledger: 6.919759237499999 |
 | RMB (CNY, ¥) | — | — | 1000 | $0.15 | $150.00 | Main Ledger: 1000 |
@@ -135,7 +135,7 @@
 | Winnowing and Cracking Machine from Rusty | — | — | 1 | $400.00 | $400.00 | Main Ledger: 1 |
 | Cacao Almonds KG - Organic | — | — | 0.6535149999999996 | $100.89 | $65.93 | Main Ledger: 0.6535149999999996 |
 | Caramelized Cacao Beans (KG) + CP340993299BR San Francisco AGL10 | — | — | 0.17 | $36.75 | $6.25 | AGL10: 0.17 |
-| ETH | — | — | 4.751602757091522e-14 | $1451.32 | $0.00 | Main Ledger: 4.751602757091522e-14 |
+| ETH | — | — | 4.751602757091522e-14 | $1453.82 | $0.00 | Main Ledger: 4.751602757091522e-14 |
 
 ## Per-ledger totals
 
@@ -149,7 +149,7 @@
 | AGL6 | 3 | 1369.5853362811577 |
 | AGL8 | 7 | 894.6553227979982 |
 | BEC | 1 | 93.12 |
-| Main Ledger | 99 | 11179.922108682596 |
+| Main Ledger | 99 | 11205.002108682596 |
 | PP1 | 1 | 10 |
 | SEF1 | 2 | 313 |
 
@@ -165,7 +165,7 @@
 | Edge and Node | 4 | 31 | — |
 | Elinor Janelle | 1 | 1 | 4 |
 | Elora - Eugene Oregon | 2 | 9 | — |
-| Gary Teh | 35 | 8791.54903677875 | 321 |
+| Gary Teh | 35 | 8816.62903677875 | 321 |
 | Gergana - The Way Home Shop | 1 | 5 | 5 |
 | Go Ask Alice - Niccolina Ammerman | 2 | 14 | 14 |
 | HackerDojo | 1 | 5 | 5 |
@@ -192,7 +192,7 @@
 | Sacred Earth Farms | 1 | 297 | 297 |
 | Sammi Whitchurch | 1 | 5 | 5 |
 | Santos José Carlos | 1 | 1 | — |
-| Secrets of the Garden - Kirstin | 5 | 10 | 6 |
+| Secrets of the Garden - Kirstin | 5 | 10 | 5 |
 | Shannon Barlow - Ponderosa | 2 | 6 | — |
 | Shuar Design Boutique | 3 | 37 | 29 |
 | Sophia Truesight | 1 | 25 | 109 |
