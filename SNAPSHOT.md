@@ -5,15 +5,15 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-07T22:44:30.450Z` |
-| Trigger | `process_sales` |
+| Generated at | `2026-12-07T22:45:00.455Z` |
+| Trigger | `sales_update_main` |
 | Schema version | `5` |
 | Item types | 117 |
 | Total units | 19831.762767761742 |
 | Total value USD | $37546.63 |
 | Ledgers processed | 16 |
 | Managers | 46 |
-| QR codes assigned | 1305 |
+| QR codes assigned | 1303 |
 
 ## Items (117, sorted by total quantity)
 
@@ -135,7 +135,7 @@
 | Winnowing and Cracking Machine from Rusty | — | — | 1 | $400.00 | $400.00 | Main Ledger: 1 |
 | Cacao Almonds KG - Organic | — | — | 0.6535149999999996 | $100.89 | $65.93 | Main Ledger: 0.6535149999999996 |
 | Caramelized Cacao Beans (KG) + CP340993299BR San Francisco AGL10 | — | — | 0.17 | $36.75 | $6.25 | AGL10: 0.17 |
-| ETH | — | — | 4.751602757091522e-14 | $1453.82 | $0.00 | Main Ledger: 4.751602757091522e-14 |
+| ETH | — | — | 4.751602757091522e-14 | $1456.70 | $0.00 | Main Ledger: 4.751602757091522e-14 |
 
 ## Per-ledger totals
 
@@ -192,7 +192,7 @@
 | Sacred Earth Farms | 1 | 297 | 297 |
 | Sammi Whitchurch | 1 | 5 | 5 |
 | Santos José Carlos | 1 | 1 | — |
-| Secrets of the Garden - Kirstin | 5 | 10 | 5 |
+| Secrets of the Garden - Kirstin | 5 | 10 | 3 |
 | Shannon Barlow - Ponderosa | 2 | 6 | — |
 | Shuar Design Boutique | 3 | 37 | 29 |
 | Sophia Truesight | 1 | 25 | 109 |
