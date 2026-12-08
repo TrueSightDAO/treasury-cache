@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T02:53:25.404Z",
+  "generated_at": "2026-12-08T02:53:52.736Z",
   "source": "treasury-cache-publisher",
-  "trigger": "process_sales",
+  "trigger": "sales_update_main",
   "schema_version": 5,
   "items": [
     {
@@ -3675,12 +3675,6 @@
           "ledger_shortcut": "https://agroverse.shop/agl13"
         },
         {
-          "qr_code": "2025_20261025_11",
-          "status": "MINTED",
-          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
-          "ledger_shortcut": "https://agroverse.shop/agl13"
-        },
-        {
           "qr_code": "2025_20261025_12",
           "status": "MINTED",
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
@@ -4977,12 +4971,6 @@
         },
         {
           "qr_code": "2024PAULO_20251007",
-          "status": "MINTED",
-          "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Paulo 2024 | Santos 018-2025 016-2025 || Ilheus - AGL8 + 047-3175-3223 - San Francisco",
-          "ledger_shortcut": "https://agroverse.shop/agl8"
-        },
-        {
-          "qr_code": "2024PAULO_20251008",
           "status": "MINTED",
           "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Paulo 2024 | Santos 018-2025 016-2025 || Ilheus - AGL8 + 047-3175-3223 - San Francisco",
           "ledger_shortcut": "https://agroverse.shop/agl8"
@@ -11236,6 +11224,6 @@
     "total_value_usd": 37618.26,
     "ledgers_processed": 16,
     "managers_count": 45,
-    "qr_codes_assigned": 1299
+    "qr_codes_assigned": 1297
   }
 }
