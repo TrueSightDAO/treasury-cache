@@ -5,7 +5,7 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-08T00:57:36.614Z` |
+| Generated at | `2026-12-08T00:58:22.201Z` |
 | Trigger | `process_sales` |
 | Schema version | `5` |
 | Item types | 117 |
@@ -13,7 +13,7 @@
 | Total value USD | $37590.92 |
 | Ledgers processed | 16 |
 | Managers | 46 |
-| QR codes assigned | 1303 |
+| QR codes assigned | 1300 |
 
 ## Items (117, sorted by total quantity)
 
@@ -192,7 +192,7 @@
 | Sacred Earth Farms | 1 | 297 | 297 |
 | Sammi Whitchurch | 1 | 5 | 5 |
 | Santos José Carlos | 1 | 1 | — |
-| Secrets of the Garden - Kirstin | 2 | 4 | 3 |
+| Secrets of the Garden - Kirstin | 2 | 4 | — |
 | Shannon Barlow - Ponderosa | 2 | 6 | — |
 | Shuar Design Boutique | 3 | 37 | 29 |
 | Sophia Truesight | 1 | 25 | 109 |
