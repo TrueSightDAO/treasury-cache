@@ -5,21 +5,21 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-08T01:08:38.807Z` |
-| Trigger | `sales_update_main` |
+| Generated at | `2026-12-08T01:48:43.337Z` |
+| Trigger | `cron` |
 | Schema version | `5` |
-| Item types | 117 |
-| Total units | 19983.762767761742 |
-| Total value USD | $37611.08 |
+| Item types | 116 |
+| Total units | 20000.762767761742 |
+| Total value USD | $37618.26 |
 | Ledgers processed | 16 |
-| Managers | 46 |
+| Managers | 45 |
 | QR codes assigned | 1300 |
 
-## Items (117, sorted by total quantity)
+## Items (116, sorted by total quantity)
 
 | Currency | Inventory type | Unit format | Units | Unit cost USD | Total value USD | Ledgers |
 |---|---|---|---:|---:|---:|---|
-| USD | — | — | 7320.001759909905 | $1.00 | $7320.00 | AGL10: 347.83, AGL13: 93.6, AGL14: 764.5, AGL15: 2023.0559999999996, AGL16: 75.06999999999994, AGL6: 1369.5853362811577, AGL8: 209.74000000000004, BEC: 93.12, Main Ledger: 2327.5004236287477, SEF1: 16 |
+| USD | — | — | 7337.001759909905 | $1.00 | $7337.00 | AGL10: 347.83, AGL13: 93.6, AGL14: 764.5, AGL15: 2023.0559999999996, AGL16: 75.06999999999994, AGL6: 1369.5853362811577, AGL8: 209.74000000000004, BEC: 93.12, Main Ledger: 2344.5004236287477, SEF1: 16 |
 | Cacao Nibs Kraft Pouch - V2 | Packaging Material | Bulk | 2364 | $0.70 | $1662.65 | Main Ledger: 2364 |
 | AGL13 equity holdings | — | — | 2221.5297592375 | $1.00 | $2221.53 | AGL15: 2214.61, Main Ledger: 6.919759237499999 |
 | RMB (CNY, ¥) | — | — | 1000 | $0.15 | $150.00 | Main Ledger: 1000 |
@@ -27,7 +27,7 @@
 | Cacao Nibs Kraft Pouch - 20250219006 | Packaging Material | Bulk | 530 | $0.68 | $357.99 | Main Ledger: 530 |
 | Brazilian Reis | — | — | 456.8999999999983 | $0.23 | $106.14 | AGL8: 236.89999999999827, Main Ledger: 220 |
 | Caramelized Cacao Kraft Pouch - Alibaba:269035810001023771 | Packaging Material | Bulk | 427 | $0.74 | $313.97 | AGL10: 1, Main Ledger: 426 |
-| Cacao Tree To Be Planted | — | — | 401 | $-1.50 | $-601.50 | Main Ledger: 401 |
+| Cacao Tree To Be Planted | — | — | 402 | $-1.50 | $-603.00 | Main Ledger: 402 |
 | Ceremonial Cacao Kraft Pouch - Alibaba:269035810001023771 | Packaging Material | Bulk | 365 | $0.74 | $268.38 | Main Ledger: 365 |
 | Cacao Tree Planted - Unassigned | — | — | 324 | — | — | Main Ledger: 324 |
 | NovaGaia Tree Planting Pledge - QR Code | — | — | 297 | $7.00 | $2079.00 | SEF1: 297 |
@@ -116,7 +116,6 @@
 | Cacao Mass Bar (500grams) - Ilheus, Brazil 2024 | — | — | 1 | $15.70 | $15.70 | Main Ledger: 1 |
 | Cacao Mass Bar CP340992687BR (500grams) | — | — | 1 | $21.54 | $21.54 | Main Ledger: 1 |
 | Canopy 4ft X 6ft with 2 years warranty | — | — | 1 | $62.93 | $62.93 | Main Ledger: 1 |
-| Ceremonial Cacao Kraft Pouch - 20250219006 \| Cacao Mass \| 200 grams \| Oscar 2024 \| CP340993988BR San Francisco \| Kirsten 20251124 \| San Francisco - AGL4 | — | — | 1 | $8.32 | $8.32 | Main Ledger: 1 |
 | Ceremonial Cacao Kraft Pouch - Alibaba:269035810001023771 + Cacao Mass Bar CP340993299BR  San Francisco | — | — | 1 | $9.08 | $9.08 | Main Ledger: 1 |
 | Chocolate Wrapper Die Cutter from Rusty | — | — | 1 | $0.00 | $0.00 | Main Ledger: 1 |
 | Collapsible Foldable Wagon Beach Cart | — | — | 1 | $54.30 | $54.30 | Main Ledger: 1 |
@@ -135,7 +134,7 @@
 | Winnowing and Cracking Machine from Rusty | — | — | 1 | $400.00 | $400.00 | Main Ledger: 1 |
 | Cacao Almonds KG - Organic | — | — | 0.6535149999999996 | $100.89 | $65.93 | Main Ledger: 0.6535149999999996 |
 | Caramelized Cacao Beans (KG) + CP340993299BR San Francisco AGL10 | — | — | 0.17 | $36.75 | $6.25 | AGL10: 0.17 |
-| ETH | — | — | 4.751602757091522e-14 | $1428.69 | $0.00 | Main Ledger: 4.751602757091522e-14 |
+| ETH | — | — | 4.751602757091522e-14 | $1432.14 | $0.00 | Main Ledger: 4.751602757091522e-14 |
 
 ## Per-ledger totals
 
@@ -149,11 +148,11 @@
 | AGL6 | 3 | 1385.5853362811577 |
 | AGL8 | 7 | 894.6553227979982 |
 | BEC | 1 | 93.12 |
-| Main Ledger | 99 | 11341.002108682596 |
+| Main Ledger | 98 | 11358.002108682596 |
 | PP1 | 1 | 10 |
 | SEF1 | 2 | 313 |
 
-## Managers (46)
+## Managers (45)
 
 | Manager | Line items | Total units | QR codes |
 |---|---:|---:|---:|
@@ -165,7 +164,7 @@
 | Edge and Node | 4 | 31 | — |
 | Elinor Janelle | 1 | 1 | 4 |
 | Elora - Eugene Oregon | 2 | 9 | — |
-| Gary Teh | 35 | 8969.62903677875 | 321 |
+| Gary Teh | 35 | 8986.62903677875 | 321 |
 | Gergana - The Way Home Shop | 1 | 5 | 5 |
 | Go Ask Alice - Niccolina Ammerman | 2 | 14 | 14 |
 | HackerDojo | 1 | 5 | 5 |
@@ -192,11 +191,10 @@
 | Sacred Earth Farms | 1 | 297 | 297 |
 | Sammi Whitchurch | 1 | 5 | 5 |
 | Santos José Carlos | 1 | 1 | — |
-| Secrets of the Garden - Kirstin | 1 | 1 | — |
 | Shannon Barlow - Ponderosa | 2 | 6 | — |
 | Shuar Design Boutique | 3 | 37 | 29 |
 | Sophia Truesight | 1 | 25 | 109 |
-| SunMint Tree Planting Contract - agl4 | 2 | 403 | — |
+| SunMint Tree Planting Contract - agl4 | 2 | 404 | — |
 | Tess Walkowski | 2 | 13 | 9 |
 | The Enchanted Forest Boutique - Chris and Monique | 1 | 10 | — |
 | The Whole Body Repair Clinic - Andrea / Leesa | 2 | 6 | 5 |
