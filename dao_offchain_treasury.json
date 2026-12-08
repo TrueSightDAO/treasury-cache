@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:55:29.649Z",
+  "generated_at": "2026-12-08T02:56:03.109Z",
   "source": "treasury-cache-publisher",
   "trigger": "process_sales",
   "schema_version": 5,
@@ -2629,12 +2629,6 @@
           "status": "MINTED",
           "currency": "8 Ounce Package Kraft Pouch - Ilheus, Brazil 2024",
           "ledger_shortcut": "https://agroverse.shop/agl4"
-        },
-        {
-          "qr_code": "2024PAULO_20251031",
-          "status": "MINTED",
-          "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Paulo 2024 | Santos 018-2025 016-2025 || Ilheus - AGL8 + 047-3175-3223 - San Francisco",
-          "ledger_shortcut": "https://agroverse.shop/agl8"
         },
         {
           "qr_code": "2024OS_2025051022_N_2",
@@ -11224,6 +11218,6 @@
     "total_value_usd": 37654.05,
     "ledgers_processed": 16,
     "managers_count": 45,
-    "qr_codes_assigned": 1297
+    "qr_codes_assigned": 1296
   }
 }
