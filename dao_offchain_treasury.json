@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T01:08:38.807Z",
+  "generated_at": "2026-12-08T01:48:43.337Z",
   "source": "treasury-cache-publisher",
-  "trigger": "sales_update_main",
+  "trigger": "cron",
   "schema_version": 5,
   "items": [
     {
@@ -12,10 +12,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7320.001759909905,
-      "total_value_usd": 7320,
+      "total_quantity": 7337.001759909905,
+      "total_value_usd": 7337,
       "ledgers": {
-        "Main Ledger": 2327.5004236287477,
+        "Main Ledger": 2344.5004236287477,
         "AGL6": 1369.5853362811577,
         "AGL8": 209.74000000000004,
         "AGL13": 93.6,
@@ -136,10 +136,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 401,
-      "total_value_usd": -601.5,
+      "total_quantity": 402,
+      "total_value_usd": -603,
       "ledgers": {
-        "Main Ledger": 401
+        "Main Ledger": 402
       }
     },
     {
@@ -1375,20 +1375,6 @@
       }
     },
     {
-      "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Oscar 2024 | CP340993988BR San Francisco | Kirsten 20251124 | San Francisco - AGL4",
-      "unit_weight_g": 200,
-      "unit_cost_usd": 8.315440379611111,
-      "inventory_type": null,
-      "unit_format": null,
-      "gtin": null,
-      "hs_code": "1803.1",
-      "total_quantity": 1,
-      "total_value_usd": 8.32,
-      "ledgers": {
-        "Main Ledger": 1
-      }
-    },
-    {
       "currency": "Ceremonial Cacao Kraft Pouch - Alibaba:269035810001023771 + Cacao Mass Bar CP340993299BR  San Francisco",
       "unit_weight_g": 200,
       "unit_cost_usd": 9.079170240500002,
@@ -1643,7 +1629,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1428.6887000000002,
+      "unit_cost_usd": 1432.1358,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2061,8 +2047,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1428.6887000000002,
-          "total_value_usd": 6.788561165945503e-11
+          "unit_cost_usd": 1432.1358,
+          "total_value_usd": 6.804940415809473e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -2094,10 +2080,10 @@
         },
         {
           "currency": "USD",
-          "amount": 2099.1804236287476,
+          "amount": 2116.1804236287476,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 2099.1804236287476
+          "total_value_usd": 2116.1804236287476
         },
         {
           "currency": "USD - provisions for voting rights cash out",
@@ -9937,22 +9923,6 @@
       "qr_codes": []
     },
     {
-      "manager_name": "Secrets of the Garden - Kirstin",
-      "manager_key": "Secrets%20of%20the%20Garden%20-%20Kirstin",
-      "items": [
-        {
-          "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Oscar 2024 | CP340993988BR San Francisco | Kirsten 20251124 | San Francisco - AGL4",
-          "amount": 1,
-          "ledger": "Main Ledger",
-          "unit_weight_g": 200,
-          "hs_code": "1803.1",
-          "unit_cost_usd": 8.315440379611111,
-          "total_value_usd": 8.315440379611111
-        }
-      ],
-      "qr_codes": []
-    },
-    {
       "manager_name": "Shannon Barlow - Ponderosa",
       "manager_key": "Shannon%20Barlow%20-%20Ponderosa",
       "items": [
@@ -10860,10 +10830,10 @@
         },
         {
           "currency": "Cacao Tree To Be Planted",
-          "amount": 400,
+          "amount": 401,
           "ledger": "Main Ledger",
           "unit_cost_usd": -1.5,
-          "total_value_usd": -600
+          "total_value_usd": -601.5
         }
       ],
       "qr_codes": []
@@ -11267,11 +11237,11 @@
     }
   ],
   "totals": {
-    "item_types": 117,
-    "total_units": 19983.762767761742,
-    "total_value_usd": 37611.08,
+    "item_types": 116,
+    "total_units": 20000.762767761742,
+    "total_value_usd": 37618.26,
     "ledgers_processed": 16,
-    "managers_count": 46,
+    "managers_count": 45,
     "qr_codes_assigned": 1300
   }
 }
