@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:57:36.614Z",
+  "generated_at": "2026-12-08T00:58:22.201Z",
   "source": "treasury-cache-publisher",
   "trigger": "process_sales",
   "schema_version": 5,
@@ -9959,26 +9959,7 @@
           "total_value_usd": 16.630880759222222
         }
       ],
-      "qr_codes": [
-        {
-          "qr_code": "2024_20261207_3",
-          "status": "MINTED",
-          "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 + Cacao Mass Bar CP340993299BR  San Francisco",
-          "ledger_shortcut": "https://agroverse.shop/shipments/agl4"
-        },
-        {
-          "qr_code": "2024_20261207_4",
-          "status": "MINTED",
-          "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Oscar 2024 | CP340993988BR San Francisco | Kirsten 20251124 | San Francisco - AGL4",
-          "ledger_shortcut": "https://agroverse.shop/shipments/agl4"
-        },
-        {
-          "qr_code": "2024_20261207_5",
-          "status": "MINTED",
-          "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Oscar 2024 | CP340993988BR San Francisco | Kirsten 20251124 | San Francisco - AGL4",
-          "ledger_shortcut": "https://agroverse.shop/shipments/agl4"
-        }
-      ]
+      "qr_codes": []
     },
     {
       "manager_name": "Shannon Barlow - Ponderosa",
@@ -11300,6 +11281,6 @@
     "total_value_usd": 37590.92,
     "ledgers_processed": 16,
     "managers_count": 46,
-    "qr_codes_assigned": 1303
+    "qr_codes_assigned": 1300
   }
 }
