@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:13:46.486Z",
+  "generated_at": "2026-12-10T18:53:57.218Z",
   "source": "treasury-cache-publisher",
   "trigger": "process_sales",
   "schema_version": 5,
@@ -1629,7 +1629,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1469.7813,
+      "unit_cost_usd": 1462.0086000000001,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2047,8 +2047,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1469.7813,
-          "total_value_usd": 6.983816877401562e-11
+          "unit_cost_usd": 1462.0086000000001,
+          "total_value_usd": 6.946884094651516e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -10814,6 +10814,276 @@
           "status": "MINTED",
           "currency": "SunMint Tree Planting Pledge - QR Code",
           "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_233c51df",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_6e71f492",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_279d4177",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_7f2f1a21",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_c47f14a3",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_ceb74ed4",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_8d3b45cb",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_2ea3b428",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_7ae6cf37",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_6ee43cb9",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_89ce5d16",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_2b6e1a74",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_47451083",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_1f5643c1",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_daf932ae",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_3ab40d0a",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_8389863d",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_a1ea8739",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_1a0b24ab",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_a1c7abec",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_5c330a42",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_75153dd9",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_33fb8824",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_113ad9a1",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_ba0240b4",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_106a9f24",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_82b6a3de",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_aa50627a",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_81ae81ae",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_5e33a400",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_4910bb85",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_4dd7d4c4",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_15f24167",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_4f24efd7",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_2880d7fd",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_07463c93",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_7d98efce",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_3af33662",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_a2db99e6",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_eb23da51",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_38a34a05",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_02ef1a60",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_ae0de15e",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_19ce3d01",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "PLEDGE_20261210_730f2390",
+          "status": "MINTED",
+          "currency": "SunMint Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
         }
       ]
     },
@@ -11242,6 +11512,6 @@
     "total_value_usd": 37714.84,
     "ledgers_processed": 16,
     "managers_count": 45,
-    "qr_codes_assigned": 1300
+    "qr_codes_assigned": 1345
   }
 }
