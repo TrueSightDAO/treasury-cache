@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T19:41:24.928Z",
+  "generated_at": "2026-12-10T19:42:49.268Z",
   "source": "treasury-cache-publisher",
-  "trigger": "process_sales",
+  "trigger": "sales_update_main",
   "schema_version": 5,
   "items": [
     {
@@ -12,10 +12,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7446.579822495852,
-      "total_value_usd": 7446.58,
+      "total_quantity": 7526.579822495852,
+      "total_value_usd": 7526.58,
       "ledgers": {
-        "Main Ledger": 2394.0784862146943,
+        "Main Ledger": 2474.0784862146943,
         "AGL6": 1369.5853362811577,
         "AGL8": 269.74,
         "AGL13": 93.6,
@@ -136,10 +136,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 405,
-      "total_value_usd": -607.5,
+      "total_quantity": 421,
+      "total_value_usd": -631.5,
       "ledgers": {
-        "Main Ledger": 405
+        "Main Ledger": 421
       }
     },
     {
@@ -1629,7 +1629,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1467.1593,
+      "unit_cost_usd": 1468.2113000000002,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2047,8 +2047,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1467.1593,
-          "total_value_usd": 6.971358174972468e-11
+          "unit_cost_usd": 1468.2113000000002,
+          "total_value_usd": 6.976356861072928e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -2080,10 +2080,10 @@
         },
         {
           "currency": "USD",
-          "amount": 2140.758486214694,
+          "amount": 2220.758486214694,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 2140.758486214694
+          "total_value_usd": 2220.758486214694
         },
         {
           "currency": "USD - provisions for voting rights cash out",
@@ -10816,12 +10816,6 @@
           "ledger_shortcut": "https://agroverse.shop/agl4"
         },
         {
-          "qr_code": "PLEDGE_20261210_6e71f492",
-          "status": "MINTED",
-          "currency": "SunMint Tree Planting Pledge - QR Code",
-          "ledger_shortcut": "https://agroverse.shop/agl4"
-        },
-        {
           "qr_code": "PLEDGE_20261210_7f2f1a21",
           "status": "MINTED",
           "currency": "SunMint Tree Planting Pledge - QR Code",
@@ -10852,31 +10846,13 @@
           "ledger_shortcut": "https://agroverse.shop/agl4"
         },
         {
-          "qr_code": "PLEDGE_20261210_6ee43cb9",
-          "status": "MINTED",
-          "currency": "SunMint Tree Planting Pledge - QR Code",
-          "ledger_shortcut": "https://agroverse.shop/agl4"
-        },
-        {
           "qr_code": "PLEDGE_20261210_89ce5d16",
           "status": "MINTED",
           "currency": "SunMint Tree Planting Pledge - QR Code",
           "ledger_shortcut": "https://agroverse.shop/agl4"
         },
         {
-          "qr_code": "PLEDGE_20261210_47451083",
-          "status": "MINTED",
-          "currency": "SunMint Tree Planting Pledge - QR Code",
-          "ledger_shortcut": "https://agroverse.shop/agl4"
-        },
-        {
           "qr_code": "PLEDGE_20261210_daf932ae",
-          "status": "MINTED",
-          "currency": "SunMint Tree Planting Pledge - QR Code",
-          "ledger_shortcut": "https://agroverse.shop/agl4"
-        },
-        {
-          "qr_code": "PLEDGE_20261210_3ab40d0a",
           "status": "MINTED",
           "currency": "SunMint Tree Planting Pledge - QR Code",
           "ledger_shortcut": "https://agroverse.shop/agl4"
@@ -10895,12 +10871,6 @@
         },
         {
           "qr_code": "PLEDGE_20261210_a1c7abec",
-          "status": "MINTED",
-          "currency": "SunMint Tree Planting Pledge - QR Code",
-          "ledger_shortcut": "https://agroverse.shop/agl4"
-        },
-        {
-          "qr_code": "PLEDGE_20261210_5c330a42",
           "status": "MINTED",
           "currency": "SunMint Tree Planting Pledge - QR Code",
           "ledger_shortcut": "https://agroverse.shop/agl4"
@@ -10936,37 +10906,7 @@
           "ledger_shortcut": "https://agroverse.shop/agl4"
         },
         {
-          "qr_code": "PLEDGE_20261210_5e33a400",
-          "status": "MINTED",
-          "currency": "SunMint Tree Planting Pledge - QR Code",
-          "ledger_shortcut": "https://agroverse.shop/agl4"
-        },
-        {
-          "qr_code": "PLEDGE_20261210_4910bb85",
-          "status": "MINTED",
-          "currency": "SunMint Tree Planting Pledge - QR Code",
-          "ledger_shortcut": "https://agroverse.shop/agl4"
-        },
-        {
-          "qr_code": "PLEDGE_20261210_4dd7d4c4",
-          "status": "MINTED",
-          "currency": "SunMint Tree Planting Pledge - QR Code",
-          "ledger_shortcut": "https://agroverse.shop/agl4"
-        },
-        {
-          "qr_code": "PLEDGE_20261210_4f24efd7",
-          "status": "MINTED",
-          "currency": "SunMint Tree Planting Pledge - QR Code",
-          "ledger_shortcut": "https://agroverse.shop/agl4"
-        },
-        {
           "qr_code": "PLEDGE_20261210_7d98efce",
-          "status": "MINTED",
-          "currency": "SunMint Tree Planting Pledge - QR Code",
-          "ledger_shortcut": "https://agroverse.shop/agl4"
-        },
-        {
-          "qr_code": "PLEDGE_20261210_3af33662",
           "status": "MINTED",
           "currency": "SunMint Tree Planting Pledge - QR Code",
           "ledger_shortcut": "https://agroverse.shop/agl4"
@@ -10979,12 +10919,6 @@
         },
         {
           "qr_code": "PLEDGE_20261210_eb23da51",
-          "status": "MINTED",
-          "currency": "SunMint Tree Planting Pledge - QR Code",
-          "ledger_shortcut": "https://agroverse.shop/agl4"
-        },
-        {
-          "qr_code": "PLEDGE_20261210_38a34a05",
           "status": "MINTED",
           "currency": "SunMint Tree Planting Pledge - QR Code",
           "ledger_shortcut": "https://agroverse.shop/agl4"
@@ -11016,10 +10950,10 @@
         },
         {
           "currency": "Cacao Tree To Be Planted",
-          "amount": 404,
+          "amount": 420,
           "ledger": "Main Ledger",
           "unit_cost_usd": -1.5,
-          "total_value_usd": -606
+          "total_value_usd": -630
         }
       ],
       "qr_codes": []
@@ -11424,10 +11358,10 @@
   ],
   "totals": {
     "item_types": 116,
-    "total_units": 20111.762767761746,
-    "total_value_usd": 37718.34,
+    "total_units": 20207.762767761746,
+    "total_value_usd": 37774.34,
     "ledgers_processed": 16,
     "managers_count": 45,
-    "qr_codes_assigned": 1331
+    "qr_codes_assigned": 1320
   }
 }
