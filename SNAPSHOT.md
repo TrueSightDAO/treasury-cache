@@ -5,7 +5,7 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-10T19:50:16.667Z` |
+| Generated at | `2026-12-10T19:58:54.616Z` |
 | Trigger | `process_sales` |
 | Schema version | `5` |
 | Item types | 116 |
@@ -13,7 +13,7 @@
 | Total value USD | $37872.34 |
 | Ledgers processed | 16 |
 | Managers | 45 |
-| QR codes assigned | 1300 |
+| QR codes assigned | 1299 |
 
 ## Items (116, sorted by total quantity)
 
@@ -134,7 +134,7 @@
 | Winnowing and Cracking Machine from Rusty | — | — | 1 | $400.00 | $400.00 | Main Ledger: 1 |
 | Cacao Almonds KG - Organic | — | — | 0.6535149999999996 | $100.89 | $65.93 | Main Ledger: 0.6535149999999996 |
 | Caramelized Cacao Beans (KG) + CP340993299BR San Francisco AGL10 | — | — | 0.17 | $36.75 | $6.25 | AGL10: 0.17 |
-| ETH | — | — | 4.751602757091522e-14 | $1472.70 | $0.00 | Main Ledger: 4.751602757091522e-14 |
+| ETH | — | — | 4.751602757091522e-14 | $1472.79 | $0.00 | Main Ledger: 4.751602757091522e-14 |
 
 ## Per-ledger totals
 
@@ -193,7 +193,7 @@
 | Santos José Carlos | 1 | 1 | — |
 | Shannon Barlow - Ponderosa | 2 | 6 | — |
 | Shuar Design Boutique | 3 | 37 | 29 |
-| Sophia Truesight | 1 | 50 | 110 |
+| Sophia Truesight | 1 | 50 | 109 |
 | SunMint Tree Planting Contract - agl4 | 2 | 451 | — |
 | Tess Walkowski | 2 | 13 | 9 |
 | The Enchanted Forest Boutique - Chris and Monique | 1 | 10 | — |
