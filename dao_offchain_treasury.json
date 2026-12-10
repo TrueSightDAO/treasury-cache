@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:08:48.527Z",
+  "generated_at": "2026-12-10T18:09:31.143Z",
   "source": "treasury-cache-publisher",
   "trigger": "process_sales",
   "schema_version": 5,
@@ -3910,12 +3910,6 @@
         },
         {
           "qr_code": "2024_20261027_12",
-          "status": "MINTED",
-          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
-          "ledger_shortcut": "https://agroverse.shop/agl4"
-        },
-        {
-          "qr_code": "2024_20261027_13",
           "status": "MINTED",
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
           "ledger_shortcut": "https://agroverse.shop/agl4"
@@ -11242,6 +11236,6 @@
     "total_value_usd": 37709.05,
     "ledgers_processed": 16,
     "managers_count": 45,
-    "qr_codes_assigned": 1300
+    "qr_codes_assigned": 1299
   }
 }
