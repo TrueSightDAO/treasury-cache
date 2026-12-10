@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T19:44:53.564Z",
+  "generated_at": "2026-12-10T19:46:23.383Z",
   "source": "treasury-cache-publisher",
-  "trigger": "sales_update_main",
+  "trigger": "process_sales",
   "schema_version": 5,
   "items": [
     {
@@ -12,10 +12,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7616.579822495852,
-      "total_value_usd": 7616.58,
+      "total_quantity": 7641.579822495852,
+      "total_value_usd": 7641.58,
       "ledgers": {
-        "Main Ledger": 2564.0784862146943,
+        "Main Ledger": 2589.0784862146943,
         "AGL6": 1369.5853362811577,
         "AGL8": 269.74,
         "AGL13": 93.6,
@@ -121,10 +121,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 439,
-      "total_value_usd": -658.5,
+      "total_quantity": 444,
+      "total_value_usd": -666,
       "ledgers": {
-        "Main Ledger": 439
+        "Main Ledger": 444
       }
     },
     {
@@ -1629,7 +1629,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1467.4674,
+      "unit_cost_usd": 1469.3555000000001,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2047,8 +2047,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1467.4674,
-          "total_value_usd": 6.972822143781927e-11
+          "unit_cost_usd": 1469.3555000000001,
+          "total_value_usd": 6.981793644947593e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -2080,10 +2080,10 @@
         },
         {
           "currency": "USD",
-          "amount": 2310.758486214694,
+          "amount": 2335.758486214694,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 2310.758486214694
+          "total_value_usd": 2335.758486214694
         },
         {
           "currency": "USD - provisions for voting rights cash out",
@@ -10810,36 +10810,6 @@
           "ledger_shortcut": "https://agroverse.shop/agl4"
         },
         {
-          "qr_code": "PLEDGE_20261210_c47f14a3",
-          "status": "MINTED",
-          "currency": "SunMint Tree Planting Pledge - QR Code",
-          "ledger_shortcut": "https://agroverse.shop/agl4"
-        },
-        {
-          "qr_code": "PLEDGE_20261210_ceb74ed4",
-          "status": "MINTED",
-          "currency": "SunMint Tree Planting Pledge - QR Code",
-          "ledger_shortcut": "https://agroverse.shop/agl4"
-        },
-        {
-          "qr_code": "PLEDGE_20261210_daf932ae",
-          "status": "MINTED",
-          "currency": "SunMint Tree Planting Pledge - QR Code",
-          "ledger_shortcut": "https://agroverse.shop/agl4"
-        },
-        {
-          "qr_code": "PLEDGE_20261210_ba0240b4",
-          "status": "MINTED",
-          "currency": "SunMint Tree Planting Pledge - QR Code",
-          "ledger_shortcut": "https://agroverse.shop/agl4"
-        },
-        {
-          "qr_code": "PLEDGE_20261210_eb23da51",
-          "status": "MINTED",
-          "currency": "SunMint Tree Planting Pledge - QR Code",
-          "ledger_shortcut": "https://agroverse.shop/agl4"
-        },
-        {
           "qr_code": "PLEDGE_20261210_730f2390",
           "status": "MINTED",
           "currency": "SunMint Tree Planting Pledge - QR Code",
@@ -10860,10 +10830,10 @@
         },
         {
           "currency": "Cacao Tree To Be Planted",
-          "amount": 438,
+          "amount": 443,
           "ledger": "Main Ledger",
           "unit_cost_usd": -1.5,
-          "total_value_usd": -657
+          "total_value_usd": -664.5
         }
       ],
       "qr_codes": []
@@ -11268,10 +11238,10 @@
   ],
   "totals": {
     "item_types": 116,
-    "total_units": 20315.762767761746,
-    "total_value_usd": 37837.34,
+    "total_units": 20345.762767761746,
+    "total_value_usd": 37854.84,
     "ledgers_processed": 16,
     "managers_count": 45,
-    "qr_codes_assigned": 1305
+    "qr_codes_assigned": 1300
   }
 }
