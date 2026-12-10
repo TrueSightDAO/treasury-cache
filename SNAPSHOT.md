@@ -5,15 +5,15 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-10T19:39:29.984Z` |
-| Trigger | `process_sales` |
+| Generated at | `2026-12-10T19:39:58.820Z` |
+| Trigger | `sales_update_main` |
 | Schema version | `5` |
 | Item types | 116 |
 | Total units | 20105.762767761746 |
 | Total value USD | $37714.84 |
 | Ledgers processed | 16 |
 | Managers | 45 |
-| QR codes assigned | 1344 |
+| QR codes assigned | 1342 |
 
 ## Items (116, sorted by total quantity)
 
@@ -193,7 +193,7 @@
 | Santos José Carlos | 1 | 1 | — |
 | Shannon Barlow - Ponderosa | 2 | 6 | — |
 | Shuar Design Boutique | 3 | 37 | 29 |
-| Sophia Truesight | 1 | 50 | 154 |
+| Sophia Truesight | 1 | 50 | 152 |
 | SunMint Tree Planting Contract - agl4 | 2 | 406 | — |
 | Tess Walkowski | 2 | 13 | 9 |
 | The Enchanted Forest Boutique - Chris and Monique | 1 | 10 | — |
