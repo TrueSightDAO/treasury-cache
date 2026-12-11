@@ -5,12 +5,12 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-11T02:58:27.911Z` |
-| Trigger | `manual` |
+| Generated at | `2026-12-11T03:48:36.419Z` |
+| Trigger | `cron` |
 | Schema version | `5` |
 | Item types | 116 |
 | Total units | 20381.762767761746 |
-| Total value USD | $37875.84 |
+| Total value USD | $37875.85 |
 | Ledgers processed | 16 |
 | Managers | 45 |
 | QR codes assigned | 1299 |
@@ -19,7 +19,7 @@
 
 | Currency | Inventory type | Unit format | Units | Unit cost USD | Total value USD | Ledgers |
 |---|---|---|---:|---:|---:|---|
-| USD | — | — | 7671.579822495852 | $1.00 | $7671.58 | AGL10: 347.83, AGL13: 93.6, AGL14: 764.5, AGL15: 2023.0559999999996, AGL16: 75.06999999999994, AGL6: 1369.5853362811577, AGL8: 269.74, BEC: 93.12, Main Ledger: 2619.0784862146943, SEF1: 16 |
+| USD | — | — | 7671.396401816899 | $1.00 | $7671.40 | AGL10: 347.83, AGL13: 93.6, AGL14: 764.5, AGL15: 2023.0559999999996, AGL16: 75.06999999999994, AGL6: 1369.5853362811577, AGL8: 269.74, BEC: 93.12, Main Ledger: 2618.895065535742, SEF1: 16 |
 | Cacao Nibs Kraft Pouch - V2 | Packaging Material | Bulk | 2364 | $0.70 | $1662.65 | Main Ledger: 2364 |
 | AGL13 equity holdings | — | — | 2221.5297592375 | $1.00 | $2221.53 | AGL15: 2214.61, Main Ledger: 6.919759237499999 |
 | RMB (CNY, ¥) | — | — | 1000 | $0.15 | $150.00 | Main Ledger: 1000 |
@@ -51,7 +51,7 @@
 | Joyberg kraft cash envelope 6.5x3.2in (per piece, Amazon 111-2611520-6121033) | — | — | 89 | $0.07 | $6.27 | Main Ledger: 89 |
 | Cacao Nibs (KG) - Ilheus, Brazil 2024 + 047-3175-3223 - San Francisco | Cacao Nib | Bulk | 74 | $42.08 | $3114.13 | Main Ledger: 74 |
 | USDT | — | — | 66.9280758999999 | $1.00 | $66.93 | Main Ledger: 66.9280758999999 |
-| USD - provisions for voting rights cash out | — | — | 60.713723382901584 | $1.00 | $60.71 | Main Ledger: 60.713723382901584 |
+| USD - provisions for voting rights cash out | — | — | 60.89714406185392 | $1.00 | $60.90 | Main Ledger: 60.89714406185392 |
 | Cacao Mass Bar (loose grams) - AGL2 | Cacao Mass | Bulk | 50 | $0.03 | $1.55 | Main Ledger: 50 |
 | Chocolate Mold from Rusty | — | — | 50 | $10.00 | $500.00 | Main Ledger: 50 |
 | Cacao Mass Bar (500grams) - Ilheus, Brazil 2024 + 047-3175-3223 - San Francisco | Cacao Mass | Bulk | 37 | $24.43 | $903.78 | Main Ledger: 37 |
@@ -134,7 +134,7 @@
 | Winnowing and Cracking Machine from Rusty | — | — | 1 | $400.00 | $400.00 | Main Ledger: 1 |
 | Cacao Almonds KG - Organic | — | — | 0.6535149999999996 | $100.89 | $65.93 | Main Ledger: 0.6535149999999996 |
 | Caramelized Cacao Beans (KG) + CP340993299BR San Francisco AGL10 | — | — | 0.17 | $36.75 | $6.25 | AGL10: 0.17 |
-| ETH | — | — | 4.751602757091522e-14 | $1448.13 | $0.00 | Main Ledger: 4.751602757091522e-14 |
+| ETH | — | — | 4.751602757091522e-14 | $1448.48 | $0.00 | Main Ledger: 4.751602757091522e-14 |
 
 ## Per-ledger totals
 
@@ -164,7 +164,7 @@
 | Edge and Node | 4 | 31 | — |
 | Elinor Janelle | 1 | 1 | 4 |
 | Elora - Eugene Oregon | 2 | 9 | — |
-| Gary Teh | 35 | 9294.629036778751 | 322 |
+| Gary Teh | 35 | 9294.62903677875 | 322 |
 | Gergana - The Way Home Shop | 1 | 5 | 5 |
 | Go Ask Alice - Niccolina Ammerman | 2 | 14 | 14 |
 | HackerDojo | 1 | 5 | 5 |
