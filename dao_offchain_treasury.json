@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T21:10:11.702Z",
+  "generated_at": "2026-12-12T21:12:01.186Z",
   "source": "treasury-cache-publisher",
-  "trigger": "manual",
+  "trigger": "process_sales",
   "schema_version": 5,
   "items": [
     {
@@ -1629,7 +1629,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1463.5600000000002,
+      "unit_cost_usd": 1463.6276,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2058,8 +2058,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1463.5600000000002,
-          "total_value_usd": 6.954255731168868e-11
+          "unit_cost_usd": 1463.6276,
+          "total_value_usd": 6.954576939515248e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -2667,12 +2667,6 @@
         },
         {
           "qr_code": "2024PAULO_20251006",
-          "status": "MINTED",
-          "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Paulo 2024 | Santos 018-2025 016-2025 || Ilheus - AGL8 + 047-3175-3223 - San Francisco",
-          "ledger_shortcut": "https://agroverse.shop/agl8"
-        },
-        {
-          "qr_code": "2024PAULO_20251007",
           "status": "MINTED",
           "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Paulo 2024 | Santos 018-2025 016-2025 || Ilheus - AGL8 + 047-3175-3223 - San Francisco",
           "ledger_shortcut": "https://agroverse.shop/agl8"
@@ -11247,6 +11241,6 @@
     "total_value_usd": 37792.69,
     "ledgers_processed": 16,
     "managers_count": 45,
-    "qr_codes_assigned": 1299
+    "qr_codes_assigned": 1298
   }
 }
