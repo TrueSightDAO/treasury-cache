@@ -5,7 +5,7 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-12T02:13:44.987Z` |
+| Generated at | `2026-12-12T02:14:48.337Z` |
 | Trigger | `movement` |
 | Schema version | `5` |
 | Item types | 116 |
@@ -164,7 +164,7 @@
 | Edge and Node | 4 | 31 | — |
 | Elinor Janelle | 1 | 1 | 4 |
 | Elora - Eugene Oregon | 2 | 9 | — |
-| Gary Teh | 36 | 9310.62903677875 | 348 |
+| Gary Teh | 36 | 9320.62903677875 | 350 |
 | Gergana - The Way Home Shop | 1 | 5 | 5 |
 | Go Ask Alice - Niccolina Ammerman | 2 | 14 | 14 |
 | HackerDojo | 1 | 5 | 5 |
@@ -173,7 +173,7 @@
 | Jae Nice | 1 | 7 | 8 |
 | Jenifer Runnion | 1 | 10 | 10 |
 | Kelly Springer | 2 | 10 | 9 |
-| Kirsten Ritschel | 33 | 1623.5546081849998 | 53 |
+| Kirsten Ritschel | 33 | 1613.5546081849998 | 51 |
 | Linda Ford | 1 | 14 | — |
 | Lumin Earth Apothecary - Summer and Sierra | 2 | 72.91 | 2 |
 | Matheus Reis | 22 | 1271.585122798 | 268 |
