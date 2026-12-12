@@ -5,12 +5,12 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-12T02:09:43.918Z` |
+| Generated at | `2026-12-12T02:11:00.747Z` |
 | Trigger | `movement` |
 | Schema version | `5` |
 | Item types | 116 |
-| Total units | 20380.762767761746 |
-| Total value USD | $37861.99 |
+| Total units | 20377.762767761746 |
+| Total value USD | $37820.41 |
 | Ledgers processed | 16 |
 | Managers | 45 |
 | QR codes assigned | 1299 |
@@ -35,7 +35,7 @@
 | Cacao Mass Bar (loose grams) - Ilheus, Brazil 2024 + CP340993838BR - Zurich | — | — | 240 | $0.05 | $11.51 | Main Ledger: 240 |
 | Cacao Tea 1g \| Cacao Almonds KG - Organic (Fazenda São Jorge) \| Gary Teh 20260710 \| San Francisco | — | — | 229 | $0.11 | $25.76 | Main Ledger: 229 |
 | Ceremonial Cacao Kraft Pouch - 20250219006 | Packaging Material | Bulk | 189 | $0.68 | $127.66 | Main Ledger: 189 |
-| Ceremonial Cacao Kraft Pouch - 20250219006 \| Cacao Mass \| 200 grams \| Paulo 2024 \| Santos 018-2025 016-2025 \|\| Ilheus - AGL8 + 047-3175-3223 - San Francisco | Cacao Mass | Retail Ready | 168 | $13.86 | $2328.24 | AGL8: 168 |
+| Ceremonial Cacao Kraft Pouch - 20250219006 \| Cacao Mass \| 200 grams \| Paulo 2024 \| Santos 018-2025 016-2025 \|\| Ilheus - AGL8 + 047-3175-3223 - San Francisco | Cacao Mass | Retail Ready | 165 | $13.86 | $2286.66 | AGL8: 165 |
 | AGL8 equity holdings | — | — | 163.064 | $1.00 | $163.06 | AGL15: 163.064 |
 | 8 Ounce Package Kraft Pouch - Ilheus, Brazil 2024 + 047-3175-3223 - San Francisco | Cacao Nib | Retail Ready | 129 | $10.60 | $1367.28 | Main Ledger: 129 |
 | Joyberg kraft cash envelope 6.5x3.2in (per piece, Amazon 111-8856757-9215427) | — | — | 120 | $0.06 | $7.59 | Main Ledger: 120 |
@@ -146,7 +146,7 @@
 | AGL15 | 3 | 4400.73 |
 | AGL16 | 2 | 183.06999999999994 |
 | AGL6 | 3 | 1385.5853362811577 |
-| AGL8 | 7 | 953.6553227979982 |
+| AGL8 | 7 | 950.6553227979982 |
 | BEC | 1 | 93.12 |
 | Main Ledger | 98 | 11679.002108682596 |
 | PP1 | 1 | 10 |
@@ -164,7 +164,7 @@
 | Edge and Node | 4 | 31 | — |
 | Elinor Janelle | 1 | 1 | 4 |
 | Elora - Eugene Oregon | 2 | 9 | — |
-| Gary Teh | 35 | 9294.62903677875 | 325 |
+| Gary Teh | 35 | 9294.62903677875 | 333 |
 | Gergana - The Way Home Shop | 1 | 5 | 5 |
 | Go Ask Alice - Niccolina Ammerman | 2 | 14 | 14 |
 | HackerDojo | 1 | 5 | 5 |
@@ -173,7 +173,7 @@
 | Jae Nice | 1 | 7 | 8 |
 | Jenifer Runnion | 1 | 10 | 10 |
 | Kelly Springer | 2 | 10 | 9 |
-| Kirsten Ritschel | 33 | 1644.5546081849998 | 76 |
+| Kirsten Ritschel | 33 | 1641.5546081849998 | 68 |
 | Linda Ford | 1 | 14 | — |
 | Lumin Earth Apothecary - Summer and Sierra | 2 | 72.91 | 2 |
 | Matheus Reis | 22 | 1271.585122798 | 268 |
