@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:12:39.938Z",
+  "generated_at": "2026-12-12T21:19:35.322Z",
   "source": "treasury-cache-publisher",
   "trigger": "manual",
   "schema_version": 5,
@@ -12,12 +12,12 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7671.212981137947,
-      "total_value_usd": 7671.21,
+      "total_quantity": 7701.212981137947,
+      "total_value_usd": 7701.21,
       "ledgers": {
         "Main Ledger": 2618.71164485679,
         "AGL6": 1369.5853362811577,
-        "AGL8": 269.74,
+        "AGL8": 299.74,
         "AGL13": 93.6,
         "AGL10": 347.83,
         "AGL14": 764.5,
@@ -262,10 +262,10 @@
       "unit_format": "Retail Ready",
       "gtin": null,
       "hs_code": "1803.1",
-      "total_quantity": 163,
-      "total_value_usd": 2258.95,
+      "total_quantity": 162,
+      "total_value_usd": 2245.09,
       "ledgers": {
-        "AGL8": 163
+        "AGL8": 162
       }
     },
     {
@@ -1629,7 +1629,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1463.1633000000002,
+      "unit_cost_usd": 1463.1911,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -1931,21 +1931,21 @@
         },
         {
           "currency": "[AGL8] Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Paulo 2024 | Santos 018-2025 016-2025 || Ilheus - AGL8 + 047-3175-3223 - San Francisco",
-          "amount": 33,
+          "amount": 32,
           "ledger": "AGL8",
           "unit_weight_g": 200,
           "inventory_type": "Cacao Mass",
           "unit_format": "Retail Ready",
           "hs_code": "1803.1",
           "unit_cost_usd": 13.85857,
-          "total_value_usd": 457.33
+          "total_value_usd": 443.47
         },
         {
           "currency": "[AGL8] USD",
-          "amount": 269.74,
+          "amount": 299.74,
           "ledger": "AGL8",
           "unit_cost_usd": 1,
-          "total_value_usd": 269.74
+          "total_value_usd": 299.74
         },
         {
           "currency": "[BEC] USD",
@@ -2058,8 +2058,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1463.1633000000002,
-          "total_value_usd": 6.952370770355131e-11
+          "unit_cost_usd": 1463.1911,
+          "total_value_usd": 6.952502864911778e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -11237,8 +11237,8 @@
   ],
   "totals": {
     "item_types": 116,
-    "total_units": 20375.762767761746,
-    "total_value_usd": 37792.69,
+    "total_units": 20404.762767761746,
+    "total_value_usd": 37808.83,
     "ledgers_processed": 16,
     "managers_count": 45,
     "qr_codes_assigned": 1298
