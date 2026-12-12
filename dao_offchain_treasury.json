@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T02:14:48.337Z",
+  "generated_at": "2026-12-12T02:48:41.562Z",
   "source": "treasury-cache-publisher",
-  "trigger": "movement",
+  "trigger": "cron",
   "schema_version": 5,
   "items": [
     {
@@ -1629,7 +1629,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1456.4384,
+      "unit_cost_usd": 1456.9067,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -1931,14 +1931,14 @@
         },
         {
           "currency": "[AGL8] Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Paulo 2024 | Santos 018-2025 016-2025 || Ilheus - AGL8 + 047-3175-3223 - San Francisco",
-          "amount": 26,
+          "amount": 33,
           "ledger": "AGL8",
           "unit_weight_g": 200,
           "inventory_type": "Cacao Mass",
           "unit_format": "Retail Ready",
           "hs_code": "1803.1",
           "unit_cost_usd": 13.85857,
-          "total_value_usd": 360.32
+          "total_value_usd": 457.33
         },
         {
           "currency": "[AGL8] USD",
@@ -2058,8 +2058,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1456.4384,
-          "total_value_usd": 6.920416716973964e-11
+          "unit_cost_usd": 1456.9067,
+          "total_value_usd": 6.922641892545111e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -4777,14 +4777,14 @@
         },
         {
           "currency": "[AGL8] Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Paulo 2024 | Santos 018-2025 016-2025 || Ilheus - AGL8 + 047-3175-3223 - San Francisco",
-          "amount": 137,
+          "amount": 130,
           "ledger": "AGL8",
           "unit_weight_g": 200,
           "inventory_type": "Cacao Mass",
           "unit_format": "Retail Ready",
           "hs_code": "1803.1",
           "unit_cost_usd": 13.85857,
-          "total_value_usd": 1898.62
+          "total_value_usd": 1801.61
         },
         {
           "currency": "8 Ounce Package Kraft Pouch  CP340992735BR",
