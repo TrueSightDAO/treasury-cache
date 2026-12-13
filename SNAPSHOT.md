@@ -5,7 +5,7 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-13T02:14:31.307Z` |
+| Generated at | `2026-12-13T02:15:13.755Z` |
 | Trigger | `process_sales` |
 | Schema version | `5` |
 | Item types | 116 |
@@ -13,7 +13,7 @@
 | Total value USD | $37808.83 |
 | Ledgers processed | 16 |
 | Managers | 45 |
-| QR codes assigned | 1296 |
+| QR codes assigned | 1294 |
 
 ## Items (116, sorted by total quantity)
 
@@ -176,7 +176,7 @@
 | Kirsten Ritschel | 33 | 1606.5546081849998 | 49 |
 | Linda Ford | 1 | 14 | — |
 | Lumin Earth Apothecary - Summer and Sierra | 2 | 72.91 | 2 |
-| Matheus Reis | 22 | 1271.585122798 | 268 |
+| Matheus Reis | 22 | 1271.585122798 | 266 |
 | Melinda Larios | 1 | 10 | 10 |
 | Micheal Johnson | 2 | 85 | — |
 | Miss Tomato - Asad | 1 | 10 | — |
