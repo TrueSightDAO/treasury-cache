@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:13:51.723Z",
+  "generated_at": "2026-12-13T02:14:31.307Z",
   "source": "treasury-cache-publisher",
   "trigger": "process_sales",
   "schema_version": 5,
@@ -1629,7 +1629,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1465.9659000000001,
+      "unit_cost_usd": 1466.5935000000002,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2058,8 +2058,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1465.9659000000001,
-          "total_value_usd": 6.965687612242156e-11
+          "unit_cost_usd": 1466.5935000000002,
+          "total_value_usd": 6.968669718132505e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -5006,12 +5006,6 @@
       "qr_codes": [
         {
           "qr_code": "2024OSCAR_20250711_NIBS_10",
-          "status": "MINTED",
-          "currency": "8 Ounce Package Kraft Pouch  CP340992735BR",
-          "ledger_shortcut": "https://agroverse.shop/agl4"
-        },
-        {
-          "qr_code": "2024OSCAR_20250711_NIBS_12",
           "status": "MINTED",
           "currency": "8 Ounce Package Kraft Pouch  CP340992735BR",
           "ledger_shortcut": "https://agroverse.shop/agl4"
@@ -11235,6 +11229,6 @@
     "total_value_usd": 37808.83,
     "ledgers_processed": 16,
     "managers_count": 45,
-    "qr_codes_assigned": 1297
+    "qr_codes_assigned": 1296
   }
 }
