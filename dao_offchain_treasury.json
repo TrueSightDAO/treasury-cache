@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:16:24.465Z",
+  "generated_at": "2026-12-13T02:16:48.983Z",
   "source": "treasury-cache-publisher",
   "trigger": "process_sales",
   "schema_version": 5,
@@ -12,10 +12,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7779.832981137947,
-      "total_value_usd": 7779.83,
+      "total_quantity": 7803.862981137947,
+      "total_value_usd": 7803.86,
       "ledgers": {
-        "Main Ledger": 2697.3316448567903,
+        "Main Ledger": 2721.36164485679,
         "AGL6": 1369.5853362811577,
         "AGL8": 299.74,
         "AGL13": 93.6,
@@ -121,10 +121,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 453,
-      "total_value_usd": -679.5,
+      "total_quantity": 454,
+      "total_value_usd": -681,
       "ledgers": {
-        "Main Ledger": 453
+        "Main Ledger": 454
       }
     },
     {
@@ -969,20 +969,6 @@
       }
     },
     {
-      "currency": "8 Ounce Package Kraft Pouch - Ilheus, Brazil 2024",
-      "unit_weight_g": null,
-      "unit_cost_usd": 6.64,
-      "inventory_type": "Cacao Nib",
-      "unit_format": "Retail Ready",
-      "gtin": null,
-      "hs_code": null,
-      "total_quantity": 4,
-      "total_value_usd": 26.56,
-      "ledgers": {
-        "Main Ledger": 4
-      }
-    },
-    {
       "currency": "Refurbished wood pallet (per pallet, Matheus Ilheus, R$180/4 receipt 20260409)",
       "unit_weight_g": null,
       "unit_cost_usd": 10.4535,
@@ -1008,6 +994,20 @@
       "total_value_usd": 6.16,
       "ledgers": {
         "AGL8": 3.25
+      }
+    },
+    {
+      "currency": "8 Ounce Package Kraft Pouch - Ilheus, Brazil 2024",
+      "unit_weight_g": null,
+      "unit_cost_usd": 6.64,
+      "inventory_type": "Cacao Nib",
+      "unit_format": "Retail Ready",
+      "gtin": null,
+      "hs_code": null,
+      "total_quantity": 3,
+      "total_value_usd": 19.92,
+      "ledgers": {
+        "Main Ledger": 3
       }
     },
     {
@@ -1629,7 +1629,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1466.5935000000002,
+      "unit_cost_usd": 1466.6775,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2058,8 +2058,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1466.5935000000002,
-          "total_value_usd": 6.968669718132505e-11
+          "unit_cost_usd": 1466.6775,
+          "total_value_usd": 6.9690688527641e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -5357,12 +5357,12 @@
         },
         {
           "currency": "8 Ounce Package Kraft Pouch - Ilheus, Brazil 2024",
-          "amount": 4,
+          "amount": 3,
           "ledger": "Main Ledger",
           "inventory_type": "Cacao Nib",
           "unit_format": "Retail Ready",
           "unit_cost_usd": 6.64,
-          "total_value_usd": 26.56
+          "total_value_usd": 19.919999999999998
         },
         {
           "currency": "Axial Exhaust Fan 100mm Turbo 220V - Mercado Livre MLBU4320471013 - Ilheus Warehouse",
@@ -5515,10 +5515,10 @@
         },
         {
           "currency": "USD",
-          "amount": 24.03,
+          "amount": 48.06,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 24.03
+          "total_value_usd": 48.06
         }
       ],
       "qr_codes": [
@@ -10805,10 +10805,10 @@
         },
         {
           "currency": "Cacao Tree To Be Planted",
-          "amount": 452,
+          "amount": 453,
           "ledger": "Main Ledger",
           "unit_cost_usd": -1.5,
-          "total_value_usd": -678
+          "total_value_usd": -679.5
         }
       ],
       "qr_codes": []
@@ -11213,8 +11213,8 @@
   ],
   "totals": {
     "item_types": 116,
-    "total_units": 20483.382767761745,
-    "total_value_usd": 37859.29,
+    "total_units": 20507.412767761743,
+    "total_value_usd": 37875.18,
     "ledgers_processed": 16,
     "managers_count": 45,
     "qr_codes_assigned": 1294
