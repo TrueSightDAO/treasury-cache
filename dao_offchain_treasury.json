@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13T06:18:03.480Z",
+  "generated_at": "2026-12-13T06:49:09.335Z",
   "source": "treasury-cache-publisher",
-  "trigger": "sales_update_main",
+  "trigger": "cron",
   "schema_version": 5,
   "items": [
     {
@@ -12,10 +12,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7755.609891007548,
-      "total_value_usd": 7755.61,
+      "total_quantity": 7770.609891007548,
+      "total_value_usd": 7770.61,
       "ledgers": {
-        "Main Ledger": 2673.108554726391,
+        "Main Ledger": 2688.108554726391,
         "AGL6": 1369.5853362811577,
         "AGL8": 299.74,
         "AGL13": 93.6,
@@ -612,10 +612,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 29,
-      "total_value_usd": 78.56,
+      "total_quantity": 28,
+      "total_value_usd": 75.85,
       "ledgers": {
-        "Main Ledger": 29
+        "Main Ledger": 28
       }
     },
     {
@@ -1629,7 +1629,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1488.4067,
+      "unit_cost_usd": 1489.2924,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -1980,10 +1980,10 @@
         },
         {
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
-          "amount": 28,
+          "amount": 27,
           "ledger": "Main Ledger",
           "unit_cost_usd": 2.709,
-          "total_value_usd": 75.852
+          "total_value_usd": 73.143
         },
         {
           "currency": "Amazon LFSEMINI camping stove windscreen 16 plates + drawstring bag (per unit, order 111-8445495-0894600)",
@@ -2058,8 +2058,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1488.4067,
-          "total_value_usd": 7.072317379393494e-11
+          "unit_cost_usd": 1489.2924,
+          "total_value_usd": 7.07652587395545e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -2091,10 +2091,10 @@
         },
         {
           "currency": "USD",
-          "amount": 2419.788554726391,
+          "amount": 2429.788554726391,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 2419.788554726391
+          "total_value_usd": 2429.788554726391
         },
         {
           "currency": "USD - provisions for voting rights cash out",
@@ -3896,6 +3896,12 @@
           "ledger_shortcut": "https://agroverse.shop/agl13"
         },
         {
+          "qr_code": "2025_20261025_19",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
           "qr_code": "2025_20261025_21",
           "status": "MINTED",
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
@@ -4072,6 +4078,12 @@
         {
           "qr_code": "2024_20261027_11",
           "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "2024_20261027_12",
+          "status": "ASSIGNED_TO_TREE",
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
           "ledger_shortcut": "https://agroverse.shop/agl4"
         },
@@ -10122,10 +10134,10 @@
       "items": [
         {
           "currency": "USD",
-          "amount": 50,
+          "amount": 55,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 50
+          "total_value_usd": 55
         }
       ],
       "qr_codes": [
@@ -11206,10 +11218,10 @@
   ],
   "totals": {
     "item_types": 116,
-    "total_units": 20459.352767761746,
-    "total_value_usd": 37843.4,
+    "total_units": 20473.352767761746,
+    "total_value_usd": 37855.69,
     "ledgers_processed": 16,
     "managers_count": 45,
-    "qr_codes_assigned": 1294
+    "qr_codes_assigned": 1296
   }
 }
