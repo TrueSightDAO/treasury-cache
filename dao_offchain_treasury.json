@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:14:31.307Z",
+  "generated_at": "2026-12-13T02:15:13.755Z",
   "source": "treasury-cache-publisher",
   "trigger": "process_sales",
   "schema_version": 5,
@@ -5560,18 +5560,6 @@
         },
         {
           "qr_code": "2024OSCAR_20250826_NIBS_10",
-          "status": "MINTED",
-          "currency": "8 Ounce Package Kraft Pouch - Ilheus, Brazil 2024",
-          "ledger_shortcut": "https://agroverse.shop/agl4"
-        },
-        {
-          "qr_code": "2024OSCAR_20250826_NIBS_11",
-          "status": "MINTED",
-          "currency": "8 Ounce Package Kraft Pouch - Ilheus, Brazil 2024",
-          "ledger_shortcut": "https://agroverse.shop/agl4"
-        },
-        {
-          "qr_code": "2024OSCAR_20250826_NIBS_12",
           "status": "MINTED",
           "currency": "8 Ounce Package Kraft Pouch - Ilheus, Brazil 2024",
           "ledger_shortcut": "https://agroverse.shop/agl4"
@@ -11229,6 +11217,6 @@
     "total_value_usd": 37808.83,
     "ledgers_processed": 16,
     "managers_count": 45,
-    "qr_codes_assigned": 1296
+    "qr_codes_assigned": 1294
   }
 }
