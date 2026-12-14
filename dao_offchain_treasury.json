@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T22:27:34.449Z",
+  "generated_at": "2026-12-14T22:45:16.852Z",
   "source": "treasury-cache-publisher",
-  "trigger": "expense_processing",
+  "trigger": "process_sales",
   "schema_version": 5,
   "items": [
     {
@@ -1629,7 +1629,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1420.9471,
+      "unit_cost_usd": 1384.3356,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2058,8 +2058,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1420.9471,
-          "total_value_usd": 6.751776158041203e-11
+          "unit_cost_usd": 1384.3356,
+          "total_value_usd": 6.577812853699947e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -2692,6 +2692,12 @@
         {
           "qr_code": "2024PAULO_20251010",
           "status": "MINTED",
+          "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Paulo 2024 | Santos 018-2025 016-2025 || Ilheus - AGL8 + 047-3175-3223 - San Francisco",
+          "ledger_shortcut": "https://agroverse.shop/agl8"
+        },
+        {
+          "qr_code": "2024PAULO_20251011",
+          "status": "ASSIGNED_TO_TREE",
           "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Paulo 2024 | Santos 018-2025 016-2025 || Ilheus - AGL8 + 047-3175-3223 - San Francisco",
           "ledger_shortcut": "https://agroverse.shop/agl8"
         },
@@ -4026,12 +4032,6 @@
           "status": "MINTED",
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
           "ledger_shortcut": "https://agroverse.shop/agl13"
-        },
-        {
-          "qr_code": "2024_20261027_3",
-          "status": "MINTED",
-          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
-          "ledger_shortcut": "https://agroverse.shop/agl4"
         },
         {
           "qr_code": "2024_20261027_4",
