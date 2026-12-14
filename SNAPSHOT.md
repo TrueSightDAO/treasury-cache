@@ -5,7 +5,7 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-14T22:52:00.445Z` |
+| Generated at | `2026-12-14T22:52:26.978Z` |
 | Trigger | `process_sales` |
 | Schema version | `5` |
 | Item types | 116 |
