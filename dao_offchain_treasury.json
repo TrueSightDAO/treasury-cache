@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T22:48:13.992Z",
+  "generated_at": "2026-12-14T22:48:27.770Z",
   "source": "treasury-cache-publisher",
-  "trigger": "process_sales",
+  "trigger": "sales_update_agl",
   "schema_version": 5,
   "items": [
     {
@@ -12,10 +12,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7781.255081813345,
-      "total_value_usd": 7781.26,
+      "total_quantity": 7791.255081813345,
+      "total_value_usd": 7791.26,
       "ledgers": {
-        "Main Ledger": 2696.9137455321875,
+        "Main Ledger": 2706.9137455321875,
         "AGL6": 1369.5853362811577,
         "AGL8": 329.74,
         "AGL13": 93.6,
@@ -121,10 +121,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 452,
-      "total_value_usd": -678,
+      "total_quantity": 453,
+      "total_value_usd": -679.5,
       "ledgers": {
-        "Main Ledger": 452
+        "Main Ledger": 453
       }
     },
     {
@@ -612,10 +612,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 28,
-      "total_value_usd": 75.85,
+      "total_quantity": 27,
+      "total_value_usd": 73.14,
       "ledgers": {
-        "Main Ledger": 28
+        "Main Ledger": 27
       }
     },
     {
@@ -1980,10 +1980,10 @@
         },
         {
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
-          "amount": 27,
+          "amount": 26,
           "ledger": "Main Ledger",
           "unit_cost_usd": 2.709,
-          "total_value_usd": 73.143
+          "total_value_usd": 70.434
         },
         {
           "currency": "Amazon LFSEMINI camping stove windscreen 16 plates + drawstring bag (per unit, order 111-8445495-0894600)",
@@ -2091,10 +2091,10 @@
         },
         {
           "currency": "USD",
-          "amount": 2428.5937455321873,
+          "amount": 2438.5937455321873,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 2428.5937455321873
+          "total_value_usd": 2438.5937455321873
         },
         {
           "currency": "USD - provisions for voting rights cash out",
@@ -10804,10 +10804,10 @@
         },
         {
           "currency": "Cacao Tree To Be Planted",
-          "amount": 451,
+          "amount": 452,
           "ledger": "Main Ledger",
           "unit_cost_usd": -1.5,
-          "total_value_usd": -676.5
+          "total_value_usd": -678
         }
       ],
       "qr_codes": []
@@ -11212,8 +11212,8 @@
   ],
   "totals": {
     "item_types": 116,
-    "total_units": 20483.192767761746,
-    "total_value_usd": 37852.68,
+    "total_units": 20493.192767761746,
+    "total_value_usd": 37858.47,
     "ledgers_processed": 16,
     "managers_count": 45,
     "qr_codes_assigned": 1295
