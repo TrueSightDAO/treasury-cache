@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-15T14:09:51.206Z",
+  "generated_at": "2026-12-15T18:39:55.385Z",
   "schema_version": 3,
   "source": "dao_members_cache_publisher",
   "trigger": "edgar_webhook",
   "counts": {
     "contributors": 434,
-    "active_public_keys": 118,
+    "active_public_keys": 119,
     "governors": 10,
     "contributors_with_email": 18,
     "sentinels": 7
@@ -362,7 +362,7 @@
           "public_key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxtYZCQNxGqMPbmsslkC7T5g/aLx31+7iYSvxPbmH8kbk0E1wWYW0u2+wDMBwlJbkTIxKf+hNBIlnS6aFslmUeyaCJ9j54L9DEDFafIuxss+N/DUCZRevFq+x++fB3IdX3AaDHm3ZFBonfOdKbxMUOsmWZAxmN+9LVRTbnMAg8foVrmu1EoTxT3WO/U5aGPmfCsD4YVrxkU1wZObqw/0vV/1xdcki7Pvx9B6Y6tmhXauUq7MEK4WvBq3xdlRohoZVxVe3zsDErMUT9do4evjD4oia3qebsd0xQmdW8HLSgFv2wNEaHVvr3VyErOmanjpkST8eQmrDur66g0c1tnXTdQIDAQAB",
           "status": "ACTIVE",
           "created_at": "2025-08-27T16:02:14.000Z",
-          "last_active_at": "20261214 19:24:44"
+          "last_active_at": "20261215 06:09:22"
         }
       ]
     },
@@ -2123,6 +2123,12 @@
           "status": "ACTIVE",
           "created_at": "2026-12-15T08:46:19.000Z",
           "last_active_at": "2026-12-15T08:46:54.000Z"
+        },
+        {
+          "public_key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAuY4tyAGPuQLcnUyvWjsPKRwtRHyoZiCbLD3N1G5m7rlbac8yVLZLIlrS5DtR+xpjBT6lFOy4E8J3kYFpKYn1I59ziNf/xDUkPKhfhQ0lRgTd/dgV5TvS1yjac6UWcd6OyreSKgI2AAhHyYBrHtJHe5B7IUhdu5ynMCDJ9ZBMjODGLSgavCSVvmvvCNWBK/K9iDIiF78+/y/Z0+Upi3VQ2nC5KemUpd+6JfOVdmhWCv8ADewbwTNFRHKo1R6SrQZg+6xk45Cw1psU1BnWDPcpe8lIV/w6ne3lSGzPuA+cHF48C5o/EO6OB2deUMX9R1espTD+HILhTVZq0ro6eIMweQIDAQAB",
+          "status": "ACTIVE",
+          "created_at": "2026-12-16T02:39:03.000Z",
+          "last_active_at": "2026-12-16T02:39:20.000Z"
         }
       ]
     },
