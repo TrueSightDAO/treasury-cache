@@ -5,8 +5,8 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-15T13:42:28.947Z` |
-| Trigger | `manual` |
+| Generated at | `2026-12-15T13:48:41.533Z` |
+| Trigger | `cron` |
 | Schema version | `5` |
 | Item types | 116 |
 | Total units | 20493.192767761746 |
@@ -134,7 +134,7 @@
 | Winnowing and Cracking Machine from Rusty | — | — | 1 | $400.00 | $400.00 | Main Ledger: 1 |
 | Cacao Almonds KG - Organic | — | — | 0.6535149999999996 | $100.89 | $65.93 | Main Ledger: 0.6535149999999996 |
 | Caramelized Cacao Beans (KG) + CP340993299BR San Francisco AGL10 | — | — | 0.17 | $36.75 | $6.25 | AGL10: 0.17 |
-| ETH | — | — | 4.751602757091522e-14 | $1394.95 | $0.00 | Main Ledger: 4.751602757091522e-14 |
+| ETH | — | — | 4.751602757091522e-14 | $1397.51 | $0.00 | Main Ledger: 4.751602757091522e-14 |
 
 ## Per-ledger totals
 
