@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:48:41.437Z",
+  "generated_at": "2026-12-17T03:48:41.744Z",
   "source": "treasury-cache-publisher",
   "trigger": "cron",
   "schema_version": 5,
@@ -12,10 +12,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7874.47285133821,
-      "total_value_usd": 7874.47,
+      "total_quantity": 7874.272483592855,
+      "total_value_usd": 7874.27,
       "ledgers": {
-        "Main Ledger": 2701.671515057052,
+        "Main Ledger": 2701.4711473116977,
         "AGL6": 1369.5853362811577,
         "AGL8": 329.74,
         "AGL13": 182.06,
@@ -472,10 +472,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 61.85069454054527,
-      "total_value_usd": 61.85,
+      "total_quantity": 62.05106228589992,
+      "total_value_usd": 62.05,
       "ledgers": {
-        "Main Ledger": 61.85069454054527
+        "Main Ledger": 62.05106228589992
       }
     },
     {
@@ -1643,7 +1643,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1390.7845,
+      "unit_cost_usd": 1396.0700000000002,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2072,8 +2072,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1390.7845,
-          "total_value_usd": 6.608455464720154e-11
+          "unit_cost_usd": 1396.0700000000002,
+          "total_value_usd": 6.633570061092762e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -2105,17 +2105,17 @@
         },
         {
           "currency": "USD",
-          "amount": 2433.351515057052,
+          "amount": 2433.1511473116975,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 2433.351515057052
+          "total_value_usd": 2433.1511473116975
         },
         {
           "currency": "USD - provisions for voting rights cash out",
-          "amount": 61.85069454054527,
+          "amount": 62.05106228589992,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 61.85069454054527
+          "total_value_usd": 62.05106228589992
         },
         {
           "currency": "USDT",
