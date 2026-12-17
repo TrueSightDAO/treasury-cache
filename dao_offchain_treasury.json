@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T21:48:44.303Z",
+  "generated_at": "2026-12-17T22:10:17.758Z",
   "source": "treasury-cache-publisher",
-  "trigger": "cron",
+  "trigger": "process_sales",
   "schema_version": 5,
   "items": [
     {
@@ -1643,7 +1643,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1487.0275000000001,
+      "unit_cost_usd": 1488.2139,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2072,8 +2072,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1487.0275000000001,
-          "total_value_usd": 7.065763968870914e-11
+          "unit_cost_usd": 1488.2139,
+          "total_value_usd": 7.071401270381926e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -2219,12 +2219,6 @@
         },
         {
           "qr_code": "2024OSCAR_20250826_NIBS_30",
-          "status": "MINTED",
-          "currency": "8 Ounce Package Kraft Pouch - Ilheus, Brazil 2024",
-          "ledger_shortcut": "https://agroverse.shop/agl4"
-        },
-        {
-          "qr_code": "2024OSCAR_20250826_NIBS_31",
           "status": "MINTED",
           "currency": "8 Ounce Package Kraft Pouch - Ilheus, Brazil 2024",
           "ledger_shortcut": "https://agroverse.shop/agl4"
@@ -11232,6 +11226,6 @@
     "total_value_usd": 37927.22,
     "ledgers_processed": 16,
     "managers_count": 45,
-    "qr_codes_assigned": 1293
+    "qr_codes_assigned": 1292
   }
 }
