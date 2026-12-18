@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T23:58:50.702Z",
+  "generated_at": "2026-12-18T00:48:49.662Z",
   "source": "treasury-cache-publisher",
-  "trigger": "sales_update_agl",
+  "trigger": "cron",
   "schema_version": 5,
   "items": [
     {
@@ -12,12 +12,12 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7899.272483592855,
-      "total_value_usd": 7899.27,
+      "total_quantity": 7932.952483592855,
+      "total_value_usd": 7932.95,
       "ledgers": {
-        "Main Ledger": 2726.4711473116977,
+        "Main Ledger": 2731.4711473116977,
         "AGL6": 1369.5853362811577,
-        "AGL8": 329.74,
+        "AGL8": 358.42,
         "AGL13": 182.06,
         "AGL10": 347.83,
         "AGL14": 764.5,
@@ -121,10 +121,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 448,
-      "total_value_usd": -672,
+      "total_quantity": 447,
+      "total_value_usd": -670.5,
       "ledgers": {
-        "Main Ledger": 448
+        "Main Ledger": 447
       }
     },
     {
@@ -143,6 +143,20 @@
       }
     },
     {
+      "currency": "Cacao Tree Planted - Unassigned",
+      "unit_weight_g": null,
+      "unit_cost_usd": null,
+      "inventory_type": null,
+      "unit_format": null,
+      "gtin": null,
+      "hs_code": null,
+      "total_quantity": 375,
+      "total_value_usd": null,
+      "ledgers": {
+        "Main Ledger": 375
+      }
+    },
+    {
       "currency": "Ceremonial Cacao Kraft Pouch - Alibaba:269035810001023771",
       "unit_weight_g": null,
       "unit_cost_usd": 0.73529,
@@ -154,20 +168,6 @@
       "total_value_usd": 268.38,
       "ledgers": {
         "Main Ledger": 365
-      }
-    },
-    {
-      "currency": "Cacao Tree Planted - Unassigned",
-      "unit_weight_g": null,
-      "unit_cost_usd": null,
-      "inventory_type": null,
-      "unit_format": null,
-      "gtin": null,
-      "hs_code": null,
-      "total_quantity": 324,
-      "total_value_usd": null,
-      "ledgers": {
-        "Main Ledger": 324
       }
     },
     {
@@ -262,10 +262,10 @@
       "unit_format": "Retail Ready",
       "gtin": null,
       "hs_code": "1803.1",
-      "total_quantity": 161,
-      "total_value_usd": 2231.23,
+      "total_quantity": 160,
+      "total_value_usd": 2217.37,
       "ledgers": {
-        "AGL8": 161
+        "AGL8": 160
       }
     },
     {
@@ -1643,7 +1643,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1433.7255,
+      "unit_cost_usd": 1447.9941000000001,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -1945,21 +1945,21 @@
         },
         {
           "currency": "[AGL8] Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Paulo 2024 | Santos 018-2025 016-2025 || Ilheus - AGL8 + 047-3175-3223 - San Francisco",
-          "amount": 31,
+          "amount": 30,
           "ledger": "AGL8",
           "unit_weight_g": 200,
           "inventory_type": "Cacao Mass",
           "unit_format": "Retail Ready",
           "hs_code": "1803.1",
           "unit_cost_usd": 13.85857,
-          "total_value_usd": 429.62
+          "total_value_usd": 415.76
         },
         {
           "currency": "[AGL8] USD",
-          "amount": 329.74,
+          "amount": 358.42,
           "ledger": "AGL8",
           "unit_cost_usd": 1,
-          "total_value_usd": 329.74
+          "total_value_usd": 358.42
         },
         {
           "currency": "[BEC] USD",
@@ -2072,8 +2072,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1433.7255,
-          "total_value_usd": 6.812494038712421e-11
+          "unit_cost_usd": 1447.9941000000001,
+          "total_value_usd": 6.880292757812258e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -2814,6 +2814,12 @@
         {
           "qr_code": "2024PAULO_20251029",
           "status": "MINTED",
+          "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Paulo 2024 | Santos 018-2025 016-2025 || Ilheus - AGL8 + 047-3175-3223 - San Francisco",
+          "ledger_shortcut": "https://agroverse.shop/agl8"
+        },
+        {
+          "qr_code": "2024PAULO_20251030",
+          "status": "ASSIGNED_TO_TREE",
           "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Paulo 2024 | Santos 018-2025 016-2025 || Ilheus - AGL8 + 047-3175-3223 - San Francisco",
           "ledger_shortcut": "https://agroverse.shop/agl8"
         },
@@ -4049,6 +4055,12 @@
         },
         {
           "qr_code": "2024_20261027_10",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "2024_20261027_11",
           "status": "ASSIGNED_TO_TREE",
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
           "ledger_shortcut": "https://agroverse.shop/agl4"
@@ -7903,7 +7915,7 @@
       "items": [
         {
           "currency": "Cacao Tree Planted - Unassigned",
-          "amount": 320,
+          "amount": 371,
           "ledger": "Main Ledger"
         }
       ],
@@ -10138,10 +10150,10 @@
       "items": [
         {
           "currency": "USD",
-          "amount": 65,
+          "amount": 70,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 65
+          "total_value_usd": 70
         }
       ],
       "qr_codes": [
@@ -10814,10 +10826,10 @@
         },
         {
           "currency": "Cacao Tree To Be Planted",
-          "amount": 447,
+          "amount": 446,
           "ledger": "Main Ledger",
           "unit_cost_usd": -1.5,
-          "total_value_usd": -670.5
+          "total_value_usd": -669
         }
       ],
       "qr_codes": []
@@ -11222,10 +11234,10 @@
   ],
   "totals": {
     "item_types": 117,
-    "total_units": 20583.792767761748,
-    "total_value_usd": 37952.22,
+    "total_units": 20666.47276776175,
+    "total_value_usd": 37973.54,
     "ledgers_processed": 16,
     "managers_count": 45,
-    "qr_codes_assigned": 1292
+    "qr_codes_assigned": 1294
   }
 }
