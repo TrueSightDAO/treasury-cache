@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T00:48:49.662Z",
+  "generated_at": "2026-12-18T01:48:38.821Z",
   "source": "treasury-cache-publisher",
   "trigger": "cron",
   "schema_version": 5,
@@ -99,6 +99,20 @@
       }
     },
     {
+      "currency": "Cacao Tree Planted - Unassigned",
+      "unit_weight_g": null,
+      "unit_cost_usd": null,
+      "inventory_type": null,
+      "unit_format": null,
+      "gtin": null,
+      "hs_code": null,
+      "total_quantity": 509,
+      "total_value_usd": null,
+      "ledgers": {
+        "Main Ledger": 509
+      }
+    },
+    {
       "currency": "Brazilian Reis",
       "unit_weight_g": null,
       "unit_cost_usd": 0.2323,
@@ -140,20 +154,6 @@
       "ledgers": {
         "Main Ledger": 426,
         "AGL10": 1
-      }
-    },
-    {
-      "currency": "Cacao Tree Planted - Unassigned",
-      "unit_weight_g": null,
-      "unit_cost_usd": null,
-      "inventory_type": null,
-      "unit_format": null,
-      "gtin": null,
-      "hs_code": null,
-      "total_quantity": 375,
-      "total_value_usd": null,
-      "ledgers": {
-        "Main Ledger": 375
       }
     },
     {
@@ -1643,7 +1643,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1447.9941000000001,
+      "unit_cost_usd": 1451.2287000000001,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2072,8 +2072,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1447.9941000000001,
-          "total_value_usd": 6.880292757812258e-11
+          "unit_cost_usd": 1451.2287000000001,
+          "total_value_usd": 6.895662292090346e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -7915,7 +7915,7 @@
       "items": [
         {
           "currency": "Cacao Tree Planted - Unassigned",
-          "amount": 371,
+          "amount": 505,
           "ledger": "Main Ledger"
         }
       ],
@@ -11234,7 +11234,7 @@
   ],
   "totals": {
     "item_types": 117,
-    "total_units": 20666.47276776175,
+    "total_units": 20800.47276776175,
     "total_value_usd": 37973.54,
     "ledgers_processed": 16,
     "managers_count": 45,
