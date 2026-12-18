@@ -5,11 +5,11 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-18T00:48:49.662Z` |
+| Generated at | `2026-12-18T01:48:38.821Z` |
 | Trigger | `cron` |
 | Schema version | `5` |
 | Item types | 117 |
-| Total units | 20666.47276776175 |
+| Total units | 20800.47276776175 |
 | Total value USD | $37973.54 |
 | Ledgers processed | 16 |
 | Managers | 45 |
@@ -25,10 +25,10 @@
 | RMB (CNY, ¥) | — | — | 1000 | $0.15 | $150.00 | Main Ledger: 1000 |
 | Cacao Nibs Kraft Pouch | — | — | 866 | $0.34 | $294.44 | Main Ledger: 866 |
 | Cacao Nibs Kraft Pouch - 20250219006 | Packaging Material | Bulk | 530 | $0.68 | $357.99 | Main Ledger: 530 |
+| Cacao Tree Planted - Unassigned | — | — | 509 | — | — | Main Ledger: 509 |
 | Brazilian Reis | — | — | 456.8999999999983 | $0.23 | $106.14 | AGL8: 236.89999999999827, Main Ledger: 220 |
 | Cacao Tree To Be Planted | — | — | 447 | $-1.50 | $-670.50 | Main Ledger: 447 |
 | Caramelized Cacao Kraft Pouch - Alibaba:269035810001023771 | Packaging Material | Bulk | 427 | $0.74 | $313.97 | AGL10: 1, Main Ledger: 426 |
-| Cacao Tree Planted - Unassigned | — | — | 375 | — | — | Main Ledger: 375 |
 | Ceremonial Cacao Kraft Pouch - Alibaba:269035810001023771 | Packaging Material | Bulk | 365 | $0.74 | $268.38 | Main Ledger: 365 |
 | NovaGaia Tree Planting Pledge - QR Code | — | — | 297 | $7.00 | $2079.00 | SEF1: 297 |
 | Cacao Almonds KG from Paulo's farm - AGL8 | — | — | 263.585122798 | $18.21 | $4800.41 | AGL8: 263.585122798 |
@@ -135,7 +135,7 @@
 | Winnowing and Cracking Machine from Rusty | — | — | 1 | $400.00 | $400.00 | Main Ledger: 1 |
 | Cacao Almonds KG - Organic | — | — | 0.6535149999999996 | $100.89 | $65.93 | Main Ledger: 0.6535149999999996 |
 | Caramelized Cacao Beans (KG) + CP340993299BR San Francisco AGL10 | — | — | 0.17 | $36.75 | $6.25 | AGL10: 0.17 |
-| ETH | — | — | 4.751602757091522e-14 | $1447.99 | $0.00 | Main Ledger: 4.751602757091522e-14 |
+| ETH | — | — | 4.751602757091522e-14 | $1451.23 | $0.00 | Main Ledger: 4.751602757091522e-14 |
 
 ## Per-ledger totals
 
@@ -149,7 +149,7 @@
 | AGL6 | 3 | 1385.5853362811577 |
 | AGL8 | 7 | 1034.3353227979983 |
 | BEC | 1 | 93.12 |
-| Main Ledger | 99 | 11832.732108682598 |
+| Main Ledger | 99 | 11966.732108682598 |
 | PP1 | 1 | 10 |
 | SEF1 | 2 | 313 |
 
@@ -185,7 +185,7 @@
 | Orlantildes | 1 | 108 | — |
 | Paloma | 8 | 668.32 | 91 |
 | Paulo Hernandez | 2 | 5 | — |
-| pk-qkejKJJW3IAD | 1 | 371 | — |
+| pk-qkejKJJW3IAD | 1 | 505 | — |
 | Queen Hippie Gypsy - Lily | 1 | 8 | 8 |
 | RAVEN things collected | 1 | 1 | — |
 | Rune Shields | 2 | 5 | 5 |
