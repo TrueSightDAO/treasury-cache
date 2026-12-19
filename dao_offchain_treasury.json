@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T15:55:11.507Z",
+  "generated_at": "2026-12-19T16:48:59.861Z",
   "source": "treasury-cache-publisher",
-  "trigger": "expense_processing",
+  "trigger": "cron",
   "schema_version": 5,
   "items": [
     {
@@ -12,8 +12,8 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 8068.911948702628,
-      "total_value_usd": 8068.91,
+      "total_quantity": 7654.721948702628,
+      "total_value_usd": 7654.72,
       "ledgers": {
         "Main Ledger": 2627.430612421471,
         "AGL6": 1369.5853362811577,
@@ -22,7 +22,7 @@
         "AGL10": 347.83,
         "AGL14": 764.5,
         "SEF1": 16,
-        "AGL15": 1994.8959999999995,
+        "AGL15": 1580.7059999999994,
         "BEC": 93.12,
         "AGL16": 75.06999999999994
       }
@@ -1629,7 +1629,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1564.664,
+      "unit_cost_usd": 1564.097,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -1895,10 +1895,10 @@
         },
         {
           "currency": "[AGL15] USD",
-          "amount": 1994.8959999999995,
+          "amount": 1580.7059999999994,
           "ledger": "AGL15",
           "unit_cost_usd": 1,
-          "total_value_usd": 1994.9
+          "total_value_usd": 1580.71
         },
         {
           "currency": "[AGL16] USD",
@@ -2065,8 +2065,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1564.664,
-          "total_value_usd": 7.43466177632185e-11
+          "unit_cost_usd": 1564.097,
+          "total_value_usd": 7.431967617558579e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -11028,8 +11028,8 @@
   ],
   "totals": {
     "item_types": 116,
-    "total_units": 20913.862767761744,
-    "total_value_usd": 37989.03,
+    "total_units": 20499.672767761742,
+    "total_value_usd": 37574.84,
     "ledgers_processed": 16,
     "managers_count": 45,
     "qr_codes_assigned": 1264
