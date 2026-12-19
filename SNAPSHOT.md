@@ -5,14 +5,14 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-19T05:48:37.869Z` |
+| Generated at | `2026-12-19T06:48:40.116Z` |
 | Trigger | `cron` |
 | Schema version | `5` |
 | Item types | 116 |
 | Total units | 20913.862767761744 |
 | Total value USD | $37989.03 |
 | Ledgers processed | 16 |
-| Managers | 44 |
+| Managers | 45 |
 | QR codes assigned | 1264 |
 
 ## Items (116, sorted by total quantity)
@@ -134,7 +134,7 @@
 | Winnowing and Cracking Machine from Rusty | — | — | 1 | $400.00 | $400.00 | Main Ledger: 1 |
 | Cacao Almonds KG - Organic | — | — | 0.6535149999999996 | $100.89 | $65.93 | Main Ledger: 0.6535149999999996 |
 | Caramelized Cacao Beans (KG) + CP340993299BR San Francisco AGL10 | — | — | 0.17 | $36.75 | $6.25 | AGL10: 0.17 |
-| ETH | — | — | 4.751602757091522e-14 | $1557.58 | $0.00 | Main Ledger: 4.751602757091522e-14 |
+| ETH | — | — | 4.751602757091522e-14 | $1566.96 | $0.00 | Main Ledger: 4.751602757091522e-14 |
 
 ## Per-ledger totals
 
@@ -152,7 +152,7 @@
 | PP1 | 1 | 10 |
 | SEF1 | 2 | 313 |
 
-## Managers (44)
+## Managers (45)
 
 | Manager | Line items | Total units | QR codes |
 |---|---:|---:|---:|
@@ -160,11 +160,12 @@
 | AGL13 | 1 | 2214.61 | — |
 | AGL8 | 1 | 163.064 | — |
 | Andrea Catalina Falcon Rios De Pabst | 3 | 223 | — |
+| CFR Anapu Farmer Payouts | 1 | 505 | — |
 | Coopercabruca | 1 | 1706 | — |
 | Edge and Node | 4 | 31 | — |
 | Elinor Janelle | 1 | 1 | 4 |
 | Elora - Eugene Oregon | 2 | 9 | — |
-| Gary Teh | 36 | 10138.729036778748 | 317 |
+| Gary Teh | 35 | 9633.729036778748 | 317 |
 | Gergana - The Way Home Shop | 1 | 5 | 5 |
 | Go Ask Alice - Niccolina Ammerman | 2 | 14 | 14 |
 | HackerDojo | 1 | 5 | 5 |
@@ -183,7 +184,7 @@
 | Nima Kaz | 1 | 3 | — |
 | Orlantildes | 1 | 108 | — |
 | Paloma | 8 | 668.32 | 91 |
-| Paulo Hernandez | 2 | 5 | — |
+| Paulo Hernandez | 1 | 4 | — |
 | Queen Hippie Gypsy - Lily | 1 | 8 | 8 |
 | RAVEN things collected | 1 | 1 | — |
 | Rune Shields | 2 | 5 | 5 |
@@ -193,7 +194,7 @@
 | Shannon Barlow - Ponderosa | 2 | 6 | — |
 | Shuar Design Boutique | 3 | 37 | 29 |
 | Sophia Truesight | 1 | 85 | 109 |
-| SunMint Tree Planting Contract - agl4 | 2 | 462 | — |
+| SunMint Tree Planting Contract - agl4 | 2 | 463 | — |
 | Tess Walkowski | 2 | 13 | 9 |
 | The Enchanted Forest Boutique - Chris and Monique | 1 | 10 | — |
 | The Whole Body Repair Clinic - Andrea / Leesa | 2 | 6 | 5 |
