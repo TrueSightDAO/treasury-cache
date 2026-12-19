@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:48:37.869Z",
+  "generated_at": "2026-12-19T06:48:40.116Z",
   "source": "treasury-cache-publisher",
   "trigger": "cron",
   "schema_version": 5,
@@ -1629,7 +1629,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1557.5799000000002,
+      "unit_cost_usd": 1566.9574,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -1714,6 +1714,18 @@
           "hs_code": "1803.1",
           "unit_cost_usd": 0.047950970600000004,
           "total_value_usd": 9.590194120000001
+        }
+      ],
+      "qr_codes": []
+    },
+    {
+      "manager_name": "CFR Anapu Farmer Payouts",
+      "manager_key": "CFR%20Anapu%20Farmer%20Payouts",
+      "items": [
+        {
+          "currency": "Cacao Tree Planted - Unassigned",
+          "amount": 505,
+          "ledger": "Main Ledger"
         }
       ],
       "qr_codes": []
@@ -2033,11 +2045,6 @@
           "total_value_usd": 25.758399057471262
         },
         {
-          "currency": "Cacao Tree Planted - Unassigned",
-          "amount": 505,
-          "ledger": "Main Ledger"
-        },
-        {
           "currency": "Ceremonial Cacao Kraft Pouch - 20250219006",
           "amount": 74,
           "ledger": "Main Ledger",
@@ -2058,8 +2065,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1557.5799000000002,
-          "total_value_usd": 7.401000947230338e-11
+          "unit_cost_usd": 1566.9574,
+          "total_value_usd": 7.445559102084963e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -7704,13 +7711,6 @@
           "currency": "Cacao Tree Planted - Unassigned",
           "amount": 4,
           "ledger": "Main Ledger"
-        },
-        {
-          "currency": "Cacao Tree To Be Planted",
-          "amount": 1,
-          "ledger": "Main Ledger",
-          "unit_cost_usd": -1.5,
-          "total_value_usd": -1.5
         }
       ],
       "qr_codes": []
@@ -10620,10 +10620,10 @@
         },
         {
           "currency": "Cacao Tree To Be Planted",
-          "amount": 459,
+          "amount": 460,
           "ledger": "Main Ledger",
           "unit_cost_usd": -1.5,
-          "total_value_usd": -688.5
+          "total_value_usd": -690
         }
       ],
       "qr_codes": []
@@ -11031,7 +11031,7 @@
     "total_units": 20913.862767761744,
     "total_value_usd": 37989.03,
     "ledgers_processed": 16,
-    "managers_count": 44,
+    "managers_count": 45,
     "qr_codes_assigned": 1264
   }
 }
