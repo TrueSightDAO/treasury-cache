@@ -5,21 +5,21 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-19T05:22:56.035Z` |
-| Trigger | `sales_update_agl` |
+| Generated at | `2026-12-19T05:23:37.323Z` |
+| Trigger | `process_sales` |
 | Schema version | `5` |
 | Item types | 116 |
-| Total units | 20887.642767761743 |
-| Total value USD | $37982.08 |
+| Total units | 20896.642767761743 |
+| Total value USD | $37990.09 |
 | Ledgers processed | 16 |
 | Managers | 44 |
-| QR codes assigned | 1276 |
+| QR codes assigned | 1275 |
 
 ## Items (116, sorted by total quantity)
 
 | Currency | Inventory type | Unit format | Units | Unit cost USD | Total value USD | Ledgers |
 |---|---|---|---:|---:|---:|---|
-| USD | — | — | 8031.691948702628 | $1.00 | $8031.69 | AGL10: 347.83, AGL13: 252.06, AGL14: 764.5, AGL15: 1994.8959999999995, AGL16: 75.06999999999994, AGL6: 1369.5853362811577, AGL8: 418.42, BEC: 93.12, Main Ledger: 2700.210612421471, SEF1: 16 |
+| USD | — | — | 8041.691948702628 | $1.00 | $8041.69 | AGL10: 347.83, AGL13: 262.06, AGL14: 764.5, AGL15: 1994.8959999999995, AGL16: 75.06999999999994, AGL6: 1369.5853362811577, AGL8: 418.42, BEC: 93.12, Main Ledger: 2700.210612421471, SEF1: 16 |
 | Cacao Nibs Kraft Pouch - V2 | Packaging Material | Bulk | 2364 | $0.70 | $1662.65 | Main Ledger: 2364 |
 | AGL13 equity holdings | — | — | 2221.5297592375 | $1.00 | $2221.53 | AGL15: 2214.61, Main Ledger: 6.919759237499999 |
 | RMB (CNY, ¥) | — | — | 1000 | $0.15 | $150.00 | Main Ledger: 1000 |
@@ -66,8 +66,8 @@
 | Cacao Mass Bar (500grams) - Ilheus, Brazil 2024 + CP340993237BR Poland | — | — | 20 | $26.87 | $537.46 | Main Ledger: 20 |
 | 8 Ounce Package Kraft Pouch - Ilheus, Brazil 2024 + CP340993838BR - Zurich | — | — | 16 | $9.45 | $151.20 | Main Ledger: 16 |
 | Ceremonial Cacao Kraft Pouch - Alibaba:269035810001023771 \| Cacao Mass \| 200 grams \| Oscar 2024 \| CP340993988BR San Francisco \| Kirsten 20251124 \| San Francisco - AGL4 | — | — | 16 | $8.38 | $134.00 | Main Ledger: 16 |
-| Agroverse 81% Cacao Chocolate Bar 50g \| Vivi Cacao Nibs \| Kirsten 20261025 \| San Francisco - AGL13 | — | — | 15 | $1.99 | $29.81 | AGL13: 15 |
 | Agroverse 81% Cacao Chocolate Bar 50g | — | — | 14 | — | — | Main Ledger: 14 |
+| Agroverse 81% Cacao Chocolate Bar 50g \| Vivi Cacao Nibs \| Kirsten 20261025 \| San Francisco - AGL13 | — | — | 14 | $1.99 | $27.82 | AGL13: 14 |
 | 8 Ounce Package Kraft Pouch  CP340992735BR | — | — | 12 | $8.51 | $102.11 | Main Ledger: 12 |
 | 81% Dark Chocolate Bar 50g \| Cacao Almonds KG - Organic (Fazenda São Jorge) \| Gary Teh 20260710 \| San Francisco | — | — | 12 | $5.62 | $67.49 | Main Ledger: 12 |
 | Ceremonial Cacao Kraft Pouch - Alibaba:269035810001023771 + 8 Ounce Package Kraft Pouch CP340992735BR \| Kirsten 20260121 | Cacao Mass | Retail Ready | 12 | $8.49 | $101.93 | Main Ledger: 12 |
@@ -141,7 +141,7 @@
 | Ledger | Distinct items | Total units |
 |---|---:|---:|
 | AGL10 | 4 | 354 |
-| AGL13 | 6 | 386.56 |
+| AGL13 | 6 | 395.56 |
 | AGL14 | 1 | 764.5 |
 | AGL15 | 3 | 4372.57 |
 | AGL16 | 2 | 183.06999999999994 |
@@ -164,7 +164,7 @@
 | Edge and Node | 4 | 31 | — |
 | Elinor Janelle | 1 | 1 | 4 |
 | Elora - Eugene Oregon | 2 | 9 | — |
-| Gary Teh | 36 | 10114.509036778749 | 329 |
+| Gary Teh | 36 | 10123.509036778749 | 328 |
 | Gergana - The Way Home Shop | 1 | 5 | 5 |
 | Go Ask Alice - Niccolina Ammerman | 2 | 14 | 14 |
 | HackerDojo | 1 | 5 | 5 |
