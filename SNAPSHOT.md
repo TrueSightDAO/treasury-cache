@@ -5,12 +5,12 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-19T01:26:28.346Z` |
+| Generated at | `2026-12-19T01:34:06.435Z` |
 | Trigger | `process_sales` |
 | Schema version | `5` |
 | Item types | 117 |
-| Total units | 20873.47276776175 |
-| Total value USD | $38016.62 |
+| Total units | 20878.47276776175 |
+| Total value USD | $38021.62 |
 | Ledgers processed | 16 |
 | Managers | 45 |
 | QR codes assigned | 1292 |
@@ -19,7 +19,7 @@
 
 | Currency | Inventory type | Unit format | Units | Unit cost USD | Total value USD | Ledgers |
 |---|---|---|---:|---:|---:|---|
-| USD | — | — | 8007.747663286251 | $1.00 | $8007.75 | AGL10: 347.83, AGL13: 182.06, AGL14: 764.5, AGL15: 1994.8959999999995, AGL16: 75.06999999999994, AGL6: 1369.5853362811577, AGL8: 418.42, BEC: 93.12, Main Ledger: 2746.2663270050934, SEF1: 16 |
+| USD | — | — | 8012.747663286251 | $1.00 | $8012.75 | AGL10: 347.83, AGL13: 182.06, AGL14: 764.5, AGL15: 1994.8959999999995, AGL16: 75.06999999999994, AGL6: 1369.5853362811577, AGL8: 418.42, BEC: 93.12, Main Ledger: 2751.2663270050934, SEF1: 16 |
 | Cacao Nibs Kraft Pouch - V2 | Packaging Material | Bulk | 2364 | $0.70 | $1662.65 | Main Ledger: 2364 |
 | AGL13 equity holdings | — | — | 2221.5297592375 | $1.00 | $2221.53 | AGL15: 2214.61, Main Ledger: 6.919759237499999 |
 | RMB (CNY, ¥) | — | — | 1000 | $0.15 | $150.00 | Main Ledger: 1000 |
@@ -135,7 +135,7 @@
 | Winnowing and Cracking Machine from Rusty | — | — | 1 | $400.00 | $400.00 | Main Ledger: 1 |
 | Cacao Almonds KG - Organic | — | — | 0.6535149999999996 | $100.89 | $65.93 | Main Ledger: 0.6535149999999996 |
 | Caramelized Cacao Beans (KG) + CP340993299BR San Francisco AGL10 | — | — | 0.17 | $36.75 | $6.25 | AGL10: 0.17 |
-| ETH | — | — | 4.751602757091522e-14 | $1545.33 | $0.00 | Main Ledger: 4.751602757091522e-14 |
+| ETH | — | — | 4.751602757091522e-14 | $1552.03 | $0.00 | Main Ledger: 4.751602757091522e-14 |
 
 ## Per-ledger totals
 
@@ -149,7 +149,7 @@
 | AGL6 | 3 | 1385.5853362811577 |
 | AGL8 | 7 | 1092.3353227979983 |
 | BEC | 1 | 93.12 |
-| Main Ledger | 99 | 11981.732108682598 |
+| Main Ledger | 99 | 11986.732108682598 |
 | PP1 | 1 | 10 |
 | SEF1 | 2 | 313 |
 
@@ -194,7 +194,7 @@
 | Santos José Carlos | 1 | 1 | — |
 | Shannon Barlow - Ponderosa | 2 | 6 | — |
 | Shuar Design Boutique | 3 | 37 | 29 |
-| Sophia Truesight | 1 | 75 | 109 |
+| Sophia Truesight | 1 | 80 | 109 |
 | SunMint Tree Planting Contract - agl4 | 2 | 450 | — |
 | Tess Walkowski | 2 | 13 | 9 |
 | The Enchanted Forest Boutique - Chris and Monique | 1 | 10 | — |
