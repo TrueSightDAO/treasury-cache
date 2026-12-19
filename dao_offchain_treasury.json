@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T05:30:15.645Z",
+  "generated_at": "2026-12-19T05:30:39.261Z",
   "source": "treasury-cache-publisher",
-  "trigger": "process_sales",
+  "trigger": "sales_update_agl",
   "schema_version": 5,
   "items": [
     {
@@ -12,10 +12,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 8101.691948702628,
-      "total_value_usd": 8101.69,
+      "total_quantity": 8008.911948702628,
+      "total_value_usd": 8008.91,
       "ledgers": {
-        "Main Ledger": 2700.210612421471,
+        "Main Ledger": 2607.430612421471,
         "AGL6": 1369.5853362811577,
         "AGL8": 418.42,
         "AGL13": 322.06,
@@ -2091,10 +2091,10 @@
         },
         {
           "currency": "USD",
-          "amount": 2411.890612421471,
+          "amount": 2319.1106124214707,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 2411.890612421471
+          "total_value_usd": 2319.1106124214707
         },
         {
           "currency": "USD - provisions for voting rights cash out",
@@ -11058,8 +11058,8 @@
   ],
   "totals": {
     "item_types": 116,
-    "total_units": 20950.642767761743,
-    "total_value_usd": 38038.17,
+    "total_units": 20857.862767761744,
+    "total_value_usd": 37945.39,
     "ledgers_processed": 16,
     "managers_count": 44,
     "qr_codes_assigned": 1269
