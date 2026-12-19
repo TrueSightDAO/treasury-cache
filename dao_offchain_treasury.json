@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T01:43:06.733Z",
+  "generated_at": "2026-12-19T01:43:47.800Z",
   "source": "treasury-cache-publisher",
-  "trigger": "sales_update_main",
+  "trigger": "process_sales",
   "schema_version": 5,
   "items": [
     {
@@ -12,10 +12,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 8092.747663286251,
-      "total_value_usd": 8092.75,
+      "total_quantity": 8102.747663286251,
+      "total_value_usd": 8102.75,
       "ledgers": {
-        "Main Ledger": 2831.2663270050934,
+        "Main Ledger": 2841.2663270050934,
         "AGL6": 1369.5853362811577,
         "AGL8": 418.42,
         "AGL13": 182.06,
@@ -113,6 +113,20 @@
       }
     },
     {
+      "currency": "Cacao Tree To Be Planted",
+      "unit_weight_g": null,
+      "unit_cost_usd": -1.5,
+      "inventory_type": null,
+      "unit_format": null,
+      "gtin": null,
+      "hs_code": null,
+      "total_quantity": 457,
+      "total_value_usd": -685.5,
+      "ledgers": {
+        "Main Ledger": 457
+      }
+    },
+    {
       "currency": "Brazilian Reis",
       "unit_weight_g": null,
       "unit_cost_usd": 0.2323,
@@ -125,20 +139,6 @@
       "ledgers": {
         "Main Ledger": 220,
         "AGL8": 236.89999999999827
-      }
-    },
-    {
-      "currency": "Cacao Tree To Be Planted",
-      "unit_weight_g": null,
-      "unit_cost_usd": -1.5,
-      "inventory_type": null,
-      "unit_format": null,
-      "gtin": null,
-      "hs_code": null,
-      "total_quantity": 456,
-      "total_value_usd": -684,
-      "ledgers": {
-        "Main Ledger": 456
       }
     },
     {
@@ -759,20 +759,6 @@
       }
     },
     {
-      "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
-      "unit_weight_g": null,
-      "unit_cost_usd": 2.709,
-      "inventory_type": null,
-      "unit_format": null,
-      "gtin": null,
-      "hs_code": null,
-      "total_quantity": 10,
-      "total_value_usd": 27.09,
-      "ledgers": {
-        "Main Ledger": 10
-      }
-    },
-    {
       "currency": "Cacao Almonds KG from Paulo's farm - AGL8 + 047-3175-3223 - San Francisco",
       "unit_weight_g": 1000,
       "unit_cost_usd": 35.6728499,
@@ -798,6 +784,20 @@
       "total_value_usd": 0,
       "ledgers": {
         "PP1": 10
+      }
+    },
+    {
+      "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
+      "unit_weight_g": null,
+      "unit_cost_usd": 2.709,
+      "inventory_type": null,
+      "unit_format": null,
+      "gtin": null,
+      "hs_code": null,
+      "total_quantity": 9,
+      "total_value_usd": 24.38,
+      "ledgers": {
+        "Main Ledger": 9
       }
     },
     {
@@ -1994,10 +1994,10 @@
         },
         {
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
-          "amount": 9,
+          "amount": 8,
           "ledger": "Main Ledger",
           "unit_cost_usd": 2.709,
-          "total_value_usd": 24.381
+          "total_value_usd": 21.672
         },
         {
           "currency": "Amazon LFSEMINI camping stove windscreen 16 plates + drawstring bag (per unit, order 111-8445495-0894600)",
@@ -2105,10 +2105,10 @@
         },
         {
           "currency": "USD",
-          "amount": 2547.9463270050933,
+          "amount": 2557.9463270050933,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 2547.9463270050933
+          "total_value_usd": 2557.9463270050933
         },
         {
           "currency": "USD - provisions for voting rights cash out",
@@ -4121,12 +4121,6 @@
         },
         {
           "qr_code": "2024_20261027_38",
-          "status": "MINTED",
-          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
-          "ledger_shortcut": "https://agroverse.shop/agl4"
-        },
-        {
-          "qr_code": "2024_20261027_39",
           "status": "MINTED",
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
           "ledger_shortcut": "https://agroverse.shop/agl4"
@@ -10766,10 +10760,10 @@
         },
         {
           "currency": "Cacao Tree To Be Planted",
-          "amount": 455,
+          "amount": 456,
           "ledger": "Main Ledger",
           "unit_cost_usd": -1.5,
-          "total_value_usd": -682.5
+          "total_value_usd": -684
         }
       ],
       "qr_codes": []
@@ -11174,10 +11168,10 @@
   ],
   "totals": {
     "item_types": 117,
-    "total_units": 20958.47276776175,
-    "total_value_usd": 38067.95,
+    "total_units": 20968.47276776175,
+    "total_value_usd": 38073.74,
     "ledgers_processed": 16,
     "managers_count": 45,
-    "qr_codes_assigned": 1284
+    "qr_codes_assigned": 1283
   }
 }
