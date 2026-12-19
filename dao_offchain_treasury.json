@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T05:21:44.913Z",
+  "generated_at": "2026-12-19T05:22:31.207Z",
   "source": "treasury-cache-publisher",
-  "trigger": "sales_update_agl",
+  "trigger": "process_sales",
   "schema_version": 5,
   "items": [
     {
@@ -12,13 +12,13 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 8021.691948702628,
-      "total_value_usd": 8021.69,
+      "total_quantity": 8031.691948702628,
+      "total_value_usd": 8031.69,
       "ledgers": {
         "Main Ledger": 2700.210612421471,
         "AGL6": 1369.5853362811577,
         "AGL8": 418.42,
-        "AGL13": 242.06,
+        "AGL13": 252.06,
         "AGL10": 347.83,
         "AGL14": 764.5,
         "SEF1": 16,
@@ -682,10 +682,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 16,
-      "total_value_usd": 31.79,
+      "total_quantity": 15,
+      "total_value_usd": 29.81,
       "ledgers": {
-        "AGL13": 16
+        "AGL13": 15
       }
     },
     {
@@ -1861,18 +1861,18 @@
         },
         {
           "currency": "[AGL13] Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
-          "amount": 15,
+          "amount": 14,
           "ledger": "AGL13",
           "unit_weight_g": 50,
           "unit_cost_usd": 1.987,
-          "total_value_usd": 29.81
+          "total_value_usd": 27.82
         },
         {
           "currency": "[AGL13] USD",
-          "amount": 242.06,
+          "amount": 252.06,
           "ledger": "AGL13",
           "unit_cost_usd": 1,
-          "total_value_usd": 242.06
+          "total_value_usd": 252.06
         },
         {
           "currency": "[AGL14] USD",
@@ -3921,12 +3921,6 @@
         },
         {
           "qr_code": "2025_20261025_36",
-          "status": "MINTED",
-          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
-          "ledger_shortcut": "https://agroverse.shop/agl13"
-        },
-        {
-          "qr_code": "2025_20261025_38",
           "status": "MINTED",
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
           "ledger_shortcut": "https://agroverse.shop/agl13"
@@ -11106,10 +11100,10 @@
   ],
   "totals": {
     "item_types": 116,
-    "total_units": 20878.642767761743,
-    "total_value_usd": 37974.06,
+    "total_units": 20887.642767761743,
+    "total_value_usd": 37982.08,
     "ledgers_processed": 16,
     "managers_count": 44,
-    "qr_codes_assigned": 1277
+    "qr_codes_assigned": 1276
   }
 }
