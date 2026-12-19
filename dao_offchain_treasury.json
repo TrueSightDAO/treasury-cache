@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T01:08:22.796Z",
+  "generated_at": "2026-12-19T01:13:14.346Z",
   "source": "treasury-cache-publisher",
-  "trigger": "sales_update_agl",
+  "trigger": "process_sales",
   "schema_version": 5,
   "items": [
     {
@@ -12,12 +12,12 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7962.747663286251,
-      "total_value_usd": 7962.75,
+      "total_quantity": 7992.747663286251,
+      "total_value_usd": 7992.75,
       "ledgers": {
         "Main Ledger": 2731.2663270050934,
         "AGL6": 1369.5853362811577,
-        "AGL8": 388.42,
+        "AGL8": 418.42,
         "AGL13": 182.06,
         "AGL10": 347.83,
         "AGL14": 764.5,
@@ -262,10 +262,10 @@
       "unit_format": "Retail Ready",
       "gtin": null,
       "hs_code": "1803.1",
-      "total_quantity": 159,
-      "total_value_usd": 2203.51,
+      "total_quantity": 158,
+      "total_value_usd": 2189.65,
       "ledgers": {
-        "AGL8": 159
+        "AGL8": 158
       }
     },
     {
@@ -1643,7 +1643,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1543.5812,
+      "unit_cost_usd": 1544.2628,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -1945,21 +1945,21 @@
         },
         {
           "currency": "[AGL8] Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Paulo 2024 | Santos 018-2025 016-2025 || Ilheus - AGL8 + 047-3175-3223 - San Francisco",
-          "amount": 29,
+          "amount": 28,
           "ledger": "AGL8",
           "unit_weight_g": 200,
           "inventory_type": "Cacao Mass",
           "unit_format": "Retail Ready",
           "hs_code": "1803.1",
           "unit_cost_usd": 13.85857,
-          "total_value_usd": 401.9
+          "total_value_usd": 388.04
         },
         {
           "currency": "[AGL8] USD",
-          "amount": 388.42,
+          "amount": 418.42,
           "ledger": "AGL8",
           "unit_cost_usd": 1,
-          "total_value_usd": 388.42
+          "total_value_usd": 418.42
         },
         {
           "currency": "[BEC] USD",
@@ -2072,8 +2072,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1543.5812,
-          "total_value_usd": 7.33448468571464e-11
+          "unit_cost_usd": 1544.2628,
+          "total_value_usd": 7.337723378153873e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -4056,12 +4056,6 @@
         {
           "qr_code": "2024_20261027_12",
           "status": "ASSIGNED_TO_TREE",
-          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
-          "ledger_shortcut": "https://agroverse.shop/agl4"
-        },
-        {
-          "qr_code": "2024_20261027_16",
-          "status": "MINTED",
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
           "ledger_shortcut": "https://agroverse.shop/agl4"
         },
@@ -11222,10 +11216,10 @@
   ],
   "totals": {
     "item_types": 117,
-    "total_units": 20829.47276776175,
-    "total_value_usd": 37989.69,
+    "total_units": 20858.47276776175,
+    "total_value_usd": 38005.83,
     "ledgers_processed": 16,
     "managers_count": 45,
-    "qr_codes_assigned": 1292
+    "qr_codes_assigned": 1291
   }
 }
