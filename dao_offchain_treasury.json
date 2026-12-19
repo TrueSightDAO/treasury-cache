@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T04:48:40.008Z",
+  "generated_at": "2026-12-19T05:13:25.017Z",
   "source": "treasury-cache-publisher",
-  "trigger": "cron",
+  "trigger": "process_sales",
   "schema_version": 5,
   "items": [
     {
@@ -12,10 +12,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 8122.521948702631,
-      "total_value_usd": 8122.52,
+      "total_quantity": 7961.691948702628,
+      "total_value_usd": 7961.69,
       "ledgers": {
-        "Main Ledger": 2861.0406124214733,
+        "Main Ledger": 2700.210612421471,
         "AGL6": 1369.5853362811577,
         "AGL8": 418.42,
         "AGL13": 182.06,
@@ -120,10 +120,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 459,
-      "total_value_usd": -688.5,
+      "total_quantity": 458,
+      "total_value_usd": -687,
       "ledgers": {
-        "Main Ledger": 459
+        "Main Ledger": 458
       }
     },
     {
@@ -1193,20 +1193,6 @@
       }
     },
     {
-      "currency": "Cacao Tree - To Be Paid For",
-      "unit_weight_g": null,
-      "unit_cost_usd": null,
-      "inventory_type": null,
-      "unit_format": null,
-      "gtin": null,
-      "hs_code": null,
-      "total_quantity": 2,
-      "total_value_usd": null,
-      "ledgers": {
-        "Main Ledger": 2
-      }
-    },
-    {
       "currency": "Chocolate Mold - 40 g bar (Medalha)",
       "unit_weight_g": null,
       "unit_cost_usd": 1.27,
@@ -1643,7 +1629,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1555.036,
+      "unit_cost_usd": 1554.7885,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2047,8 +2033,8 @@
           "total_value_usd": 25.758399057471262
         },
         {
-          "currency": "Cacao Tree - To Be Paid For",
-          "amount": 2,
+          "currency": "Cacao Tree Planted - Unassigned",
+          "amount": 505,
           "ledger": "Main Ledger"
         },
         {
@@ -2072,8 +2058,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1555.036,
-          "total_value_usd": 7.388913344976572e-11
+          "unit_cost_usd": 1554.7885,
+          "total_value_usd": 7.387737323294193e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -2105,10 +2091,10 @@
         },
         {
           "currency": "USD",
-          "amount": 2577.720612421473,
+          "amount": 2411.890612421471,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 2577.720612421473
+          "total_value_usd": 2411.890612421471
         },
         {
           "currency": "USD - provisions for voting rights cash out",
@@ -3874,12 +3860,6 @@
           "ledger_shortcut": "https://agroverse.shop/agl13"
         },
         {
-          "qr_code": "2025_20261025_4",
-          "status": "MINTED",
-          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
-          "ledger_shortcut": "https://agroverse.shop/agl13"
-        },
-        {
           "qr_code": "2025_20261025_5",
           "status": "MINTED",
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
@@ -3888,6 +3868,12 @@
         {
           "qr_code": "2025_20261025_6",
           "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261025_13",
+          "status": "ASSIGNED_TO_TREE",
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
           "ledger_shortcut": "https://agroverse.shop/agl13"
         },
@@ -4016,6 +4002,12 @@
           "status": "MINTED",
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
           "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2024_20261027_3",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
         },
         {
           "qr_code": "2024_20261027_4",
@@ -7838,18 +7830,6 @@
       "qr_codes": []
     },
     {
-      "manager_name": "pk-qkejKJJW3IAD",
-      "manager_key": "pk-qkejKJJW3IAD",
-      "items": [
-        {
-          "currency": "Cacao Tree Planted - Unassigned",
-          "amount": 505,
-          "ledger": "Main Ledger"
-        }
-      ],
-      "qr_codes": []
-    },
-    {
       "manager_name": "Queen Hippie Gypsy - Lily",
       "manager_key": "Queen%20Hippie%20Gypsy%20-%20Lily",
       "items": [
@@ -10078,10 +10058,10 @@
       "items": [
         {
           "currency": "USD",
-          "amount": 80,
+          "amount": 85,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 80
+          "total_value_usd": 85
         }
       ],
       "qr_codes": [
@@ -10754,10 +10734,10 @@
         },
         {
           "currency": "Cacao Tree To Be Planted",
-          "amount": 458,
+          "amount": 457,
           "ledger": "Main Ledger",
           "unit_cost_usd": -1.5,
-          "total_value_usd": -687
+          "total_value_usd": -685.5
         }
       ],
       "qr_codes": []
@@ -11161,11 +11141,11 @@
     }
   ],
   "totals": {
-    "item_types": 117,
-    "total_units": 20988.472767761745,
-    "total_value_usd": 38085.31,
+    "item_types": 116,
+    "total_units": 20824.642767761743,
+    "total_value_usd": 37925.98,
     "ledgers_processed": 16,
-    "managers_count": 45,
-    "qr_codes_assigned": 1282
+    "managers_count": 44,
+    "qr_codes_assigned": 1283
   }
 }
