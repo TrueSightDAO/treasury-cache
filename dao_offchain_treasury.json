@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T05:28:00.033Z",
+  "generated_at": "2026-12-19T05:28:27.104Z",
   "source": "treasury-cache-publisher",
-  "trigger": "process_sales",
+  "trigger": "sales_update_agl",
   "schema_version": 5,
   "items": [
     {
