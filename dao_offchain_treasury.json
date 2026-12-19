@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T01:34:25.613Z",
+  "generated_at": "2026-12-19T01:35:03.001Z",
   "source": "treasury-cache-publisher",
-  "trigger": "sales_update_main",
+  "trigger": "process_sales",
   "schema_version": 5,
   "items": [
     {
@@ -12,10 +12,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 8012.747663286251,
-      "total_value_usd": 8012.75,
+      "total_quantity": 8022.747663286251,
+      "total_value_usd": 8022.75,
       "ledgers": {
-        "Main Ledger": 2751.2663270050934,
+        "Main Ledger": 2761.2663270050934,
         "AGL6": 1369.5853362811577,
         "AGL8": 418.42,
         "AGL13": 182.06,
@@ -135,10 +135,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 448,
-      "total_value_usd": -672,
+      "total_quantity": 449,
+      "total_value_usd": -673.5,
       "ledgers": {
-        "Main Ledger": 448
+        "Main Ledger": 449
       }
     },
     {
@@ -668,10 +668,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 18,
-      "total_value_usd": 48.76,
+      "total_quantity": 17,
+      "total_value_usd": 46.05,
       "ledgers": {
-        "Main Ledger": 18
+        "Main Ledger": 17
       }
     },
     {
@@ -1643,7 +1643,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1552.0349,
+      "unit_cost_usd": 1553.1973,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -1994,10 +1994,10 @@
         },
         {
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
-          "amount": 17,
+          "amount": 16,
           "ledger": "Main Ledger",
           "unit_cost_usd": 2.709,
-          "total_value_usd": 46.053000000000004
+          "total_value_usd": 43.344
         },
         {
           "currency": "Amazon LFSEMINI camping stove windscreen 16 plates + drawstring bag (per unit, order 111-8445495-0894600)",
@@ -2072,8 +2072,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1552.0349,
-          "total_value_usd": 7.374653309942265e-11
+          "unit_cost_usd": 1553.1973,
+          "total_value_usd": 7.380176572987108e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -2105,10 +2105,10 @@
         },
         {
           "currency": "USD",
-          "amount": 2467.9463270050933,
+          "amount": 2477.9463270050933,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 2467.9463270050933
+          "total_value_usd": 2477.9463270050933
         },
         {
           "currency": "USD - provisions for voting rights cash out",
@@ -4073,12 +4073,6 @@
         },
         {
           "qr_code": "2024_20261027_17",
-          "status": "MINTED",
-          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
-          "ledger_shortcut": "https://agroverse.shop/agl4"
-        },
-        {
-          "qr_code": "2024_20261027_19",
           "status": "MINTED",
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
           "ledger_shortcut": "https://agroverse.shop/agl4"
@@ -10814,10 +10808,10 @@
         },
         {
           "currency": "Cacao Tree To Be Planted",
-          "amount": 447,
+          "amount": 448,
           "ledger": "Main Ledger",
           "unit_cost_usd": -1.5,
-          "total_value_usd": -670.5
+          "total_value_usd": -672
         }
       ],
       "qr_codes": []
@@ -11222,10 +11216,10 @@
   ],
   "totals": {
     "item_types": 117,
-    "total_units": 20878.47276776175,
-    "total_value_usd": 38021.62,
+    "total_units": 20888.47276776175,
+    "total_value_usd": 38027.41,
     "ledgers_processed": 16,
     "managers_count": 45,
-    "qr_codes_assigned": 1292
+    "qr_codes_assigned": 1291
   }
 }
