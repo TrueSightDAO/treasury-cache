@@ -5,7 +5,7 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-20T19:50:11.342Z` |
+| Generated at | `2026-12-20T19:51:30.548Z` |
 | Trigger | `movement` |
 | Schema version | `5` |
 | Item types | 116 |
@@ -13,7 +13,7 @@
 | Total value USD | $37629.35 |
 | Ledgers processed | 16 |
 | Managers | 45 |
-| QR codes assigned | 1268 |
+| QR codes assigned | 1259 |
 
 ## Items (116, sorted by total quantity)
 
@@ -134,7 +134,7 @@
 | Winnowing and Cracking Machine from Rusty | — | — | 1 | $400.00 | $400.00 | Main Ledger: 1 |
 | Cacao Almonds KG - Organic | — | — | 0.6535149999999996 | $100.89 | $65.93 | Main Ledger: 0.6535149999999996 |
 | Caramelized Cacao Beans (KG) + CP340993299BR San Francisco AGL10 | — | — | 0.17 | $36.75 | $6.25 | AGL10: 0.17 |
-| ETH | — | — | 4.751602757091522e-14 | $1552.42 | $0.00 | Main Ledger: 4.751602757091522e-14 |
+| ETH | — | — | 4.751602757091522e-14 | $1552.58 | $0.00 | Main Ledger: 4.751602757091522e-14 |
 
 ## Per-ledger totals
 
@@ -174,7 +174,7 @@
 | Jae Nice | 1 | 7 | 8 |
 | Jenifer Runnion | 1 | 10 | 10 |
 | Kelly Springer | 2 | 10 | 9 |
-| Kirsten Ritschel | 34 | 1597.5546081849998 | 62 |
+| Kirsten Ritschel | 34 | 1588.5546081849998 | 52 |
 | Linda Ford | 1 | 14 | — |
 | Lumin Earth Apothecary - Summer and Sierra | 2 | 72.91 | 2 |
 | Matheus Reis | 22 | 1271.585122798 | 236 |
@@ -188,7 +188,7 @@
 | Queen Hippie Gypsy - Lily | 1 | 8 | 8 |
 | RAVEN things collected | 1 | 1 | — |
 | Rune Shields | 2 | 5 | 5 |
-| Sacred Earth Farms | 2 | 298 | 306 |
+| Sacred Earth Farms | 2 | 307 | 307 |
 | Sammi Whitchurch | 1 | 5 | 5 |
 | Santos José Carlos | 1 | 1 | — |
 | Shannon Barlow - Ponderosa | 2 | 6 | — |
