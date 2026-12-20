@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:48:39.900Z",
+  "generated_at": "2026-12-20T23:48:43.946Z",
   "source": "treasury-cache-publisher",
   "trigger": "cron",
   "schema_version": 5,
@@ -1235,20 +1235,6 @@
       }
     },
     {
-      "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
-      "unit_weight_g": 50,
-      "unit_cost_usd": 1.987,
-      "inventory_type": null,
-      "unit_format": null,
-      "gtin": null,
-      "hs_code": null,
-      "total_quantity": 2,
-      "total_value_usd": 3.97,
-      "ledgers": {
-        "AGL13": 2
-      }
-    },
-    {
       "currency": "22 Litres Insulated Box",
       "unit_weight_g": null,
       "unit_cost_usd": 6.2628942,
@@ -1613,6 +1599,20 @@
       }
     },
     {
+      "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
+      "unit_weight_g": 50,
+      "unit_cost_usd": 1.987,
+      "inventory_type": null,
+      "unit_format": null,
+      "gtin": null,
+      "hs_code": null,
+      "total_quantity": 1,
+      "total_value_usd": 1.99,
+      "ledgers": {
+        "AGL13": 1
+      }
+    },
+    {
       "currency": "Cacao Almonds KG - Organic",
       "unit_weight_g": 1000,
       "unit_cost_usd": 100.886,
@@ -1643,7 +1643,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1526.8736000000001,
+      "unit_cost_usd": 1538.6624000000002,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -1891,14 +1891,6 @@
           "total_value_usd": 296.83
         },
         {
-          "currency": "[AGL13] Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
-          "amount": 1,
-          "ledger": "AGL13",
-          "unit_weight_g": 50,
-          "unit_cost_usd": 1.987,
-          "total_value_usd": 1.99
-        },
-        {
           "currency": "[AGL13] USD",
           "amount": 362.06,
           "ledger": "AGL13",
@@ -2084,8 +2076,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1526.8736000000001,
-          "total_value_usd": 7.255096807490259e-11
+          "unit_cost_usd": 1538.6624000000002,
+          "total_value_usd": 7.31111250207306e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -11127,8 +11119,8 @@
   ],
   "totals": {
     "item_types": 117,
-    "total_units": 20687.272767761744,
-    "total_value_usd": 37611.01,
+    "total_units": 20686.272767761744,
+    "total_value_usd": 37609.03,
     "ledgers_processed": 16,
     "managers_count": 47,
     "qr_codes_assigned": 1268
