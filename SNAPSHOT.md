@@ -5,8 +5,8 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-20T19:55:17.427Z` |
-| Trigger | `expense_processing` |
+| Generated at | `2026-12-20T19:55:34.310Z` |
+| Trigger | `manual` |
 | Schema version | `5` |
 | Item types | 116 |
 | Total units | 20543.272767761744 |
