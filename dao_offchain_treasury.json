@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T20:36:05.581Z",
+  "generated_at": "2026-12-20T20:36:35.143Z",
   "source": "treasury-cache-publisher",
-  "trigger": "movement",
+  "trigger": "process_sales",
   "schema_version": 5,
   "items": [
     {
@@ -941,20 +941,6 @@
       }
     },
     {
-      "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
-      "unit_weight_g": 50,
-      "unit_cost_usd": 1.987,
-      "inventory_type": null,
-      "unit_format": null,
-      "gtin": null,
-      "hs_code": null,
-      "total_quantity": 5,
-      "total_value_usd": 9.94,
-      "ledgers": {
-        "AGL13": 5
-      }
-    },
-    {
       "currency": "Caramelized Cacao Kraft Pouch - Alibaba:269035810001023771 + Caramelized Cacao Beans CP340993299BR San Francisco AGL10",
       "unit_weight_g": 200,
       "unit_cost_usd": 8.08513,
@@ -994,6 +980,20 @@
       "total_value_usd": 41.81,
       "ledgers": {
         "Main Ledger": 4
+      }
+    },
+    {
+      "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
+      "unit_weight_g": 50,
+      "unit_cost_usd": 1.987,
+      "inventory_type": null,
+      "unit_format": null,
+      "gtin": null,
+      "hs_code": null,
+      "total_quantity": 4,
+      "total_value_usd": 7.95,
+      "ledgers": {
+        "AGL13": 4
       }
     },
     {
@@ -1629,7 +1629,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1549.7895,
+      "unit_cost_usd": 1548.5167000000001,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -1873,11 +1873,11 @@
         },
         {
           "currency": "[AGL13] Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
-          "amount": 4,
+          "amount": 3,
           "ledger": "AGL13",
           "unit_weight_g": 50,
           "unit_cost_usd": 1.987,
-          "total_value_usd": 7.95
+          "total_value_usd": 5.96
         },
         {
           "currency": "[AGL13] USD",
@@ -2065,8 +2065,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1549.7895,
-          "total_value_usd": 7.363984061111491e-11
+          "unit_cost_usd": 1548.5167000000001,
+          "total_value_usd": 7.357936221122266e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -4045,12 +4045,6 @@
           "status": "ASSIGNED_TO_TREE",
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
           "ledger_shortcut": "https://agroverse.shop/agl4"
-        },
-        {
-          "qr_code": "2025_20261219_1",
-          "status": "MINTED",
-          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
-          "ledger_shortcut": "https://agroverse.shop/agl13"
         }
       ]
     },
@@ -11094,10 +11088,10 @@
   ],
   "totals": {
     "item_types": 116,
-    "total_units": 20543.272767761744,
-    "total_value_usd": 37601.98,
+    "total_units": 20542.272767761744,
+    "total_value_usd": 37599.99,
     "ledgers_processed": 16,
     "managers_count": 46,
-    "qr_codes_assigned": 1268
+    "qr_codes_assigned": 1267
   }
 }
