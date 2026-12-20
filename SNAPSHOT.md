@@ -5,7 +5,7 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-20T19:37:43.226Z` |
+| Generated at | `2026-12-20T19:38:39.781Z` |
 | Trigger | `movement` |
 | Schema version | `5` |
 | Item types | 116 |
@@ -134,7 +134,7 @@
 | Winnowing and Cracking Machine from Rusty | — | — | 1 | $400.00 | $400.00 | Main Ledger: 1 |
 | Cacao Almonds KG - Organic | — | — | 0.6535149999999996 | $100.89 | $65.93 | Main Ledger: 0.6535149999999996 |
 | Caramelized Cacao Beans (KG) + CP340993299BR San Francisco AGL10 | — | — | 0.17 | $36.75 | $6.25 | AGL10: 0.17 |
-| ETH | — | — | 4.751602757091522e-14 | $1550.81 | $0.00 | Main Ledger: 4.751602757091522e-14 |
+| ETH | — | — | 4.751602757091522e-14 | $1551.20 | $0.00 | Main Ledger: 4.751602757091522e-14 |
 
 ## Per-ledger totals
 
@@ -174,7 +174,7 @@
 | Jae Nice | 1 | 7 | 8 |
 | Jenifer Runnion | 1 | 10 | 10 |
 | Kelly Springer | 2 | 10 | 9 |
-| Kirsten Ritschel | 34 | 1608.5546081849998 | 60 |
+| Kirsten Ritschel | 34 | 1606.5546081849998 | 52 |
 | Linda Ford | 1 | 14 | — |
 | Lumin Earth Apothecary - Summer and Sierra | 2 | 72.91 | 2 |
 | Matheus Reis | 22 | 1271.585122798 | 256 |
@@ -196,7 +196,7 @@
 | Sophia Truesight | 1 | 95 | 109 |
 | SunMint Tree Planting Contract - agl4 | 2 | 461 | — |
 | Tess Walkowski | 2 | 13 | 9 |
-| The Enchanted Forest Boutique - Chris and Monique | 1 | 10 | 1 |
+| The Enchanted Forest Boutique - Chris and Monique | 2 | 12 | 9 |
 | The Whole Body Repair Clinic - Andrea / Leesa | 2 | 6 | 5 |
 | USPS | 1 | 49.09 | — |
 | Val Lapidus | 16 | 1464 | — |
