@@ -5,12 +5,12 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-20T22:48:39.900Z` |
+| Generated at | `2026-12-20T23:48:43.946Z` |
 | Trigger | `cron` |
 | Schema version | `5` |
 | Item types | 117 |
-| Total units | 20687.272767761744 |
-| Total value USD | $37611.01 |
+| Total units | 20686.272767761744 |
+| Total value USD | $37609.03 |
 | Ledgers processed | 16 |
 | Managers | 47 |
 | QR codes assigned | 1268 |
@@ -106,7 +106,6 @@
 | Chocolate Mold - 40 g bar (Medalha) | — | — | 2 | $1.27 | $2.54 | Main Ledger: 2 |
 | Foam container box - 120 kraft pouches capacity | — | — | 2 | $24.11 | $48.22 | Main Ledger: 2 |
 | SUPVAN T50M Pro Bluetooth Label Maker (ASIN B0DQKVML4J) | — | — | 2 | $44.99 | $89.98 | Main Ledger: 2 |
-| Agroverse 81% Cacao Chocolate Bar 50g \| Vivi Cacao Nibs \| Kirsten 20261025 \| San Francisco - AGL13 | — | — | 2 | $1.99 | $3.97 | AGL13: 2 |
 | 22 Litres Insulated Box | — | — | 1 | $6.26 | $6.26 | Main Ledger: 1 |
 | Agroverse Retractable Banner | — | — | 1 | $72.57 | $72.57 | Main Ledger: 1 |
 | Amazon LFSEMINI camping stove windscreen 16 plates + drawstring bag (per unit, order 111-8445495-0894600) | — | — | 1 | $9.17 | $9.17 | Main Ledger: 1 |
@@ -133,16 +132,17 @@
 | Showcase display cabinet (per cabinet, Matheus Ilheus warehouse, R$250 receipt 20261010) | — | — | 1 | $58.08 | $58.08 | Main Ledger: 1 |
 | Steel Tape Measure 5m x 19mm Self-Locking Vonder Plus | — | — | 1 | $4.78 | $4.78 | Main Ledger: 1 |
 | Winnowing and Cracking Machine from Rusty | — | — | 1 | $400.00 | $400.00 | Main Ledger: 1 |
+| Agroverse 81% Cacao Chocolate Bar 50g \| Vivi Cacao Nibs \| Kirsten 20261025 \| San Francisco - AGL13 | — | — | 1 | $1.99 | $1.99 | AGL13: 1 |
 | Cacao Almonds KG - Organic | — | — | 0.6535149999999996 | $100.89 | $65.93 | Main Ledger: 0.6535149999999996 |
 | Caramelized Cacao Beans (KG) + CP340993299BR San Francisco AGL10 | — | — | 0.17 | $36.75 | $6.25 | AGL10: 0.17 |
-| ETH | — | — | 4.751602757091522e-14 | $1526.87 | $0.00 | Main Ledger: 4.751602757091522e-14 |
+| ETH | — | — | 4.751602757091522e-14 | $1538.66 | $0.00 | Main Ledger: 4.751602757091522e-14 |
 
 ## Per-ledger totals
 
 | Ledger | Distinct items | Total units |
 |---|---:|---:|
 | AGL10 | 4 | 354 |
-| AGL13 | 6 | 493.56 |
+| AGL13 | 6 | 492.56 |
 | AGL14 | 1 | 764.5 |
 | AGL15 | 3 | 3958.3799999999997 |
 | AGL16 | 2 | 183.06999999999994 |
@@ -166,7 +166,7 @@
 | Edge and Node | 4 | 31 | — |
 | Elinor Janelle | 1 | 1 | 4 |
 | Elora - Eugene Oregon | 2 | 9 | — |
-| Gary Teh | 35 | 9252.13903677875 | 321 |
+| Gary Teh | 34 | 9251.13903677875 | 321 |
 | Gergana - The Way Home Shop | 1 | 5 | 5 |
 | Go Ask Alice - Niccolina Ammerman | 2 | 14 | 14 |
 | HackerDojo | 1 | 5 | 5 |
