@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:54:00.640Z",
+  "generated_at": "2026-12-20T19:54:15.173Z",
   "source": "treasury-cache-publisher",
   "trigger": "expense_processing",
   "schema_version": 5,
