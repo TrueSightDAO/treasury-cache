@@ -5,17 +5,17 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-20T21:48:37.465Z` |
+| Generated at | `2026-12-20T22:48:39.900Z` |
 | Trigger | `cron` |
 | Schema version | `5` |
-| Item types | 116 |
-| Total units | 20556.272767761744 |
-| Total value USD | $37613.00 |
+| Item types | 117 |
+| Total units | 20687.272767761744 |
+| Total value USD | $37611.01 |
 | Ledgers processed | 16 |
 | Managers | 47 |
 | QR codes assigned | 1268 |
 
-## Items (116, sorted by total quantity)
+## Items (117, sorted by total quantity)
 
 | Currency | Inventory type | Unit format | Units | Unit cost USD | Total value USD | Ledgers |
 |---|---|---|---:|---:|---:|---|
@@ -37,6 +37,7 @@
 | Ceremonial Cacao Kraft Pouch - 20250219006 | Packaging Material | Bulk | 189 | $0.68 | $127.66 | Main Ledger: 189 |
 | AGL8 equity holdings | — | — | 163.064 | $1.00 | $163.06 | AGL15: 163.064 |
 | Ceremonial Cacao Kraft Pouch - 20250219006 \| Cacao Mass \| 200 grams \| Paulo 2024 \| Santos 018-2025 016-2025 \|\| Ilheus - AGL8 + 047-3175-3223 - San Francisco | Cacao Mass | Retail Ready | 157 | $13.86 | $2175.80 | AGL8: 157 |
+| Cacao Tree - To Be Paid For | — | — | 132 | — | — | Main Ledger: 132 |
 | 8 Ounce Package Kraft Pouch - Ilheus, Brazil 2024 + 047-3175-3223 - San Francisco | Cacao Nib | Retail Ready | 128 | $10.60 | $1356.68 | Main Ledger: 128 |
 | Joyberg kraft cash envelope 6.5x3.2in (per piece, Amazon 111-8856757-9215427) | — | — | 120 | $0.06 | $7.59 | Main Ledger: 120 |
 | Cacao Almonds KG from Oscar's farm - AGL16 (2026) | — | — | 108 | $12.14 | $1311.12 | AGL16: 108 |
@@ -96,7 +97,6 @@
 | Keys to Ilheus warehouse (outer door and inner door) | — | — | 3 | $3.15 | $9.45 | Main Ledger: 3 |
 | Plastic Pallet (per pallet, FBN Tambores Ilheus, R$240/3 receipt 20260912) | — | — | 3 | $18.76 | $56.27 | Main Ledger: 3 |
 | Reinforced Cardboard Boxes - Size 40x30x30 | — | — | 3 | $2.04 | $6.11 | Main Ledger: 3 |
-| Agroverse 81% Cacao Chocolate Bar 50g \| Vivi Cacao Nibs \| Kirsten 20261025 \| San Francisco - AGL13 | — | — | 3 | $1.99 | $5.96 | AGL13: 3 |
 | Agroverse 70% Cacao Chocolate Block (Kilograms) #2 \| Oscar Cacao Nibs \| Kirsten 20261114 \| San Francisco - MAIN | — | Bulk | 2.5 | $30.79 | $76.96 | Main Ledger: 2.5 |
 | Agroverse 81% Cacao Chocolate Block (Kilograms) #1 \| Oscar Cacao Nibs \| Kirsten 20261114 \| San Francisco - MAIN | — | Bulk | 2.5 | $34.66 | $86.64 | Main Ledger: 2.5 |
 | Agroverse 71% Cacao Chocolate Block (Kilograms) #2 \| Vivi Cacao Nibs \| Kirsten 20261114 \| San Francisco - AGL13 | — | Bulk | 2.5 | $21.37 | $53.43 | AGL13: 2.5 |
@@ -106,6 +106,7 @@
 | Chocolate Mold - 40 g bar (Medalha) | — | — | 2 | $1.27 | $2.54 | Main Ledger: 2 |
 | Foam container box - 120 kraft pouches capacity | — | — | 2 | $24.11 | $48.22 | Main Ledger: 2 |
 | SUPVAN T50M Pro Bluetooth Label Maker (ASIN B0DQKVML4J) | — | — | 2 | $44.99 | $89.98 | Main Ledger: 2 |
+| Agroverse 81% Cacao Chocolate Bar 50g \| Vivi Cacao Nibs \| Kirsten 20261025 \| San Francisco - AGL13 | — | — | 2 | $1.99 | $3.97 | AGL13: 2 |
 | 22 Litres Insulated Box | — | — | 1 | $6.26 | $6.26 | Main Ledger: 1 |
 | Agroverse Retractable Banner | — | — | 1 | $72.57 | $72.57 | Main Ledger: 1 |
 | Amazon LFSEMINI camping stove windscreen 16 plates + drawstring bag (per unit, order 111-8445495-0894600) | — | — | 1 | $9.17 | $9.17 | Main Ledger: 1 |
@@ -134,21 +135,21 @@
 | Winnowing and Cracking Machine from Rusty | — | — | 1 | $400.00 | $400.00 | Main Ledger: 1 |
 | Cacao Almonds KG - Organic | — | — | 0.6535149999999996 | $100.89 | $65.93 | Main Ledger: 0.6535149999999996 |
 | Caramelized Cacao Beans (KG) + CP340993299BR San Francisco AGL10 | — | — | 0.17 | $36.75 | $6.25 | AGL10: 0.17 |
-| ETH | — | — | 4.751602757091522e-14 | $1536.44 | $0.00 | Main Ledger: 4.751602757091522e-14 |
+| ETH | — | — | 4.751602757091522e-14 | $1526.87 | $0.00 | Main Ledger: 4.751602757091522e-14 |
 
 ## Per-ledger totals
 
 | Ledger | Distinct items | Total units |
 |---|---:|---:|
 | AGL10 | 4 | 354 |
-| AGL13 | 6 | 494.56 |
+| AGL13 | 6 | 493.56 |
 | AGL14 | 1 | 764.5 |
 | AGL15 | 3 | 3958.3799999999997 |
 | AGL16 | 2 | 183.06999999999994 |
 | AGL6 | 3 | 1385.5853362811577 |
 | AGL8 | 7 | 1093.9653227979982 |
 | BEC | 1 | 93.12 |
-| Main Ledger | 98 | 11906.092108682597 |
+| Main Ledger | 99 | 12038.092108682597 |
 | PP1 | 1 | 10 |
 | SEF1 | 2 | 313 |
 
@@ -160,12 +161,12 @@
 | AGL13 | 1 | 2214.61 | — |
 | AGL8 | 1 | 163.064 | — |
 | Andrea Catalina Falcon Rios De Pabst | 3 | 223 | — |
-| CFR Anapu Farmer Payouts | 1 | 505 | — |
+| CFR Anapu Farmer Payouts | 2 | 637 | — |
 | Coopercabruca | 1 | 1706 | — |
 | Edge and Node | 4 | 31 | — |
 | Elinor Janelle | 1 | 1 | 4 |
 | Elora - Eugene Oregon | 2 | 9 | — |
-| Gary Teh | 35 | 9253.13903677875 | 321 |
+| Gary Teh | 35 | 9252.13903677875 | 321 |
 | Gergana - The Way Home Shop | 1 | 5 | 5 |
 | Go Ask Alice - Niccolina Ammerman | 2 | 14 | 14 |
 | HackerDojo | 1 | 5 | 5 |
