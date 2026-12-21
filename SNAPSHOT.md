@@ -5,7 +5,7 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-20T23:48:43.946Z` |
+| Generated at | `2026-12-21T00:48:40.063Z` |
 | Trigger | `cron` |
 | Schema version | `5` |
 | Item types | 117 |
@@ -135,7 +135,7 @@
 | Agroverse 81% Cacao Chocolate Bar 50g \| Vivi Cacao Nibs \| Kirsten 20261025 \| San Francisco - AGL13 | — | — | 1 | $1.99 | $1.99 | AGL13: 1 |
 | Cacao Almonds KG - Organic | — | — | 0.6535149999999996 | $100.89 | $65.93 | Main Ledger: 0.6535149999999996 |
 | Caramelized Cacao Beans (KG) + CP340993299BR San Francisco AGL10 | — | — | 0.17 | $36.75 | $6.25 | AGL10: 0.17 |
-| ETH | — | — | 4.751602757091522e-14 | $1538.66 | $0.00 | Main Ledger: 4.751602757091522e-14 |
+| ETH | — | — | 4.751602757091522e-14 | $1525.83 | $0.00 | Main Ledger: 4.751602757091522e-14 |
 
 ## Per-ledger totals
 
