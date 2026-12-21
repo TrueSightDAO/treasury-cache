@@ -5,12 +5,12 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-21T01:48:36.115Z` |
-| Trigger | `cron` |
+| Generated at | `2026-12-21T02:34:45.460Z` |
+| Trigger | `manual` |
 | Schema version | `5` |
 | Item types | 117 |
-| Total units | 20686.272767761744 |
-| Total value USD | $37609.03 |
+| Total units | 20729.272767761744 |
+| Total value USD | $37654.99 |
 | Ledgers processed | 16 |
 | Managers | 47 |
 | QR codes assigned | 1268 |
@@ -19,7 +19,7 @@
 
 | Currency | Inventory type | Unit format | Units | Unit cost USD | Total value USD | Ledgers |
 |---|---|---|---:|---:|---:|---|
-| USD | — | — | 7716.082064083124 | $1.00 | $7716.08 | AGL10: 347.83, AGL13: 372.06, AGL14: 764.5, AGL15: 1580.7059999999994, AGL16: 75.06999999999994, AGL6: 1369.5853362811577, AGL8: 421.05, BEC: 93.12, Main Ledger: 2676.1607278019674, SEF1: 16 |
+| USD | — | — | 7756.082064083124 | $1.00 | $7756.08 | AGL10: 347.83, AGL13: 392.06, AGL14: 764.5, AGL15: 1580.7059999999994, AGL16: 75.06999999999994, AGL6: 1369.5853362811577, AGL8: 421.05, BEC: 93.12, Main Ledger: 2696.1607278019674, SEF1: 16 |
 | Cacao Nibs Kraft Pouch - V2 | Packaging Material | Bulk | 2364 | $0.70 | $1662.65 | Main Ledger: 2364 |
 | AGL13 equity holdings | — | — | 2221.5297592375 | $1.00 | $2221.53 | AGL15: 2214.61, Main Ledger: 6.919759237499999 |
 | RMB (CNY, ¥) | — | — | 1000 | $0.15 | $150.00 | Main Ledger: 1000 |
@@ -89,6 +89,7 @@
 | Caramelized Cacao Kraft Pouch - Alibaba:269035810001023771 + Caramelized Cacao Beans CP340993299BR San Francisco AGL10 | Caramelized Cacao Bean | Retail Ready | 5 | $8.09 | $40.43 | AGL10: 5 |
 | Coopercabruca Cacao Butter (KG) + 047-3175-3223 - San Francisco | Cacao Butter | Bulk | 4.600000000000001 | $34.79 | $160.05 | Main Ledger: 4.600000000000001 |
 | Refurbished wood pallet (per pallet, Matheus Ilheus, R$180/4 receipt 20260409) | — | — | 4 | $10.45 | $41.81 | Main Ledger: 4 |
+| Agroverse 81% Cacao Chocolate Bar 50g \| Vivi Cacao Nibs \| Kirsten 20261025 \| San Francisco - AGL13 | — | — | 4 | $1.99 | $7.95 | AGL13: 4 |
 | Cacao Mass Bar (40grams) CP340993869BR - AGL8 | — | — | 3.25 | $1.90 | $6.16 | AGL8: 3.25 |
 | 8 Ounce Package Kraft Pouch QN226716310BR - FounderHaus Brazil | — | — | 3 | $8.59 | $25.78 | Main Ledger: 3 |
 | Agroverse 81% Cacao Chocolate Bar 50g \| 8 Ounce Nibs CP340992735BR \| Kirsten 20260620 \| San Francisco - AGL4 | — | — | 3 | $2.90 | $8.71 | Main Ledger: 3 |
@@ -132,24 +133,23 @@
 | Showcase display cabinet (per cabinet, Matheus Ilheus warehouse, R$250 receipt 20261010) | — | — | 1 | $58.08 | $58.08 | Main Ledger: 1 |
 | Steel Tape Measure 5m x 19mm Self-Locking Vonder Plus | — | — | 1 | $4.78 | $4.78 | Main Ledger: 1 |
 | Winnowing and Cracking Machine from Rusty | — | — | 1 | $400.00 | $400.00 | Main Ledger: 1 |
-| Agroverse 81% Cacao Chocolate Bar 50g \| Vivi Cacao Nibs \| Kirsten 20261025 \| San Francisco - AGL13 | — | — | 1 | $1.99 | $1.99 | AGL13: 1 |
 | Cacao Almonds KG - Organic | — | — | 0.6535149999999996 | $100.89 | $65.93 | Main Ledger: 0.6535149999999996 |
 | Caramelized Cacao Beans (KG) + CP340993299BR San Francisco AGL10 | — | — | 0.17 | $36.75 | $6.25 | AGL10: 0.17 |
-| ETH | — | — | 4.751602757091522e-14 | $1517.21 | $0.00 | Main Ledger: 4.751602757091522e-14 |
+| ETH | — | — | 4.751602757091522e-14 | $1511.88 | $0.00 | Main Ledger: 4.751602757091522e-14 |
 
 ## Per-ledger totals
 
 | Ledger | Distinct items | Total units |
 |---|---:|---:|
 | AGL10 | 4 | 354 |
-| AGL13 | 6 | 492.56 |
+| AGL13 | 6 | 515.56 |
 | AGL14 | 1 | 764.5 |
 | AGL15 | 3 | 3958.3799999999997 |
 | AGL16 | 2 | 183.06999999999994 |
 | AGL6 | 3 | 1385.5853362811577 |
 | AGL8 | 7 | 1093.9653227979982 |
 | BEC | 1 | 93.12 |
-| Main Ledger | 99 | 12038.092108682597 |
+| Main Ledger | 99 | 12058.092108682597 |
 | PP1 | 1 | 10 |
 | SEF1 | 2 | 313 |
 
@@ -166,7 +166,7 @@
 | Edge and Node | 4 | 31 | — |
 | Elinor Janelle | 1 | 1 | 4 |
 | Elora - Eugene Oregon | 2 | 9 | — |
-| Gary Teh | 34 | 9251.13903677875 | 321 |
+| Gary Teh | 35 | 9294.13903677875 | 321 |
 | Gergana - The Way Home Shop | 1 | 5 | 5 |
 | Go Ask Alice - Niccolina Ammerman | 2 | 14 | 14 |
 | HackerDojo | 1 | 5 | 5 |
