@@ -5,15 +5,15 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-21T22:01:46.655Z` |
-| Trigger | `movement` |
+| Generated at | `2026-12-21T22:02:02.567Z` |
+| Trigger | `process_sales` |
 | Schema version | `5` |
 | Item types | 116 |
-| Total units | 20596.672767761742 |
-| Total value USD | $37476.68 |
+| Total units | 20599.672767761742 |
+| Total value USD | $37482.64 |
 | Ledgers processed | 16 |
-| Managers | 47 |
-| QR codes assigned | 1267 |
+| Managers | 46 |
+| QR codes assigned | 1266 |
 
 ## Items (116, sorted by total quantity)
 
@@ -82,13 +82,13 @@
 | Agroverse 81% Cacao Chocolate Bar 50g \| Oscar Cacao Nibs \| Kirsten 20261027 \| San Francisco - MAIN | — | — | 7 | $2.71 | $18.96 | Main Ledger: 7 |
 | Cacao Mass Bar (500grams) - Ilheus, Brazil 2024 + CP340993838BR - Zurich | — | — | 7 | $23.98 | $167.83 | Main Ledger: 7 |
 | Cacao Tea (Kilograms) Santos 20261007 AP623350200BR - FounderHaus Brazil | — | — | 7 | $13.42 | $93.92 | Main Ledger: 7 |
+| Agroverse 81% Cacao Chocolate Bar 50g \| Vivi Cacao Nibs \| Kirsten 20261025 \| San Francisco - AGL13 | — | — | 7 | $1.99 | $13.91 | AGL13: 7 |
 | 8 Ounce Package Kraft Pouch - AGL2 + V2 bags | — | — | 5 | $7.49 | $37.47 | Main Ledger: 5 |
 | 8 Ounce Package Kraft Pouch - Ilheus, Brazil 2024 | Cacao Nib | Retail Ready | 5 | $6.64 | $33.20 | Main Ledger: 5 |
 | Large Cardboard Box for Moving Packaging 60x40x50 | — | — | 5 | $2.65 | $13.27 | Main Ledger: 5 |
 | Caramelized Cacao Kraft Pouch - Alibaba:269035810001023771 + Caramelized Cacao Beans CP340993299BR San Francisco AGL10 | Caramelized Cacao Bean | Retail Ready | 5 | $8.09 | $40.43 | AGL10: 5 |
 | Coopercabruca Cacao Butter (KG) + 047-3175-3223 - San Francisco | Cacao Butter | Bulk | 4.600000000000001 | $34.79 | $160.05 | Main Ledger: 4.600000000000001 |
 | Refurbished wood pallet (per pallet, Matheus Ilheus, R$180/4 receipt 20260409) | — | — | 4 | $10.45 | $41.81 | Main Ledger: 4 |
-| Agroverse 81% Cacao Chocolate Bar 50g \| Vivi Cacao Nibs \| Kirsten 20261025 \| San Francisco - AGL13 | — | — | 4 | $1.99 | $7.95 | AGL13: 4 |
 | Cacao Mass Bar (40grams) CP340993869BR - AGL8 | — | — | 3.25 | $1.90 | $6.16 | AGL8: 3.25 |
 | 8 Ounce Package Kraft Pouch QN226716310BR - FounderHaus Brazil | — | — | 3 | $8.59 | $25.78 | Main Ledger: 3 |
 | Agroverse 81% Cacao Chocolate Bar 50g \| 8 Ounce Nibs CP340992735BR \| Kirsten 20260620 \| San Francisco - AGL4 | — | — | 3 | $2.90 | $8.71 | Main Ledger: 3 |
@@ -141,7 +141,7 @@
 | Ledger | Distinct items | Total units |
 |---|---:|---:|
 | AGL10 | 4 | 354 |
-| AGL13 | 6 | 515.56 |
+| AGL13 | 6 | 518.56 |
 | AGL14 | 1 | 764.5 |
 | AGL15 | 3 | 3957.3799999999997 |
 | AGL16 | 2 | 183.06999999999994 |
@@ -152,7 +152,7 @@
 | PP1 | 1 | 10 |
 | SEF1 | 2 | 313 |
 
-## Managers (47)
+## Managers (46)
 
 | Manager | Line items | Total units | QR codes |
 |---|---:|---:|---:|
@@ -165,7 +165,7 @@
 | Edge and Node | 4 | 31 | — |
 | Elinor Janelle | 1 | 1 | 4 |
 | Elora - Eugene Oregon | 2 | 9 | — |
-| Gary Teh | 34 | 9067.53903677875 | 320 |
+| Gary Teh | 33 | 9074.53903677875 | 319 |
 | Gergana - The Way Home Shop | 1 | 5 | 5 |
 | Go Ask Alice - Niccolina Ammerman | 2 | 14 | 14 |
 | HackerDojo | 1 | 5 | 5 |
@@ -175,7 +175,7 @@
 | Jenifer Runnion | 1 | 10 | 10 |
 | Kelly Springer | 2 | 10 | 9 |
 | Kirsten Ritschel | 34 | 1578.5546081849998 | 51 |
-| Linda Ford | 1 | 6 | — |
+| Linda Ford | 2 | 12 | — |
 | Lumin Earth Apothecary - Summer and Sierra | 2 | 72.91 | 2 |
 | Matheus Reis | 22 | 1271.585122798 | 236 |
 | Melinda Larios | 1 | 10 | 10 |
@@ -193,7 +193,6 @@
 | Santos José Carlos | 1 | 1 | — |
 | Secrets of the Garden - Kirstin | 1 | 10 | 10 |
 | Shannon Barlow - Ponderosa | 2 | 6 | — |
-| Shannon Cheetara Stanley | 1 | 10 | — |
 | Shuar Design Boutique | 3 | 37 | 29 |
 | Sophia Truesight | 1 | 100 | 109 |
 | SunMint Tree Planting Contract - agl4 | 2 | 467 | — |
