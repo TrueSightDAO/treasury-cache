@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T22:28:38.427Z",
+  "generated_at": "2026-12-21T22:29:21.386Z",
   "source": "treasury-cache-publisher",
-  "trigger": "expense_processing",
+  "trigger": "manual",
   "schema_version": 5,
   "items": [
     {
@@ -703,20 +703,6 @@
       }
     },
     {
-      "currency": "81% Dark Chocolate Bar 50g | Cacao Almonds KG - Organic (Fazenda São Jorge) | Gary Teh 20260710 | San Francisco",
-      "unit_weight_g": null,
-      "unit_cost_usd": 5.624104597701149,
-      "inventory_type": null,
-      "unit_format": null,
-      "gtin": null,
-      "hs_code": null,
-      "total_quantity": 12,
-      "total_value_usd": 67.49,
-      "ledgers": {
-        "Main Ledger": 12
-      }
-    },
-    {
       "currency": "Ceremonial Cacao Kraft Pouch - Alibaba:269035810001023771 + 8 Ounce Package Kraft Pouch CP340992735BR | Kirsten 20260121",
       "unit_weight_g": 200,
       "unit_cost_usd": 8.493799803617641,
@@ -740,6 +726,20 @@
       "hs_code": null,
       "total_quantity": 10,
       "total_value_usd": 88.79,
+      "ledgers": {
+        "Main Ledger": 10
+      }
+    },
+    {
+      "currency": "81% Dark Chocolate Bar 50g | Cacao Almonds KG - Organic (Fazenda São Jorge) | Gary Teh 20260710 | San Francisco",
+      "unit_weight_g": null,
+      "unit_cost_usd": 5.624104597701149,
+      "inventory_type": null,
+      "unit_format": null,
+      "gtin": null,
+      "hs_code": null,
+      "total_quantity": 10,
+      "total_value_usd": 56.24,
       "ledgers": {
         "Main Ledger": 10
       }
@@ -4517,13 +4517,6 @@
           "hs_code": "1801",
           "unit_cost_usd": 10.5990984,
           "total_value_usd": 1165.900824
-        },
-        {
-          "currency": "81% Dark Chocolate Bar 50g | Cacao Almonds KG - Organic (Fazenda São Jorge) | Gary Teh 20260710 | San Francisco",
-          "amount": 2,
-          "ledger": "Main Ledger",
-          "unit_cost_usd": 5.624104597701149,
-          "total_value_usd": 11.248209195402298
         },
         {
           "currency": "AGL13 equity holdings",
@@ -11009,8 +11002,8 @@
   ],
   "totals": {
     "item_types": 114,
-    "total_units": 20742.272767761744,
-    "total_value_usd": 37576.58,
+    "total_units": 20740.272767761744,
+    "total_value_usd": 37565.33,
     "ledgers_processed": 16,
     "managers_count": 46,
     "qr_codes_assigned": 1262
