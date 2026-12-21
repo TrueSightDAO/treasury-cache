@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T22:15:29.980Z",
+  "generated_at": "2026-12-21T22:28:38.427Z",
   "source": "treasury-cache-publisher",
-  "trigger": "manual",
+  "trigger": "expense_processing",
   "schema_version": 5,
   "items": [
     {
@@ -1601,7 +1601,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1477.1269,
+      "unit_cost_usd": 1483.3607000000002,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2027,8 +2027,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1477.1269,
-          "total_value_usd": 7.018720250614053e-11
+          "unit_cost_usd": 1483.3607000000002,
+          "total_value_usd": 7.048340791881211e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -5020,7 +5020,7 @@
         },
         {
           "qr_code": "2024_20260710_23",
-          "status": "MINTED",
+          "status": "EXPENSED",
           "currency": "81% Dark Chocolate Bar 50g | Cacao Almonds KG - Organic (Fazenda São Jorge) | Gary Teh 20260710 | San Francisco",
           "ledger_shortcut": "https://agroverse.shop/agl4"
         }
