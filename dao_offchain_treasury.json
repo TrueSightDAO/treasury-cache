@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T22:01:46.655Z",
+  "generated_at": "2026-12-21T22:02:02.567Z",
   "source": "treasury-cache-publisher",
-  "trigger": "movement",
+  "trigger": "process_sales",
   "schema_version": 5,
   "items": [
     {
@@ -899,6 +899,20 @@
       }
     },
     {
+      "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
+      "unit_weight_g": 50,
+      "unit_cost_usd": 1.987,
+      "inventory_type": null,
+      "unit_format": null,
+      "gtin": null,
+      "hs_code": null,
+      "total_quantity": 7,
+      "total_value_usd": 13.91,
+      "ledgers": {
+        "AGL13": 7
+      }
+    },
+    {
       "currency": "8 Ounce Package Kraft Pouch - AGL2 + V2 bags",
       "unit_weight_g": null,
       "unit_cost_usd": 7.493683209035012,
@@ -980,20 +994,6 @@
       "total_value_usd": 41.81,
       "ledgers": {
         "Main Ledger": 4
-      }
-    },
-    {
-      "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
-      "unit_weight_g": 50,
-      "unit_cost_usd": 1.987,
-      "inventory_type": null,
-      "unit_format": null,
-      "gtin": null,
-      "hs_code": null,
-      "total_quantity": 4,
-      "total_value_usd": 7.95,
-      "ledgers": {
-        "AGL13": 4
       }
     },
     {
@@ -1877,19 +1877,11 @@
           "total_value_usd": 296.83
         },
         {
-          "currency": "[AGL13] Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
-          "amount": 3,
-          "ledger": "AGL13",
-          "unit_weight_g": 50,
-          "unit_cost_usd": 1.987,
-          "total_value_usd": 5.96
-        },
-        {
           "currency": "[AGL13] USD",
-          "amount": 382.06,
+          "amount": 392.06,
           "ledger": "AGL13",
           "unit_cost_usd": 1,
-          "total_value_usd": 382.06
+          "total_value_usd": 392.06
         },
         {
           "currency": "[AGL14] USD",
@@ -3991,12 +3983,6 @@
           "ledger_shortcut": "https://agroverse.shop/agl4"
         },
         {
-          "qr_code": "2024_20261027_30",
-          "status": "MINTED",
-          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
-          "ledger_shortcut": "https://agroverse.shop/agl4"
-        },
-        {
           "qr_code": "2024_20261027_31",
           "status": "ASSIGNED_TO_TREE",
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
@@ -5154,6 +5140,14 @@
       "manager_name": "Linda Ford",
       "manager_key": "Linda%20Ford",
       "items": [
+        {
+          "currency": "[AGL13] Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
+          "amount": 6,
+          "ledger": "AGL13",
+          "unit_weight_g": 50,
+          "unit_cost_usd": 1.987,
+          "total_value_usd": 11.92
+        },
         {
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
           "amount": 6,
@@ -9724,20 +9718,6 @@
       "qr_codes": []
     },
     {
-      "manager_name": "Shannon Cheetara Stanley",
-      "manager_key": "Shannon%20Cheetara%20Stanley",
-      "items": [
-        {
-          "currency": "[AGL13] USD",
-          "amount": 10,
-          "ledger": "AGL13",
-          "unit_cost_usd": 1,
-          "total_value_usd": 10
-        }
-      ],
-      "qr_codes": []
-    },
-    {
       "manager_name": "Shuar Design Boutique",
       "manager_key": "Shuar%20Design%20Boutique",
       "items": [
@@ -11109,10 +11089,10 @@
   ],
   "totals": {
     "item_types": 116,
-    "total_units": 20596.672767761742,
-    "total_value_usd": 37476.68,
+    "total_units": 20599.672767761742,
+    "total_value_usd": 37482.64,
     "ledgers_processed": 16,
-    "managers_count": 47,
-    "qr_codes_assigned": 1267
+    "managers_count": 46,
+    "qr_codes_assigned": 1266
   }
 }
