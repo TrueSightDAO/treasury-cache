@@ -5,8 +5,8 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-21T22:04:54.188Z` |
-| Trigger | `sales_update_main` |
+| Generated at | `2026-12-21T22:05:10.137Z` |
+| Trigger | `process_sales` |
 | Schema version | `5` |
 | Item types | 116 |
 | Total units | 20658.672767761742 |
