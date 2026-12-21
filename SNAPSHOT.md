@@ -5,12 +5,12 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-21T22:28:38.427Z` |
-| Trigger | `expense_processing` |
+| Generated at | `2026-12-21T22:29:21.386Z` |
+| Trigger | `manual` |
 | Schema version | `5` |
 | Item types | 114 |
-| Total units | 20742.272767761744 |
-| Total value USD | $37576.58 |
+| Total units | 20740.272767761744 |
+| Total value USD | $37565.33 |
 | Ledgers processed | 16 |
 | Managers | 46 |
 | QR codes assigned | 1262 |
@@ -68,9 +68,9 @@
 | 8 Ounce Package Kraft Pouch - Ilheus, Brazil 2024 + CP340993838BR - Zurich | — | — | 16 | $9.45 | $151.20 | Main Ledger: 16 |
 | Ceremonial Cacao Kraft Pouch - Alibaba:269035810001023771 \| Cacao Mass \| 200 grams \| Oscar 2024 \| CP340993988BR San Francisco \| Kirsten 20251124 \| San Francisco - AGL4 | — | — | 16 | $8.38 | $134.00 | Main Ledger: 16 |
 | 8 Ounce Package Kraft Pouch  CP340992735BR | — | — | 12 | $8.51 | $102.11 | Main Ledger: 12 |
-| 81% Dark Chocolate Bar 50g \| Cacao Almonds KG - Organic (Fazenda São Jorge) \| Gary Teh 20260710 \| San Francisco | — | — | 12 | $5.62 | $67.49 | Main Ledger: 12 |
 | Ceremonial Cacao Kraft Pouch - Alibaba:269035810001023771 + 8 Ounce Package Kraft Pouch CP340992735BR \| Kirsten 20260121 | Cacao Mass | Retail Ready | 12 | $8.49 | $101.93 | Main Ledger: 12 |
 | 8 Ounce Package Kraft Pouch CP340992687BR | — | — | 10 | $8.88 | $88.79 | Main Ledger: 10 |
+| 81% Dark Chocolate Bar 50g \| Cacao Almonds KG - Organic (Fazenda São Jorge) \| Gary Teh 20260710 \| San Francisco | — | — | 10 | $5.62 | $56.24 | Main Ledger: 10 |
 | Cacao Almonds KG from Paulo's farm - AGL8 + 047-3175-3223 - San Francisco | Cacao Bean | Bulk | 10 | $35.67 | $356.73 | AGL8: 10 |
 | SunMint Tree Planting Pledge - QR Code | — | — | 10 | $0.00 | $0.00 | PP1: 10 |
 | Ceremonial Cacao Kraft Pouch - Alibaba:269035810001023771 \| Cacao Mass \| 200 grams \| Oscar 2024 \| CP340993988BR San Francisco \| Kirsten 20251211 \| San Francisco - AGL4 | — | — | 9 | $8.38 | $75.38 | Main Ledger: 9 |
@@ -146,7 +146,7 @@
 | AGL6 | 3 | 1385.5853362811577 |
 | AGL8 | 7 | 1093.9653227979982 |
 | BEC | 1 | 93.12 |
-| Main Ledger | 96 | 12070.092108682598 |
+| Main Ledger | 96 | 12068.092108682598 |
 | PP1 | 1 | 10 |
 | SEF1 | 2 | 313 |
 
@@ -172,7 +172,7 @@
 | Jae Nice | 1 | 7 | 8 |
 | Jenifer Runnion | 1 | 10 | 10 |
 | Kelly Springer | 2 | 10 | 9 |
-| Kirsten Ritschel | 31 | 1573.5546081849998 | 51 |
+| Kirsten Ritschel | 30 | 1571.5546081849998 | 51 |
 | Linda Ford | 1 | 6 | 6 |
 | Lumin Earth Apothecary - Summer and Sierra | 2 | 72.91 | 2 |
 | Matheus Reis | 22 | 1271.585122798 | 236 |
