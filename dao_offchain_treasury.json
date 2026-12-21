@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T22:08:56.307Z",
+  "generated_at": "2026-12-21T22:13:09.268Z",
   "source": "treasury-cache-publisher",
-  "trigger": "process_sales",
+  "trigger": "movement",
   "schema_version": 5,
   "items": [
     {
@@ -12,10 +12,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7706.1030991361895,
-      "total_value_usd": 7706.1,
+      "total_quantity": 7776.90309913619,
+      "total_value_usd": 7776.9,
       "ledgers": {
-        "Main Ledger": 2647.181762855033,
+        "Main Ledger": 2717.981762855033,
         "AGL6": 1369.5853362811577,
         "AGL8": 421.05,
         "AGL13": 392.06,
@@ -120,10 +120,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 470,
-      "total_value_usd": -705,
+      "total_quantity": 476,
+      "total_value_usd": -714,
       "ledgers": {
-        "Main Ledger": 470
+        "Main Ledger": 476
       }
     },
     {
@@ -1011,20 +1011,6 @@
       }
     },
     {
-      "currency": "Agroverse 81% Cacao Chocolate Bar 50g | 8 Ounce Nibs CP340992735BR | Kirsten 20260620 | San Francisco - AGL4",
-      "unit_weight_g": null,
-      "unit_cost_usd": 2.903378,
-      "inventory_type": null,
-      "unit_format": null,
-      "gtin": null,
-      "hs_code": null,
-      "total_quantity": 3,
-      "total_value_usd": 8.71,
-      "ledgers": {
-        "Main Ledger": 3
-      }
-    },
-    {
       "currency": "Cacao Tree Planted",
       "unit_weight_g": null,
       "unit_cost_usd": 1.5,
@@ -1629,7 +1615,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1477.4939000000002,
+      "unit_cost_usd": 1478.6016,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2055,8 +2041,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1477.4939000000002,
-          "total_value_usd": 7.020464088825906e-11
+          "unit_cost_usd": 1478.6016,
+          "total_value_usd": 7.025727439199936e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -2088,10 +2074,10 @@
         },
         {
           "currency": "USD",
-          "amount": 2241.861762855033,
+          "amount": 2312.661762855033,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 2241.861762855033
+          "total_value_usd": 2312.661762855033
         },
         {
           "currency": "USD - provisions for voting rights cash out",
@@ -4576,13 +4562,6 @@
           "unit_format": "Bulk",
           "unit_cost_usd": 30.785269129999996,
           "total_value_usd": 76.96317282499999
-        },
-        {
-          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | 8 Ounce Nibs CP340992735BR | Kirsten 20260620 | San Francisco - AGL4",
-          "amount": 3,
-          "ledger": "Main Ledger",
-          "unit_cost_usd": 2.903378,
-          "total_value_usd": 8.710134
         },
         {
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
@@ -10572,10 +10551,10 @@
         },
         {
           "currency": "Cacao Tree To Be Planted",
-          "amount": 470,
+          "amount": 476,
           "ledger": "Main Ledger",
           "unit_cost_usd": -1.5,
-          "total_value_usd": -705
+          "total_value_usd": -714
         }
       ],
       "qr_codes": []
@@ -11058,9 +11037,9 @@
     }
   ],
   "totals": {
-    "item_types": 116,
-    "total_units": 20670.472767761745,
-    "total_value_usd": 37528.19,
+    "item_types": 115,
+    "total_units": 20744.272767761744,
+    "total_value_usd": 37581.28,
     "ledgers_processed": 16,
     "managers_count": 46,
     "qr_codes_assigned": 1262
