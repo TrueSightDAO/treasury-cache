@@ -5,12 +5,12 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-21T04:09:39.246Z` |
-| Trigger | `expense_processing` |
+| Generated at | `2026-12-21T04:48:37.036Z` |
+| Trigger | `cron` |
 | Schema version | `5` |
 | Item types | 117 |
-| Total units | 20831.272767761744 |
-| Total value USD | $37693.87 |
+| Total units | 20609.672767761742 |
+| Total value USD | $37472.27 |
 | Ledgers processed | 16 |
 | Managers | 47 |
 | QR codes assigned | 1268 |
@@ -19,7 +19,7 @@
 
 | Currency | Inventory type | Unit format | Units | Unit cost USD | Total value USD | Ledgers |
 |---|---|---|---:|---:|---:|---|
-| USD | — | — | 7857.903099136189 | $1.00 | $7857.90 | AGL10: 347.83, AGL13: 392.06, AGL14: 764.5, AGL15: 1580.7059999999994, AGL16: 75.06999999999994, AGL6: 1369.5853362811577, AGL8: 421.05, BEC: 93.12, Main Ledger: 2797.981762855032, SEF1: 16 |
+| USD | — | — | 7636.303099136188 | $1.00 | $7636.30 | AGL10: 347.83, AGL13: 392.06, AGL14: 764.5, AGL15: 1580.7059999999994, AGL16: 75.06999999999994, AGL6: 1369.5853362811577, AGL8: 421.05, BEC: 93.12, Main Ledger: 2576.381762855032, SEF1: 16 |
 | Cacao Nibs Kraft Pouch - V2 | Packaging Material | Bulk | 2364 | $0.70 | $1662.65 | Main Ledger: 2364 |
 | AGL13 equity holdings | — | — | 2221.5297592375 | $1.00 | $2221.53 | AGL15: 2214.61, Main Ledger: 6.919759237499999 |
 | RMB (CNY, ¥) | — | — | 1000 | $0.15 | $150.00 | Main Ledger: 1000 |
@@ -135,7 +135,7 @@
 | Winnowing and Cracking Machine from Rusty | — | — | 1 | $400.00 | $400.00 | Main Ledger: 1 |
 | Cacao Almonds KG - Organic | — | — | 0.6535149999999996 | $100.89 | $65.93 | Main Ledger: 0.6535149999999996 |
 | Caramelized Cacao Beans (KG) + CP340993299BR San Francisco AGL10 | — | — | 0.17 | $36.75 | $6.25 | AGL10: 0.17 |
-| ETH | — | — | 4.751602757091522e-14 | $1504.55 | $0.00 | Main Ledger: 4.751602757091522e-14 |
+| ETH | — | — | 4.751602757091522e-14 | $1506.49 | $0.00 | Main Ledger: 4.751602757091522e-14 |
 
 ## Per-ledger totals
 
@@ -149,7 +149,7 @@
 | AGL6 | 3 | 1385.5853362811577 |
 | AGL8 | 7 | 1093.9653227979982 |
 | BEC | 1 | 93.12 |
-| Main Ledger | 99 | 12160.092108682597 |
+| Main Ledger | 99 | 11938.492108682596 |
 | PP1 | 1 | 10 |
 | SEF1 | 2 | 313 |
 
@@ -166,7 +166,7 @@
 | Edge and Node | 4 | 31 | — |
 | Elinor Janelle | 1 | 1 | 4 |
 | Elora - Eugene Oregon | 2 | 9 | — |
-| Gary Teh | 35 | 9294.13903677875 | 321 |
+| Gary Teh | 35 | 9072.53903677875 | 321 |
 | Gergana - The Way Home Shop | 1 | 5 | 5 |
 | Go Ask Alice - Niccolina Ammerman | 2 | 14 | 14 |
 | HackerDojo | 1 | 5 | 5 |
