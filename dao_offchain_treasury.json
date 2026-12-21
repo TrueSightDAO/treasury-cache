@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T02:40:04.502Z",
+  "generated_at": "2026-12-21T02:43:21.703Z",
   "source": "treasury-cache-publisher",
   "trigger": "manual",
   "schema_version": 5,
@@ -12,10 +12,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7756.082064083124,
-      "total_value_usd": 7756.08,
+      "total_quantity": 7858.082064083124,
+      "total_value_usd": 7858.08,
       "ledgers": {
-        "Main Ledger": 2696.1607278019674,
+        "Main Ledger": 2798.1607278019674,
         "AGL6": 1369.5853362811577,
         "AGL8": 421.05,
         "AGL13": 392.06,
@@ -120,10 +120,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 458,
-      "total_value_usd": -687,
+      "total_quantity": 464,
+      "total_value_usd": -696,
       "ledgers": {
-        "Main Ledger": 458
+        "Main Ledger": 464
       }
     },
     {
@@ -535,20 +535,6 @@
       }
     },
     {
-      "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 + Cacao Mass Bar CP340993299BR  San Francisco",
-      "unit_weight_g": 200,
-      "unit_cost_usd": 9.019327088499999,
-      "inventory_type": null,
-      "unit_format": null,
-      "gtin": null,
-      "hs_code": "1803.1",
-      "total_quantity": 36,
-      "total_value_usd": 324.7,
-      "ledgers": {
-        "Main Ledger": 36
-      }
-    },
-    {
       "currency": "RLAVBL 7x5x4 corrugated ship box (50ct, Amazon 111-6184462-4075467)",
       "unit_weight_g": null,
       "unit_cost_usd": 0.554,
@@ -588,6 +574,20 @@
       "total_value_usd": 18.84,
       "ledgers": {
         "Main Ledger": 34
+      }
+    },
+    {
+      "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 + Cacao Mass Bar CP340993299BR  San Francisco",
+      "unit_weight_g": 200,
+      "unit_cost_usd": 9.019327088499999,
+      "inventory_type": null,
+      "unit_format": null,
+      "gtin": null,
+      "hs_code": "1803.1",
+      "total_quantity": 30,
+      "total_value_usd": 270.58,
+      "ledgers": {
+        "Main Ledger": 30
       }
     },
     {
@@ -1643,7 +1643,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1509.5130000000001,
+      "unit_cost_usd": 1507.7621000000001,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2084,8 +2084,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1509.5130000000001,
-          "total_value_usd": 7.172606132665496e-11
+          "unit_cost_usd": 1507.7621000000001,
+          "total_value_usd": 7.164286551398103e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -10647,10 +10647,10 @@
         },
         {
           "currency": "Cacao Tree To Be Planted",
-          "amount": 458,
+          "amount": 464,
           "ledger": "Main Ledger",
           "unit_cost_usd": -1.5,
-          "total_value_usd": -687
+          "total_value_usd": -696
         }
       ],
       "qr_codes": []
@@ -10750,12 +10750,19 @@
         },
         {
           "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 + Cacao Mass Bar CP340993299BR  San Francisco",
-          "amount": 10,
+          "amount": 4,
           "ledger": "Main Ledger",
           "unit_weight_g": 200,
           "hs_code": "1803.1",
           "unit_cost_usd": 9.019327088499999,
-          "total_value_usd": 90.19327088499999
+          "total_value_usd": 36.077308353999996
+        },
+        {
+          "currency": "USD",
+          "amount": 102,
+          "ledger": "Main Ledger",
+          "unit_cost_usd": 1,
+          "total_value_usd": 102
         }
       ],
       "qr_codes": [
@@ -11127,8 +11134,8 @@
   ],
   "totals": {
     "item_types": 117,
-    "total_units": 20729.272767761744,
-    "total_value_usd": 37654.99,
+    "total_units": 20831.272767761744,
+    "total_value_usd": 37693.87,
     "ledgers_processed": 16,
     "managers_count": 47,
     "qr_codes_assigned": 1268
