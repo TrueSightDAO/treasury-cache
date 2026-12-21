@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T01:48:36.115Z",
+  "generated_at": "2026-12-21T02:34:45.460Z",
   "source": "treasury-cache-publisher",
-  "trigger": "cron",
+  "trigger": "manual",
   "schema_version": 5,
   "items": [
     {
@@ -12,13 +12,13 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7716.082064083124,
-      "total_value_usd": 7716.08,
+      "total_quantity": 7756.082064083124,
+      "total_value_usd": 7756.08,
       "ledgers": {
-        "Main Ledger": 2676.1607278019674,
+        "Main Ledger": 2696.1607278019674,
         "AGL6": 1369.5853362811577,
         "AGL8": 421.05,
-        "AGL13": 372.06,
+        "AGL13": 392.06,
         "AGL10": 347.83,
         "AGL14": 764.5,
         "SEF1": 16,
@@ -997,6 +997,20 @@
       }
     },
     {
+      "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
+      "unit_weight_g": 50,
+      "unit_cost_usd": 1.987,
+      "inventory_type": null,
+      "unit_format": null,
+      "gtin": null,
+      "hs_code": null,
+      "total_quantity": 4,
+      "total_value_usd": 7.95,
+      "ledgers": {
+        "AGL13": 4
+      }
+    },
+    {
       "currency": "Cacao Mass Bar (40grams) CP340993869BR - AGL8",
       "unit_weight_g": 40,
       "unit_cost_usd": 1.896747446,
@@ -1599,20 +1613,6 @@
       }
     },
     {
-      "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
-      "unit_weight_g": 50,
-      "unit_cost_usd": 1.987,
-      "inventory_type": null,
-      "unit_format": null,
-      "gtin": null,
-      "hs_code": null,
-      "total_quantity": 1,
-      "total_value_usd": 1.99,
-      "ledgers": {
-        "AGL13": 1
-      }
-    },
-    {
       "currency": "Cacao Almonds KG - Organic",
       "unit_weight_g": 1000,
       "unit_cost_usd": 100.886,
@@ -1643,7 +1643,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1517.2062,
+      "unit_cost_usd": 1511.8795,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -1891,11 +1891,19 @@
           "total_value_usd": 296.83
         },
         {
+          "currency": "[AGL13] Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
+          "amount": 3,
+          "ledger": "AGL13",
+          "unit_weight_g": 50,
+          "unit_cost_usd": 1.987,
+          "total_value_usd": 5.96
+        },
+        {
           "currency": "[AGL13] USD",
-          "amount": 362.06,
+          "amount": 382.06,
           "ledger": "AGL13",
           "unit_cost_usd": 1,
-          "total_value_usd": 362.06
+          "total_value_usd": 382.06
         },
         {
           "currency": "[AGL14] USD",
@@ -2076,8 +2084,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1517.2062,
-          "total_value_usd": 7.209161162996351e-11
+          "unit_cost_usd": 1511.8795,
+          "total_value_usd": 7.183850800590152e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -2109,10 +2117,10 @@
         },
         {
           "currency": "USD",
-          "amount": 2372.840727801967,
+          "amount": 2392.840727801967,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 2372.840727801967
+          "total_value_usd": 2392.840727801967
         },
         {
           "currency": "USD - provisions for voting rights cash out",
@@ -3998,7 +4006,7 @@
           "ledger_shortcut": "https://agroverse.shop/agl4"
         },
         {
-          "qr_code": "2024_20261027_16",
+          "qr_code": "2024_20261027_22",
           "status": "ASSIGNED_TO_TREE",
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
           "ledger_shortcut": "https://agroverse.shop/agl4"
@@ -11119,8 +11127,8 @@
   ],
   "totals": {
     "item_types": 117,
-    "total_units": 20686.272767761744,
-    "total_value_usd": 37609.03,
+    "total_units": 20729.272767761744,
+    "total_value_usd": 37654.99,
     "ledgers_processed": 16,
     "managers_count": 47,
     "qr_codes_assigned": 1268
