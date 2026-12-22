@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:48:38.889Z",
+  "generated_at": "2026-12-22T17:48:35.034Z",
   "source": "treasury-cache-publisher",
   "trigger": "cron",
   "schema_version": 5,
@@ -12,10 +12,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7776.719594491209,
-      "total_value_usd": 7776.72,
+      "total_quantity": 7781.719594491209,
+      "total_value_usd": 7781.72,
       "ledgers": {
-        "Main Ledger": 2717.798258210052,
+        "Main Ledger": 2722.798258210052,
         "AGL6": 1369.5853362811577,
         "AGL8": 421.05,
         "AGL13": 392.06,
@@ -1601,7 +1601,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1471.3877,
+      "unit_cost_usd": 1462.5426,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2027,8 +2027,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1471.3877,
-          "total_value_usd": 6.991449852070554e-11
+          "unit_cost_usd": 1462.5426,
+          "total_value_usd": 6.949421450523803e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -3821,6 +3821,12 @@
           "status": "ASSIGNED_TO_TREE",
           "currency": "SunMint Tree Planting Pledge - QR Code",
           "ledger_shortcut": "https://truesight.me/sunmint/main"
+        },
+        {
+          "qr_code": "2025_20261025_3",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
         },
         {
           "qr_code": "2025_20261025_13",
@@ -9839,10 +9845,10 @@
       "items": [
         {
           "currency": "USD",
-          "amount": 100,
+          "amount": 105,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 100
+          "total_value_usd": 105
         }
       ],
       "qr_codes": [
@@ -11002,10 +11008,10 @@
   ],
   "totals": {
     "item_types": 114,
-    "total_units": 20740.272767761744,
-    "total_value_usd": 37565.33,
+    "total_units": 20745.272767761744,
+    "total_value_usd": 37570.33,
     "ledgers_processed": 16,
     "managers_count": 46,
-    "qr_codes_assigned": 1262
+    "qr_codes_assigned": 1263
   }
 }
