@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:48:52.455Z",
+  "generated_at": "2026-12-22T20:48:38.523Z",
   "source": "treasury-cache-publisher",
   "trigger": "cron",
   "schema_version": 5,
@@ -12,12 +12,12 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7781.719594491209,
-      "total_value_usd": 7781.72,
+      "total_quantity": 7816.719594491209,
+      "total_value_usd": 7816.72,
       "ledgers": {
-        "Main Ledger": 2722.798258210052,
+        "Main Ledger": 2727.798258210052,
         "AGL6": 1369.5853362811577,
-        "AGL8": 421.05,
+        "AGL8": 451.05,
         "AGL13": 392.06,
         "AGL10": 347.83,
         "AGL14": 764.5,
@@ -120,10 +120,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 476,
-      "total_value_usd": -714,
+      "total_quantity": 475,
+      "total_value_usd": -712.5,
       "ledgers": {
-        "Main Ledger": 476
+        "Main Ledger": 475
       }
     },
     {
@@ -262,10 +262,10 @@
       "unit_format": "Retail Ready",
       "gtin": null,
       "hs_code": "1803.1",
-      "total_quantity": 157,
-      "total_value_usd": 2175.8,
+      "total_quantity": 156,
+      "total_value_usd": 2161.94,
       "ledgers": {
-        "AGL8": 157
+        "AGL8": 156
       }
     },
     {
@@ -1601,7 +1601,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1476.9764,
+      "unit_cost_usd": 1515.9278000000002,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -1803,6 +1803,20 @@
       ]
     },
     {
+      "manager_name": "Elizabeth Wong",
+      "manager_key": "Elizabeth%20Wong",
+      "items": [
+        {
+          "currency": "[AGL8] USD",
+          "amount": 30,
+          "ledger": "AGL8",
+          "unit_cost_usd": 1,
+          "total_value_usd": 30
+        }
+      ],
+      "qr_codes": []
+    },
+    {
       "manager_name": "Elora - Eugene Oregon",
       "manager_key": "Elora%20-%20Eugene%20Oregon",
       "items": [
@@ -1912,14 +1926,14 @@
         },
         {
           "currency": "[AGL8] Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Paulo 2024 | Santos 018-2025 016-2025 || Ilheus - AGL8 + 047-3175-3223 - San Francisco",
-          "amount": 27,
+          "amount": 26,
           "ledger": "AGL8",
           "unit_weight_g": 200,
           "inventory_type": "Cacao Mass",
           "unit_format": "Retail Ready",
           "hs_code": "1803.1",
           "unit_cost_usd": 13.85857,
-          "total_value_usd": 374.18
+          "total_value_usd": 360.32
         },
         {
           "currency": "[AGL8] USD",
@@ -2027,8 +2041,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1476.9764,
-          "total_value_usd": 7.01800513439911e-11
+          "unit_cost_usd": 1515.9278000000002,
+          "total_value_usd": 7.203086714031686e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -2738,7 +2752,7 @@
         },
         {
           "qr_code": "2024PAULO_20251024",
-          "status": "MINTED",
+          "status": "ASSIGNED_TO_TREE",
           "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Paulo 2024 | Santos 018-2025 016-2025 || Ilheus - AGL8 + 047-3175-3223 - San Francisco",
           "ledger_shortcut": "https://agroverse.shop/agl8"
         },
@@ -3914,6 +3928,12 @@
         },
         {
           "qr_code": "2024_20261027_12",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "2024_20261027_20",
           "status": "ASSIGNED_TO_TREE",
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
           "ledger_shortcut": "https://agroverse.shop/agl4"
@@ -9845,10 +9865,10 @@
       "items": [
         {
           "currency": "USD",
-          "amount": 105,
+          "amount": 110,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 105
+          "total_value_usd": 110
         }
       ],
       "qr_codes": [
@@ -10521,10 +10541,10 @@
         },
         {
           "currency": "Cacao Tree To Be Planted",
-          "amount": 476,
+          "amount": 475,
           "ledger": "Main Ledger",
           "unit_cost_usd": -1.5,
-          "total_value_usd": -714
+          "total_value_usd": -712.5
         }
       ],
       "qr_codes": []
@@ -11008,10 +11028,10 @@
   ],
   "totals": {
     "item_types": 114,
-    "total_units": 20745.272767761744,
-    "total_value_usd": 37570.33,
+    "total_units": 20778.272767761744,
+    "total_value_usd": 37592.97,
     "ledgers_processed": 16,
-    "managers_count": 46,
-    "qr_codes_assigned": 1263
+    "managers_count": 47,
+    "qr_codes_assigned": 1264
   }
 }
