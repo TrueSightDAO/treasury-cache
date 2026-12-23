@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:48:41.386Z",
+  "generated_at": "2026-12-23T20:48:46.002Z",
   "source": "treasury-cache-publisher",
   "trigger": "cron",
   "schema_version": 5,
@@ -12,8 +12,8 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7816.536069825359,
-      "total_value_usd": 7816.54,
+      "total_quantity": 7473.066069825359,
+      "total_value_usd": 7473.07,
       "ledgers": {
         "Main Ledger": 2727.614733544202,
         "AGL6": 1369.5853362811577,
@@ -22,7 +22,7 @@
         "AGL10": 347.83,
         "AGL14": 764.5,
         "SEF1": 16,
-        "AGL15": 1579.7059999999994,
+        "AGL15": 1236.2359999999994,
         "BEC": 93.12,
         "AGL16": 75.06999999999994
       }
@@ -227,6 +227,20 @@
       }
     },
     {
+      "currency": "Tanlade gold/silver foil chocolate bar wrapper 7.5x6in, paper-backed (per piece, Amazon 111-4660015-0961847)",
+      "unit_weight_g": null,
+      "unit_cost_usd": 0.08125,
+      "inventory_type": null,
+      "unit_format": null,
+      "gtin": null,
+      "hs_code": null,
+      "total_quantity": 200,
+      "total_value_usd": 16.25,
+      "ledgers": {
+        "Main Ledger": 200
+      }
+    },
+    {
       "currency": "Ceremonial Cacao Kraft Pouch - 20250219006",
       "unit_weight_g": null,
       "unit_cost_usd": 0.6754468485418627,
@@ -306,6 +320,20 @@
       "hs_code": null,
       "total_quantity": 120,
       "total_value_usd": 7.59,
+      "ledgers": {
+        "Main Ledger": 120
+      }
+    },
+    {
+      "currency": "Joyberg kraft cash envelope 6.5x3.2in (per piece, Amazon 111-9350733-2633065)",
+      "unit_weight_g": null,
+      "unit_cost_usd": 0.06313,
+      "inventory_type": null,
+      "unit_format": null,
+      "gtin": null,
+      "hs_code": null,
+      "total_quantity": 120,
+      "total_value_usd": 7.58,
       "ledgers": {
         "Main Ledger": 120
       }
@@ -1515,6 +1543,20 @@
       }
     },
     {
+      "currency": "Liene PixCut S1 Inspire Kit - colour sticker printer and cutting machine (Amazon 111-9350733-2633065)",
+      "unit_weight_g": null,
+      "unit_cost_usd": 319.6445,
+      "inventory_type": null,
+      "unit_format": null,
+      "gtin": null,
+      "hs_code": null,
+      "total_quantity": 1,
+      "total_value_usd": 319.64,
+      "ledgers": {
+        "Main Ledger": 1
+      }
+    },
+    {
       "currency": "Mercado Libre 80Kg Hand Truck",
       "unit_weight_g": null,
       "unit_cost_usd": 38.35,
@@ -1601,7 +1643,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1513.4823000000001,
+      "unit_cost_usd": 1522.4711,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -1878,10 +1920,10 @@
         },
         {
           "currency": "[AGL15] USD",
-          "amount": 1579.7059999999994,
+          "amount": 1236.2359999999994,
           "ledger": "AGL15",
           "unit_cost_usd": 1,
-          "total_value_usd": 1579.71
+          "total_value_usd": 1236.24
         },
         {
           "currency": "[AGL16] USD",
@@ -2041,8 +2083,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1513.4823000000001,
-          "total_value_usd": 7.191466669489218e-11
+          "unit_cost_usd": 1522.4711,
+          "total_value_usd": 7.234177876352162e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -2052,11 +2094,25 @@
           "total_value_usd": 28.11
         },
         {
+          "currency": "Joyberg kraft cash envelope 6.5x3.2in (per piece, Amazon 111-9350733-2633065)",
+          "amount": 120,
+          "ledger": "Main Ledger",
+          "unit_cost_usd": 0.06313,
+          "total_value_usd": 7.5756000000000006
+        },
+        {
           "currency": "Keys to Ilheus warehouse (outer door and inner door)",
           "amount": 2,
           "ledger": "Main Ledger",
           "unit_cost_usd": 3.15,
           "total_value_usd": 6.3
+        },
+        {
+          "currency": "Liene PixCut S1 Inspire Kit - colour sticker printer and cutting machine (Amazon 111-9350733-2633065)",
+          "amount": 1,
+          "ledger": "Main Ledger",
+          "unit_cost_usd": 319.6445,
+          "total_value_usd": 319.6445
         },
         {
           "currency": "RMB (CNY, ¥)",
@@ -2071,6 +2127,13 @@
           "ledger": "Main Ledger",
           "unit_cost_usd": 44.99,
           "total_value_usd": 44.99
+        },
+        {
+          "currency": "Tanlade gold/silver foil chocolate bar wrapper 7.5x6in, paper-backed (per piece, Amazon 111-4660015-0961847)",
+          "amount": 200,
+          "ledger": "Main Ledger",
+          "unit_cost_usd": 0.08125,
+          "total_value_usd": 16.25
         },
         {
           "currency": "USD",
@@ -11027,8 +11090,8 @@
     }
   ],
   "totals": {
-    "item_types": 114,
-    "total_units": 20778.272767761748,
+    "item_types": 117,
+    "total_units": 20755.802767761747,
     "total_value_usd": 37592.98,
     "ledgers_processed": 16,
     "managers_count": 47,
