@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:48:36.167Z",
+  "generated_at": "2026-12-25T18:48:36.119Z",
   "source": "treasury-cache-publisher",
   "trigger": "cron",
   "schema_version": 5,
@@ -120,10 +120,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 473,
-      "total_value_usd": -709.5,
+      "total_quantity": 466,
+      "total_value_usd": -699,
       "ledgers": {
-        "Main Ledger": 473
+        "Main Ledger": 466
       }
     },
     {
@@ -1643,7 +1643,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1567.4819,
+      "unit_cost_usd": 1575.8518000000001,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2083,8 +2083,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1567.4819,
-          "total_value_usd": 7.448051317731057e-11
+          "unit_cost_usd": 1575.8518000000001,
+          "total_value_usd": 7.487821757647639e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -4008,13 +4008,43 @@
           "ledger_shortcut": "https://agroverse.shop/agl4"
         },
         {
+          "qr_code": "2024_20261027_19",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
           "qr_code": "2024_20261027_20",
           "status": "ASSIGNED_TO_TREE",
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
           "ledger_shortcut": "https://agroverse.shop/agl4"
         },
         {
+          "qr_code": "2024_20261027_21",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
           "qr_code": "2024_20261027_22",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "2024_20261027_23",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "2024_20261027_24",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "2024_20261027_26",
           "status": "ASSIGNED_TO_TREE",
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
           "ledger_shortcut": "https://agroverse.shop/agl4"
@@ -4033,6 +4063,18 @@
         },
         {
           "qr_code": "2024_20261027_39",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "2024_20261027_40",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "2024_20261216_1",
           "status": "ASSIGNED_TO_TREE",
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
           "ledger_shortcut": "https://agroverse.shop/agl4"
@@ -10616,10 +10658,10 @@
         },
         {
           "currency": "Cacao Tree To Be Planted",
-          "amount": 473,
+          "amount": 466,
           "ledger": "Main Ledger",
           "unit_cost_usd": -1.5,
-          "total_value_usd": -709.5
+          "total_value_usd": -699
         }
       ],
       "qr_codes": []
@@ -11103,10 +11145,10 @@
   ],
   "totals": {
     "item_types": 117,
-    "total_units": 20663.542767761744,
-    "total_value_usd": 37505.71,
+    "total_units": 20656.542767761744,
+    "total_value_usd": 37516.21,
     "ledgers_processed": 16,
     "managers_count": 47,
-    "qr_codes_assigned": 1266
+    "qr_codes_assigned": 1273
   }
 }
