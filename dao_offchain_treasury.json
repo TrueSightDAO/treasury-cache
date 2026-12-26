@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T03:18:47.639Z",
+  "generated_at": "2026-12-26T03:19:33.718Z",
   "source": "treasury-cache-publisher",
-  "trigger": "sales_update_main",
+  "trigger": "process_sales",
   "schema_version": 5,
   "items": [
     {
@@ -12,10 +12,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7382.430740361239,
-      "total_value_usd": 7382.43,
+      "total_quantity": 7440.370740361238,
+      "total_value_usd": 7440.37,
       "ledgers": {
-        "Main Ledger": 2636.9794040800816,
+        "Main Ledger": 2694.9194040800817,
         "AGL6": 1369.5853362811577,
         "AGL8": 451.05,
         "AGL13": 392.06,
@@ -120,10 +120,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 466,
-      "total_value_usd": -699,
+      "total_quantity": 467,
+      "total_value_usd": -700.5,
       "ledgers": {
-        "Main Ledger": 466
+        "Main Ledger": 467
       }
     },
     {
@@ -556,10 +556,10 @@
       "unit_format": "Bulk",
       "gtin": null,
       "hs_code": "1803.1",
-      "total_quantity": 37,
-      "total_value_usd": 903.78,
+      "total_quantity": 36,
+      "total_value_usd": 879.35,
       "ledgers": {
-        "Main Ledger": 37
+        "Main Ledger": 36
       }
     },
     {
@@ -2137,10 +2137,10 @@
         },
         {
           "currency": "USD",
-          "amount": 2221.6594040800815,
+          "amount": 2279.5994040800815,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 2221.6594040800815
+          "total_value_usd": 2279.5994040800815
         },
         {
           "currency": "USD - provisions for voting rights cash out",
@@ -4688,14 +4688,14 @@
         },
         {
           "currency": "Cacao Mass Bar (500grams) - Ilheus, Brazil 2024 + 047-3175-3223 - San Francisco",
-          "amount": 37,
+          "amount": 36,
           "ledger": "Main Ledger",
           "unit_weight_g": 500,
           "inventory_type": "Cacao Mass",
           "unit_format": "Bulk",
           "hs_code": "1803.1",
           "unit_cost_usd": 24.426425,
-          "total_value_usd": 903.7777249999999
+          "total_value_usd": 879.3512999999999
         },
         {
           "currency": "Cacao Mass Bar (loose grams) - AGL2",
@@ -5158,12 +5158,6 @@
           "qr_code": "2024_20260710_23",
           "status": "EXPENSED",
           "currency": "81% Dark Chocolate Bar 50g | Cacao Almonds KG - Organic (Fazenda São Jorge) | Gary Teh 20260710 | San Francisco",
-          "ledger_shortcut": "https://agroverse.shop/agl4"
-        },
-        {
-          "qr_code": "2024_20261226_2",
-          "status": "MINTED",
-          "currency": "Cacao Mass Bar (500grams) - Ilheus, Brazil 2024 + 047-3175-3223 - San Francisco",
           "ledger_shortcut": "https://agroverse.shop/agl4"
         }
       ]
@@ -10664,10 +10658,10 @@
         },
         {
           "currency": "Cacao Tree To Be Planted",
-          "amount": 466,
+          "amount": 467,
           "ledger": "Main Ledger",
           "unit_cost_usd": -1.5,
-          "total_value_usd": -699
+          "total_value_usd": -700.5
         }
       ],
       "qr_codes": []
@@ -11151,10 +11145,10 @@
   ],
   "totals": {
     "item_types": 117,
-    "total_units": 20656.542767761744,
-    "total_value_usd": 37516.21,
+    "total_units": 20714.482767761743,
+    "total_value_usd": 37548.22,
     "ledgers_processed": 16,
     "managers_count": 47,
-    "qr_codes_assigned": 1274
+    "qr_codes_assigned": 1273
   }
 }
