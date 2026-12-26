@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T03:19:58.800Z",
+  "generated_at": "2026-12-26T03:48:36.716Z",
   "source": "treasury-cache-publisher",
-  "trigger": "sales_update_main",
+  "trigger": "cron",
   "schema_version": 5,
   "items": [
     {
@@ -12,10 +12,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7440.370740361238,
-      "total_value_usd": 7440.37,
+      "total_quantity": 7498.092863347297,
+      "total_value_usd": 7498.09,
       "ledgers": {
-        "Main Ledger": 2694.9194040800817,
+        "Main Ledger": 2752.6415270661396,
         "AGL6": 1369.5853362811577,
         "AGL8": 451.05,
         "AGL13": 392.06,
@@ -120,10 +120,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 467,
-      "total_value_usd": -700.5,
+      "total_quantity": 468,
+      "total_value_usd": -702,
       "ledgers": {
-        "Main Ledger": 467
+        "Main Ledger": 468
       }
     },
     {
@@ -514,10 +514,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 63.64280551751409,
-      "total_value_usd": 63.64,
+      "total_quantity": 63.850682531455796,
+      "total_value_usd": 63.85,
       "ledgers": {
-        "Main Ledger": 63.64280551751409
+        "Main Ledger": 63.850682531455796
       }
     },
     {
@@ -556,10 +556,10 @@
       "unit_format": "Bulk",
       "gtin": null,
       "hs_code": "1803.1",
-      "total_quantity": 36,
-      "total_value_usd": 879.35,
+      "total_quantity": 35,
+      "total_value_usd": 854.92,
       "ledgers": {
-        "Main Ledger": 36
+        "Main Ledger": 35
       }
     },
     {
@@ -1643,7 +1643,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1568.0089,
+      "unit_cost_usd": 1573.4402,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2083,8 +2083,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1568.0089,
-          "total_value_usd": 7.450555412384044e-11
+          "unit_cost_usd": 1573.4402,
+          "total_value_usd": 7.476362792438636e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -2137,17 +2137,17 @@
         },
         {
           "currency": "USD",
-          "amount": 2279.5994040800815,
+          "amount": 2337.3215270661394,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 2279.5994040800815
+          "total_value_usd": 2337.3215270661394
         },
         {
           "currency": "USD - provisions for voting rights cash out",
-          "amount": 63.64280551751409,
+          "amount": 63.850682531455796,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 63.64280551751409
+          "total_value_usd": 63.850682531455796
         },
         {
           "currency": "USDT",
@@ -4688,14 +4688,14 @@
         },
         {
           "currency": "Cacao Mass Bar (500grams) - Ilheus, Brazil 2024 + 047-3175-3223 - San Francisco",
-          "amount": 36,
+          "amount": 35,
           "ledger": "Main Ledger",
           "unit_weight_g": 500,
           "inventory_type": "Cacao Mass",
           "unit_format": "Bulk",
           "hs_code": "1803.1",
           "unit_cost_usd": 24.426425,
-          "total_value_usd": 879.3512999999999
+          "total_value_usd": 854.9248749999999
         },
         {
           "currency": "Cacao Mass Bar (loose grams) - AGL2",
@@ -10658,10 +10658,10 @@
         },
         {
           "currency": "Cacao Tree To Be Planted",
-          "amount": 467,
+          "amount": 468,
           "ledger": "Main Ledger",
           "unit_cost_usd": -1.5,
-          "total_value_usd": -700.5
+          "total_value_usd": -702
         }
       ],
       "qr_codes": []
@@ -11145,8 +11145,8 @@
   ],
   "totals": {
     "item_types": 117,
-    "total_units": 20714.482767761743,
-    "total_value_usd": 37548.22,
+    "total_units": 20772.412767761743,
+    "total_value_usd": 37580.22,
     "ledgers_processed": 16,
     "managers_count": 47,
     "qr_codes_assigned": 1273
