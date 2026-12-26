@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T02:48:38.440Z",
+  "generated_at": "2026-12-26T03:18:26.075Z",
   "source": "treasury-cache-publisher",
-  "trigger": "cron",
+  "trigger": "process_sales",
   "schema_version": 5,
   "items": [
     {
@@ -1643,7 +1643,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1585.9686000000002,
+      "unit_cost_usd": 1568.5157000000002,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2083,8 +2083,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1585.9686000000002,
-          "total_value_usd": 7.535892772420582e-11
+          "unit_cost_usd": 1568.5157000000002,
+          "total_value_usd": 7.45296352466134e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -5158,6 +5158,12 @@
           "qr_code": "2024_20260710_23",
           "status": "EXPENSED",
           "currency": "81% Dark Chocolate Bar 50g | Cacao Almonds KG - Organic (Fazenda São Jorge) | Gary Teh 20260710 | San Francisco",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "2024_20261226_2",
+          "status": "MINTED",
+          "currency": "Cacao Mass Bar (500grams) - Ilheus, Brazil 2024 + 047-3175-3223 - San Francisco",
           "ledger_shortcut": "https://agroverse.shop/agl4"
         }
       ]
@@ -11149,6 +11155,6 @@
     "total_value_usd": 37516.21,
     "ledgers_processed": 16,
     "managers_count": 47,
-    "qr_codes_assigned": 1273
+    "qr_codes_assigned": 1274
   }
 }
