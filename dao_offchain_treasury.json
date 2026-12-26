@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:48:53.578Z",
+  "generated_at": "2026-12-26T23:48:47.685Z",
   "source": "treasury-cache-publisher",
   "trigger": "cron",
   "schema_version": 5,
@@ -12,12 +12,12 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7508.092863347297,
-      "total_value_usd": 7508.09,
+      "total_quantity": 7543.982863347296,
+      "total_value_usd": 7543.98,
       "ledgers": {
-        "Main Ledger": 2762.6415270661396,
+        "Main Ledger": 2767.6415270661396,
         "AGL6": 1369.5853362811577,
-        "AGL8": 451.05,
+        "AGL8": 481.94,
         "AGL13": 392.06,
         "AGL10": 347.83,
         "AGL14": 764.5,
@@ -1643,7 +1643,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1571.9052000000001,
+      "unit_cost_usd": 1577.9359000000002,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -1979,10 +1979,10 @@
         },
         {
           "currency": "[AGL8] USD",
-          "amount": 421.05,
+          "amount": 451.94,
           "ledger": "AGL8",
           "unit_cost_usd": 1,
-          "total_value_usd": 421.05
+          "total_value_usd": 451.94
         },
         {
           "currency": "[BEC] USD",
@@ -2083,8 +2083,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1571.9052000000001,
-          "total_value_usd": 7.4690690822065e-11
+          "unit_cost_usd": 1577.9359000000002,
+          "total_value_usd": 7.497724572953693e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -6050,7 +6050,7 @@
         },
         {
           "qr_code": "2024PAULO_20251067",
-          "status": "MINTED",
+          "status": "ASSIGNED_TO_TREE",
           "currency": "Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Paulo 2024 | Santos 018-2025 016-2025 || Ilheus - AGL8",
           "ledger_shortcut": "https://agroverse.shop/agl8"
         },
@@ -9994,10 +9994,10 @@
       "items": [
         {
           "currency": "USD",
-          "amount": 120,
+          "amount": 125,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 120
+          "total_value_usd": 125
         }
       ],
       "qr_codes": [
@@ -11157,8 +11157,8 @@
   ],
   "totals": {
     "item_types": 117,
-    "total_units": 20782.412767761743,
-    "total_value_usd": 37590.22,
+    "total_units": 20818.302767761743,
+    "total_value_usd": 37626.11,
     "ledgers_processed": 16,
     "managers_count": 47,
     "qr_codes_assigned": 1275
