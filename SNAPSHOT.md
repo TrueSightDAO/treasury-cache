@@ -5,28 +5,28 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-26T03:18:47.639Z` |
-| Trigger | `sales_update_main` |
+| Generated at | `2026-12-26T03:19:33.718Z` |
+| Trigger | `process_sales` |
 | Schema version | `5` |
 | Item types | 117 |
-| Total units | 20656.542767761744 |
-| Total value USD | $37516.21 |
+| Total units | 20714.482767761743 |
+| Total value USD | $37548.22 |
 | Ledgers processed | 16 |
 | Managers | 47 |
-| QR codes assigned | 1274 |
+| QR codes assigned | 1273 |
 
 ## Items (117, sorted by total quantity)
 
 | Currency | Inventory type | Unit format | Units | Unit cost USD | Total value USD | Ledgers |
 |---|---|---|---:|---:|---:|---|
-| USD | — | — | 7382.430740361239 | $1.00 | $7382.43 | AGL10: 347.83, AGL13: 392.06, AGL14: 764.5, AGL15: 1236.2359999999994, AGL16: 75.06999999999994, AGL6: 1369.5853362811577, AGL8: 451.05, BEC: 93.12, Main Ledger: 2636.9794040800816, SEF1: 16 |
+| USD | — | — | 7440.370740361238 | $1.00 | $7440.37 | AGL10: 347.83, AGL13: 392.06, AGL14: 764.5, AGL15: 1236.2359999999994, AGL16: 75.06999999999994, AGL6: 1369.5853362811577, AGL8: 451.05, BEC: 93.12, Main Ledger: 2694.9194040800817, SEF1: 16 |
 | Cacao Nibs Kraft Pouch - V2 | Packaging Material | Bulk | 2364 | $0.70 | $1662.65 | Main Ledger: 2364 |
 | AGL13 equity holdings | — | — | 2221.5297592375 | $1.00 | $2221.53 | AGL15: 2214.61, Main Ledger: 6.919759237499999 |
 | RMB (CNY, ¥) | — | — | 1000 | $0.15 | $150.00 | Main Ledger: 1000 |
 | Cacao Nibs Kraft Pouch | — | — | 866 | $0.34 | $294.44 | Main Ledger: 866 |
 | Cacao Nibs Kraft Pouch - 20250219006 | Packaging Material | Bulk | 530 | $0.68 | $357.99 | Main Ledger: 530 |
 | Cacao Tree Planted - Unassigned | — | — | 509 | — | — | Main Ledger: 509 |
-| Cacao Tree To Be Planted | — | — | 466 | $-1.50 | $-699.00 | Main Ledger: 466 |
+| Cacao Tree To Be Planted | — | — | 467 | $-1.50 | $-700.50 | Main Ledger: 467 |
 | Brazilian Reis | — | — | 456.8999999999983 | $0.23 | $106.14 | AGL8: 236.89999999999827, Main Ledger: 220 |
 | Caramelized Cacao Kraft Pouch - Alibaba:269035810001023771 | Packaging Material | Bulk | 427 | $0.74 | $313.97 | AGL10: 1, Main Ledger: 426 |
 | Ceremonial Cacao Kraft Pouch - Alibaba:269035810001023771 | Packaging Material | Bulk | 365 | $0.74 | $268.38 | Main Ledger: 365 |
@@ -57,7 +57,7 @@
 | USD - provisions for voting rights cash out | — | — | 63.64280551751409 | $1.00 | $63.64 | Main Ledger: 63.64280551751409 |
 | Cacao Mass Bar (loose grams) - AGL2 | Cacao Mass | Bulk | 50 | $0.03 | $1.55 | Main Ledger: 50 |
 | Chocolate Mold from Rusty | — | — | 50 | $10.00 | $500.00 | Main Ledger: 50 |
-| Cacao Mass Bar (500grams) - Ilheus, Brazil 2024 + 047-3175-3223 - San Francisco | Cacao Mass | Bulk | 37 | $24.43 | $903.78 | Main Ledger: 37 |
+| Cacao Mass Bar (500grams) - Ilheus, Brazil 2024 + 047-3175-3223 - San Francisco | Cacao Mass | Bulk | 36 | $24.43 | $879.35 | Main Ledger: 36 |
 | RLAVBL 7x5x4 corrugated ship box (50ct, Amazon 111-6184462-4075467) | — | — | 35 | $0.55 | $19.39 | Main Ledger: 35 |
 | 1 Gallon Zip Loc Bags | — | — | 34 | $0.14 | $4.78 | Main Ledger: 34 |
 | Sticker Mule 4x2in custom rectangle label (per piece, order R384751187) | — | — | 34 | $0.55 | $18.84 | Main Ledger: 34 |
@@ -149,7 +149,7 @@
 | AGL6 | 3 | 1385.5853362811577 |
 | AGL8 | 7 | 1122.9653227979982 |
 | BEC | 1 | 93.12 |
-| Main Ledger | 99 | 12298.832108682598 |
+| Main Ledger | 99 | 12356.772108682597 |
 | PP1 | 1 | 10 |
 | SEF1 | 2 | 313 |
 
@@ -167,7 +167,7 @@
 | Elinor Janelle | 1 | 1 | 4 |
 | Elizabeth Wong | 1 | 30 | — |
 | Elora - Eugene Oregon | 2 | 9 | — |
-| Gary Teh | 36 | 9102.40903677875 | 320 |
+| Gary Teh | 36 | 9160.34903677875 | 320 |
 | Gergana - The Way Home Shop | 1 | 5 | 5 |
 | Go Ask Alice - Niccolina Ammerman | 2 | 14 | 14 |
 | HackerDojo | 1 | 5 | 5 |
@@ -176,7 +176,7 @@
 | Jae Nice | 1 | 7 | 8 |
 | Jenifer Runnion | 1 | 10 | 10 |
 | Kelly Springer | 2 | 10 | 9 |
-| Kirsten Ritschel | 30 | 1571.5546081849998 | 52 |
+| Kirsten Ritschel | 30 | 1570.5546081849998 | 51 |
 | Linda Ford | 1 | 6 | 6 |
 | Lumin Earth Apothecary - Summer and Sierra | 2 | 72.91 | 2 |
 | Matheus Reis | 22 | 1271.585122798 | 236 |
@@ -197,7 +197,7 @@
 | Shannon Barlow - Ponderosa | 2 | 6 | — |
 | Shuar Design Boutique | 3 | 37 | 29 |
 | Sophia Truesight | 1 | 110 | 109 |
-| SunMint Tree Planting Contract - agl4 | 2 | 469 | — |
+| SunMint Tree Planting Contract - agl4 | 2 | 470 | — |
 | Tess Walkowski | 2 | 13 | 9 |
 | The Enchanted Forest Boutique - Chris and Monique | 3 | 116 | 10 |
 | The Whole Body Repair Clinic - Andrea / Leesa | 2 | 6 | 5 |
