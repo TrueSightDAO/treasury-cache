@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T12:01:08Z",
+  "generated_at": "2026-12-27T12:14:43Z",
   "source": "update_buy_back_reserve_cache.py",
   "reserve": {
-    "total_usd": 63.85,
+    "total_usd": 64.06,
     "label": "Accumulated Buy-Back Reserve",
     "description": "Total USD provisions set aside for buy-back and voting rights cash-out. Funded by daily allocations from DAO treasury revenue."
   },
   "daily_buy_back_budget": null,
   "summary": {
-    "total_provisions_count": 459,
-    "total_provisions_amount": 64.03
+    "total_provisions_count": 460,
+    "total_provisions_amount": 64.24
   },
   "provisions": [
     {
@@ -2305,6 +2305,11 @@
     },
     {
       "date": "20261226",
+      "description": "[DAILY BUYBACK PROVISION]",
+      "amount": 0.21
+    },
+    {
+      "date": "20261227",
       "description": "[DAILY BUYBACK PROVISION]",
       "amount": 0.21
     }
