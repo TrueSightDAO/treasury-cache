@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T06:49:07.869Z",
+  "generated_at": "2026-12-29T07:48:36.967Z",
   "source": "treasury-cache-publisher",
   "trigger": "cron",
   "schema_version": 5,
@@ -49,10 +49,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 2221.5297592375,
-      "total_value_usd": 2221.53,
+      "total_quantity": 2227.2402592375,
+      "total_value_usd": 2227.24,
       "ledgers": {
-        "Main Ledger": 6.919759237499999,
+        "Main Ledger": 12.630259237499999,
         "AGL15": 2214.61
       }
     },
@@ -465,20 +465,6 @@
       }
     },
     {
-      "currency": "Joyberg kraft cash envelope 6.5x3.2in (per piece, Amazon 111-2611520-6121033)",
-      "unit_weight_g": null,
-      "unit_cost_usd": 0.0705,
-      "inventory_type": null,
-      "unit_format": null,
-      "gtin": null,
-      "hs_code": null,
-      "total_quantity": 89,
-      "total_value_usd": 6.27,
-      "ledgers": {
-        "Main Ledger": 89
-      }
-    },
-    {
       "currency": "Cacao Nibs (KG) - Ilheus, Brazil 2024 + 047-3175-3223 - San Francisco",
       "unit_weight_g": 1000,
       "unit_cost_usd": 42.0828499,
@@ -546,6 +532,34 @@
       "total_value_usd": 500,
       "ledgers": {
         "Main Ledger": 50
+      }
+    },
+    {
+      "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+      "unit_weight_g": 50,
+      "unit_cost_usd": 1.508604,
+      "inventory_type": null,
+      "unit_format": null,
+      "gtin": null,
+      "hs_code": null,
+      "total_quantity": 42,
+      "total_value_usd": 63.36,
+      "ledgers": {
+        "AGL13": 42
+      }
+    },
+    {
+      "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+      "unit_weight_g": 50,
+      "unit_cost_usd": 1.440564,
+      "inventory_type": null,
+      "unit_format": null,
+      "gtin": null,
+      "hs_code": null,
+      "total_quantity": 39,
+      "total_value_usd": 56.18,
+      "ledgers": {
+        "AGL13": 39
       }
     },
     {
@@ -826,6 +840,20 @@
       "total_value_usd": 21.64,
       "ledgers": {
         "Main Ledger": 9
+      }
+    },
+    {
+      "currency": "Joyberg kraft cash envelope 6.5x3.2in (per piece, Amazon 111-2611520-6121033)",
+      "unit_weight_g": null,
+      "unit_cost_usd": 0.0705,
+      "inventory_type": null,
+      "unit_format": null,
+      "gtin": null,
+      "hs_code": null,
+      "total_quantity": 8,
+      "total_value_usd": 0.56,
+      "ledgers": {
+        "Main Ledger": 8
       }
     },
     {
@@ -1134,34 +1162,6 @@
       "total_value_usd": 86.64,
       "ledgers": {
         "Main Ledger": 2.5
-      }
-    },
-    {
-      "currency": "Agroverse 71% Cacao Chocolate Block (Kilograms) #2 | Vivi Cacao Nibs | Kirsten 20261114 | San Francisco - AGL13",
-      "unit_weight_g": 1000,
-      "unit_cost_usd": 21.37299825423809,
-      "inventory_type": null,
-      "unit_format": "Bulk",
-      "gtin": null,
-      "hs_code": null,
-      "total_quantity": 2.5,
-      "total_value_usd": 53.43,
-      "ledgers": {
-        "AGL13": 2.5
-      }
-    },
-    {
-      "currency": "Agroverse 81% Cacao Chocolate Block (Kilograms) #1 | Vivi Cacao Nibs | Kirsten 20261114 | San Francisco - AGL13",
-      "unit_weight_g": 1000,
-      "unit_cost_usd": 24.160143536,
-      "inventory_type": null,
-      "unit_format": null,
-      "gtin": null,
-      "hs_code": null,
-      "total_quantity": 2.5,
-      "total_value_usd": 60.4,
-      "ledgers": {
-        "AGL13": 2.5
       }
     },
     {
@@ -1643,7 +1643,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1572.2269000000001,
+      "unit_cost_usd": 1557.6001,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2083,8 +2083,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1572.2269000000001,
-          "total_value_usd": 7.470597672813457e-11
+          "unit_cost_usd": 1557.6001,
+          "total_value_usd": 7.40109692960603e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -4630,21 +4630,20 @@
           "total_value_usd": 0.74
         },
         {
-          "currency": "[AGL13] Agroverse 71% Cacao Chocolate Block (Kilograms) #2 | Vivi Cacao Nibs | Kirsten 20261114 | San Francisco - AGL13",
-          "amount": 2.5,
+          "currency": "[AGL13] Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "amount": 39,
           "ledger": "AGL13",
-          "unit_weight_g": 1000,
-          "unit_format": "Bulk",
-          "unit_cost_usd": 21.37299825423809,
-          "total_value_usd": 53.43
+          "unit_weight_g": 50,
+          "unit_cost_usd": 1.440564,
+          "total_value_usd": 56.18
         },
         {
-          "currency": "[AGL13] Agroverse 81% Cacao Chocolate Block (Kilograms) #1 | Vivi Cacao Nibs | Kirsten 20261114 | San Francisco - AGL13",
-          "amount": 2.5,
+          "currency": "[AGL13] Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "amount": 42,
           "ledger": "AGL13",
-          "unit_weight_g": 1000,
-          "unit_cost_usd": 24.160143536,
-          "total_value_usd": 60.4
+          "unit_weight_g": 50,
+          "unit_cost_usd": 1.508604,
+          "total_value_usd": 63.36
         },
         {
           "currency": "[AGL13] Cacao Nibs (Kilograms) Santos 20260213 - AGL13 + 047-3175-3223 - San Francisco",
@@ -4687,10 +4686,10 @@
         },
         {
           "currency": "AGL13 equity holdings",
-          "amount": 6.919759237499999,
+          "amount": 12.630259237499999,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 6.919759237499999
+          "total_value_usd": 12.630259237499999
         },
         {
           "currency": "Agroverse 70% Cacao Chocolate Block (Kilograms) #2 | Oscar Cacao Nibs | Kirsten 20261114 | San Francisco - MAIN",
@@ -4828,10 +4827,10 @@
         },
         {
           "currency": "Joyberg kraft cash envelope 6.5x3.2in (per piece, Amazon 111-2611520-6121033)",
-          "amount": 89,
+          "amount": 8,
           "ledger": "Main Ledger",
           "unit_cost_usd": 0.0705,
-          "total_value_usd": 6.2745
+          "total_value_usd": 0.564
         },
         {
           "currency": "Joyberg kraft cash envelope 6.5x3.2in (per piece, Amazon 111-8856757-9215427)",
@@ -5183,6 +5182,492 @@
           "status": "EXPENSED",
           "currency": "81% Dark Chocolate Bar 50g | Cacao Almonds KG - Organic (Fazenda São Jorge) | Gary Teh 20260710 | San Francisco",
           "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "2025_20261229_1_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_2_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_3_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_4_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_5_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_6_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_7_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_8_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_9_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_10_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_11_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_12_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_13_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_14_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_15_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_16_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_17_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_18_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_19_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_20_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_21_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_22_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_23_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_24_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_25_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_26_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_27_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_28_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_29_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_30_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_31_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_32_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_33_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_34_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_35_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_36_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_37_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_38_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_39_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_40_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_41_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_42_C81",
+          "status": "MINTED",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_43_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_44_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_45_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_46_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_47_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_48_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_49_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_50_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_51_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_52_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_53_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_54_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_55_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_56_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_57_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_58_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_59_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_60_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_61_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_62_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_63_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_64_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_65_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_66_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_67_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_68_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_69_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_70_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_71_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_72_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_73_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_74_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_75_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_76_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_77_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_78_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_79_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_80_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261229_81_C70",
+          "status": "MINTED",
+          "currency": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
         }
       ]
     },
@@ -11169,10 +11654,10 @@
   ],
   "totals": {
     "item_types": 117,
-    "total_units": 20824.192767761742,
-    "total_value_usd": 37632.01,
+    "total_units": 20824.903267761743,
+    "total_value_usd": 37637.72,
     "ledgers_processed": 16,
     "managers_count": 47,
-    "qr_codes_assigned": 1277
+    "qr_codes_assigned": 1358
   }
 }
