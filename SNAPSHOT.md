@@ -5,15 +5,15 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-29T06:49:07.869Z` |
+| Generated at | `2026-12-29T07:48:36.967Z` |
 | Trigger | `cron` |
 | Schema version | `5` |
 | Item types | 117 |
-| Total units | 20824.192767761742 |
-| Total value USD | $37632.01 |
+| Total units | 20824.903267761743 |
+| Total value USD | $37637.72 |
 | Ledgers processed | 16 |
 | Managers | 47 |
-| QR codes assigned | 1277 |
+| QR codes assigned | 1358 |
 
 ## Items (117, sorted by total quantity)
 
@@ -21,7 +21,7 @@
 |---|---|---|---:|---:|---:|---|
 | USD | — | — | 7549.275179130375 | $1.00 | $7549.28 | AGL10: 347.83, AGL13: 392.06, AGL14: 764.5, AGL15: 1236.2359999999994, AGL16: 75.06999999999994, AGL6: 1369.5853362811577, AGL8: 477.83, BEC: 93.12, Main Ledger: 2777.0438428492175, SEF1: 16 |
 | Cacao Nibs Kraft Pouch - V2 | Packaging Material | Bulk | 2364 | $0.70 | $1662.65 | Main Ledger: 2364 |
-| AGL13 equity holdings | — | — | 2221.5297592375 | $1.00 | $2221.53 | AGL15: 2214.61, Main Ledger: 6.919759237499999 |
+| AGL13 equity holdings | — | — | 2227.2402592375 | $1.00 | $2227.24 | AGL15: 2214.61, Main Ledger: 12.630259237499999 |
 | RMB (CNY, ¥) | — | — | 1000 | $0.15 | $150.00 | Main Ledger: 1000 |
 | Cacao Nibs Kraft Pouch | — | — | 866 | $0.34 | $294.44 | Main Ledger: 866 |
 | Cacao Nibs Kraft Pouch - 20250219006 | Packaging Material | Bulk | 530 | $0.68 | $357.99 | Main Ledger: 530 |
@@ -51,12 +51,13 @@
 | Plastic Bag 40cm X 60cm - 10 kilograms capacity | — | — | 94 | $0.10 | $9.84 | Main Ledger: 94 |
 | Cacao Nibs (Kilograms) Santos 20260213 - AGL13 + 047-3175-3223 - San Francisco | Cacao Nib | Bulk | 93.5 | $27.64 | $2584.61 | AGL13: 93.5 |
 | Plastic Bag 12cm X 25cm - 500 grams capacity | — | — | 92 | $0.06 | $5.33 | Main Ledger: 92 |
-| Joyberg kraft cash envelope 6.5x3.2in (per piece, Amazon 111-2611520-6121033) | — | — | 89 | $0.07 | $6.27 | Main Ledger: 89 |
 | Cacao Nibs (KG) - Ilheus, Brazil 2024 + 047-3175-3223 - San Francisco | Cacao Nib | Bulk | 74 | $42.08 | $3114.13 | Main Ledger: 74 |
 | USDT | — | — | 66.9280758999999 | $1.00 | $66.93 | Main Ledger: 66.9280758999999 |
 | USD - provisions for voting rights cash out | — | — | 64.44836674837791 | $1.00 | $64.45 | Main Ledger: 64.44836674837791 |
 | Cacao Mass Bar (loose grams) - AGL2 | Cacao Mass | Bulk | 50 | $0.03 | $1.55 | Main Ledger: 50 |
 | Chocolate Mold from Rusty | — | — | 50 | $10.00 | $500.00 | Main Ledger: 50 |
+| Agroverse 81% Cacao Chocolate Bar 50g \| Vivi Cacao Nibs \| Kirsten 20261229 \| San Francisco - AGL13 | — | — | 42 | $1.51 | $63.36 | AGL13: 42 |
+| Agroverse 70% Cacao Chocolate Bar 50g \| Vivi Cacao Nibs \| Kirsten 20261229 \| San Francisco - AGL13 | — | — | 39 | $1.44 | $56.18 | AGL13: 39 |
 | Cacao Mass Bar (500grams) - Ilheus, Brazil 2024 + 047-3175-3223 - San Francisco | Cacao Mass | Bulk | 35 | $24.43 | $854.92 | Main Ledger: 35 |
 | RLAVBL 7x5x4 corrugated ship box (50ct, Amazon 111-6184462-4075467) | — | — | 35 | $0.55 | $19.39 | Main Ledger: 35 |
 | 1 Gallon Zip Loc Bags | — | — | 34 | $0.14 | $4.78 | Main Ledger: 34 |
@@ -77,6 +78,7 @@
 | SunMint Tree Planting Pledge - QR Code | — | — | 10 | $0.00 | $0.00 | PP1: 10 |
 | Ceremonial Cacao Kraft Pouch - Alibaba:269035810001023771 \| Cacao Mass \| 200 grams \| Oscar 2024 \| CP340993988BR San Francisco \| Kirsten 20251211 \| San Francisco - AGL4 | — | — | 9 | $8.38 | $75.38 | Main Ledger: 9 |
 | Ceremonial Cacao Kraft Pouch - Alibaba:269035810001023771 \| Cacao Mass \| 200 grams \| Santa Ana 2023 \| Kirsten 20251227 \| San Francisco - AGL2 | Cacao Mass | Retail Ready | 9 | $2.40 | $21.64 | Main Ledger: 9 |
+| Joyberg kraft cash envelope 6.5x3.2in (per piece, Amazon 111-2611520-6121033) | — | — | 8 | $0.07 | $0.56 | Main Ledger: 8 |
 | Ceremonial Cacao Kraft Pouch - 20250219006 + Cacao Mass Bar CP327946643BR - AGL6 | Cacao Mass | Retail Ready | 8 | $8.52 | $68.14 | AGL6: 8 |
 | 8 Ounce Package Kraft Pouch - AGL6 | — | — | 8 | $9.21 | $73.71 | AGL6: 8 |
 | Main Ledger equity holdings | — | — | 7.534848947499999 | $1.00 | $7.53 | Main Ledger: 7.534848947499999 |
@@ -99,8 +101,6 @@
 | Reinforced Cardboard Boxes - Size 40x30x30 | — | — | 3 | $2.04 | $6.11 | Main Ledger: 3 |
 | Agroverse 70% Cacao Chocolate Block (Kilograms) #2 \| Oscar Cacao Nibs \| Kirsten 20261114 \| San Francisco - MAIN | — | Bulk | 2.5 | $30.79 | $76.96 | Main Ledger: 2.5 |
 | Agroverse 81% Cacao Chocolate Block (Kilograms) #1 \| Oscar Cacao Nibs \| Kirsten 20261114 \| San Francisco - MAIN | — | Bulk | 2.5 | $34.66 | $86.64 | Main Ledger: 2.5 |
-| Agroverse 71% Cacao Chocolate Block (Kilograms) #2 \| Vivi Cacao Nibs \| Kirsten 20261114 \| San Francisco - AGL13 | — | Bulk | 2.5 | $21.37 | $53.43 | AGL13: 2.5 |
-| Agroverse 81% Cacao Chocolate Block (Kilograms) #1 \| Vivi Cacao Nibs \| Kirsten 20261114 \| San Francisco - AGL13 | — | — | 2.5 | $24.16 | $60.40 | AGL13: 2.5 |
 | Cacao Tea - 20250219006 \| Cacao Tea \| Kilogram \| Paulo 2024 \| Santos 018-2025 016-2025 \|\| Ilheus - AGL8 | Cacao Tea | Bulk | 2.1802 | $0.00 | $0.00 | AGL8: 2.1802 |
 | Cacao Molasses 250ml + 74 4476 6210 San Francisco | — | — | 2 | $12.14 | $24.29 | Main Ledger: 2 |
 | Chocolate Mold - 40 g bar (Medalha) | — | — | 2 | $1.27 | $2.54 | Main Ledger: 2 |
@@ -135,21 +135,21 @@
 | Winnowing and Cracking Machine from Rusty | — | — | 1 | $400.00 | $400.00 | Main Ledger: 1 |
 | Cacao Almonds KG - Organic | — | — | 0.6535149999999996 | $100.89 | $65.93 | Main Ledger: 0.6535149999999996 |
 | Caramelized Cacao Beans (KG) + CP340993299BR San Francisco AGL10 | — | — | 0.17 | $36.75 | $6.25 | AGL10: 0.17 |
-| ETH | — | — | 4.751602757091522e-14 | $1572.23 | $0.00 | Main Ledger: 4.751602757091522e-14 |
+| ETH | — | — | 4.751602757091522e-14 | $1557.60 | $0.00 | Main Ledger: 4.751602757091522e-14 |
 
 ## Per-ledger totals
 
 | Ledger | Distinct items | Total units |
 |---|---:|---:|
 | AGL10 | 4 | 354 |
-| AGL13 | 6 | 517.56 |
+| AGL13 | 6 | 593.56 |
 | AGL14 | 1 | 764.5 |
 | AGL15 | 3 | 3613.9099999999994 |
 | AGL16 | 2 | 183.06999999999994 |
 | AGL6 | 3 | 1385.5853362811577 |
 | AGL8 | 7 | 1149.7453227979981 |
 | BEC | 1 | 93.12 |
-| Main Ledger | 99 | 12439.702108682597 |
+| Main Ledger | 99 | 12364.412608682596 |
 | PP1 | 1 | 10 |
 | SEF1 | 2 | 313 |
 
@@ -176,7 +176,7 @@
 | Jae Nice | 1 | 7 | 8 |
 | Jenifer Runnion | 1 | 10 | 10 |
 | Kelly Springer | 2 | 10 | 9 |
-| Kirsten Ritschel | 30 | 1569.5546081849998 | 51 |
+| Kirsten Ritschel | 30 | 1570.265108185 | 132 |
 | Linda Ford | 1 | 6 | 6 |
 | Lumin Earth Apothecary - Summer and Sierra | 2 | 72.91 | 2 |
 | Matheus Reis | 22 | 1271.585122798 | 236 |
