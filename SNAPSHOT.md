@@ -5,30 +5,30 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-30T15:48:36.808Z` |
+| Generated at | `2026-12-30T16:48:41.522Z` |
 | Trigger | `cron` |
 | Schema version | `5` |
 | Item types | 117 |
 | Total units | 20805.103267761744 |
-| Total value USD | $37605.06 |
+| Total value USD | $37702.06 |
 | Ledgers processed | 16 |
 | Managers | 48 |
-| QR codes assigned | 1359 |
+| QR codes assigned | 1456 |
 
 ## Items (117, sorted by total quantity)
 
 | Currency | Inventory type | Unit format | Units | Unit cost USD | Total value USD | Ledgers |
 |---|---|---|---:|---:|---:|---|
-| USD | — | — | 7530.286909267378 | $1.00 | $7530.29 | AGL10: 347.83, AGL13: 392.06, AGL14: 764.5, AGL15: 1198.2759999999994, AGL16: 75.06999999999994, AGL6: 1369.5853362811577, AGL8: 507.83, BEC: 95.12, Main Ledger: 2764.0155729862217, SEF1: 16 |
+| USD | — | — | 7627.286909267378 | $1.00 | $7627.29 | AGL10: 347.83, AGL13: 392.06, AGL14: 764.5, AGL15: 1198.2759999999994, AGL16: 75.06999999999994, AGL6: 1369.5853362811577, AGL8: 507.83, BEC: 95.12, Main Ledger: 2861.0155729862217, SEF1: 16 |
 | Cacao Nibs Kraft Pouch - V2 | Packaging Material | Bulk | 2364 | $0.70 | $1662.65 | Main Ledger: 2364 |
 | AGL13 equity holdings | — | — | 2227.2402592375 | $1.00 | $2227.24 | AGL15: 2214.61, Main Ledger: 12.630259237499999 |
 | RMB (CNY, ¥) | — | — | 1000 | $0.15 | $150.00 | Main Ledger: 1000 |
 | Cacao Nibs Kraft Pouch | — | — | 866 | $0.34 | $294.44 | Main Ledger: 866 |
 | Cacao Nibs Kraft Pouch - 20250219006 | Packaging Material | Bulk | 530 | $0.68 | $357.99 | Main Ledger: 530 |
-| Cacao Tree Planted - Unassigned | — | — | 509 | — | — | Main Ledger: 509 |
 | Cacao Tree To Be Planted | — | — | 468 | $-1.50 | $-702.00 | Main Ledger: 468 |
 | Brazilian Reis | — | — | 456.8999999999983 | $0.23 | $106.14 | AGL8: 236.89999999999827, Main Ledger: 220 |
 | Caramelized Cacao Kraft Pouch - Alibaba:269035810001023771 | Packaging Material | Bulk | 427 | $0.74 | $313.97 | AGL10: 1, Main Ledger: 426 |
+| Cacao Tree Planted - Unassigned | — | — | 412 | — | — | Main Ledger: 412 |
 | Ceremonial Cacao Kraft Pouch - Alibaba:269035810001023771 | Packaging Material | Bulk | 365 | $0.74 | $268.38 | Main Ledger: 365 |
 | NovaGaia Tree Planting Pledge - QR Code | — | — | 297 | $7.00 | $2079.00 | SEF1: 297 |
 | Cacao Almonds KG from Paulo's farm - AGL8 | — | — | 263.585122798 | $18.21 | $4800.41 | AGL8: 263.585122798 |
@@ -135,7 +135,7 @@
 | Winnowing and Cracking Machine from Rusty | — | — | 1 | $400.00 | $400.00 | Main Ledger: 1 |
 | Cacao Almonds KG - Organic | — | — | 0.6535149999999996 | $100.89 | $65.93 | Main Ledger: 0.6535149999999996 |
 | Caramelized Cacao Beans (KG) + CP340993299BR San Francisco AGL10 | — | — | 0.17 | $36.75 | $6.25 | AGL10: 0.17 |
-| ETH | — | — | 4.751602757091522e-14 | $1569.77 | $0.00 | Main Ledger: 4.751602757091522e-14 |
+| ETH | — | — | 4.751602757091522e-14 | $1571.60 | $0.00 | Main Ledger: 4.751602757091522e-14 |
 
 ## Per-ledger totals
 
@@ -161,14 +161,14 @@
 | AGL13 | 1 | 2214.61 | — |
 | AGL8 | 1 | 163.064 | — |
 | Andrea Catalina Falcon Rios De Pabst | 3 | 223 | — |
-| CFR Anapu Farmer Payouts | 2 | 637 | — |
+| CFR Anapu Farmer Payouts | 3 | 637 | — |
 | Coopercabruca | 1 | 1706 | — |
 | Donna Rizzo | 1 | 5 | 5 |
 | Edge and Node | 4 | 31 | — |
 | Elinor Janelle | 1 | 1 | 4 |
 | Elizabeth Wong | 1 | 30 | — |
 | Elora - Eugene Oregon | 2 | 9 | — |
-| Gary Teh | 36 | 9210.259036778749 | 320 |
+| Gary Teh | 36 | 9210.259036778749 | 417 |
 | Gergana - The Way Home Shop | 1 | 5 | 5 |
 | Go Ask Alice - Niccolina Ammerman | 2 | 14 | 14 |
 | HackerDojo | 1 | 5 | 5 |
