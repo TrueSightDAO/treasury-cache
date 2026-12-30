@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T02:48:38.318Z",
+  "generated_at": "2026-12-30T03:48:38.660Z",
   "source": "treasury-cache-publisher",
   "trigger": "cron",
   "schema_version": 5,
@@ -12,10 +12,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7528.475179130374,
-      "total_value_usd": 7528.48,
+      "total_quantity": 7528.286909267378,
+      "total_value_usd": 7528.29,
       "ledgers": {
-        "Main Ledger": 2764.2038428492174,
+        "Main Ledger": 2764.0155729862217,
         "AGL6": 1369.5853362811577,
         "AGL8": 507.83,
         "AGL13": 392.06,
@@ -500,10 +500,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 64.44836674837791,
-      "total_value_usd": 64.45,
+      "total_quantity": 64.63663661137346,
+      "total_value_usd": 64.64,
       "ledgers": {
-        "Main Ledger": 64.44836674837791
+        "Main Ledger": 64.63663661137346
       }
     },
     {
@@ -1643,7 +1643,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1540.7391,
+      "unit_cost_usd": 1543.0413,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2132,8 +2132,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1540.7391,
-          "total_value_usd": 7.32098015551871e-11
+          "unit_cost_usd": 1543.0413,
+          "total_value_usd": 7.331919295386087e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -2186,17 +2186,17 @@
         },
         {
           "currency": "USD",
-          "amount": 2313.883842849217,
+          "amount": 2313.6955729862216,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 2313.883842849217
+          "total_value_usd": 2313.6955729862216
         },
         {
           "currency": "USD - provisions for voting rights cash out",
-          "amount": 64.44836674837791,
+          "amount": 64.63663661137346,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 64.44836674837791
+          "total_value_usd": 64.63663661137346
         },
         {
           "currency": "USDT",
