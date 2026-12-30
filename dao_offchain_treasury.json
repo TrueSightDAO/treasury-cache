@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:48:36.808Z",
+  "generated_at": "2026-12-30T16:48:41.522Z",
   "source": "treasury-cache-publisher",
   "trigger": "cron",
   "schema_version": 5,
@@ -12,10 +12,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7530.286909267378,
-      "total_value_usd": 7530.29,
+      "total_quantity": 7627.286909267378,
+      "total_value_usd": 7627.29,
       "ledgers": {
-        "Main Ledger": 2764.0155729862217,
+        "Main Ledger": 2861.0155729862217,
         "AGL6": 1369.5853362811577,
         "AGL8": 507.83,
         "AGL13": 392.06,
@@ -99,20 +99,6 @@
       }
     },
     {
-      "currency": "Cacao Tree Planted - Unassigned",
-      "unit_weight_g": null,
-      "unit_cost_usd": null,
-      "inventory_type": null,
-      "unit_format": null,
-      "gtin": null,
-      "hs_code": null,
-      "total_quantity": 509,
-      "total_value_usd": null,
-      "ledgers": {
-        "Main Ledger": 509
-      }
-    },
-    {
       "currency": "Cacao Tree To Be Planted",
       "unit_weight_g": null,
       "unit_cost_usd": -1.5,
@@ -154,6 +140,20 @@
       "ledgers": {
         "Main Ledger": 426,
         "AGL10": 1
+      }
+    },
+    {
+      "currency": "Cacao Tree Planted - Unassigned",
+      "unit_weight_g": null,
+      "unit_cost_usd": null,
+      "inventory_type": null,
+      "unit_format": null,
+      "gtin": null,
+      "hs_code": null,
+      "total_quantity": 412,
+      "total_value_usd": null,
+      "ledgers": {
+        "Main Ledger": 412
       }
     },
     {
@@ -1643,7 +1643,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1569.7748000000001,
+      "unit_cost_usd": 1571.5963000000002,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -1743,8 +1743,15 @@
         },
         {
           "currency": "Cacao Tree Planted - Unassigned",
-          "amount": 505,
+          "amount": 408,
           "ledger": "Main Ledger"
+        },
+        {
+          "currency": "USD",
+          "amount": 97,
+          "ledger": "Main Ledger",
+          "unit_cost_usd": 1,
+          "total_value_usd": 97
         }
       ],
       "qr_codes": []
@@ -2132,8 +2139,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1569.7748000000001,
-          "total_value_usd": 7.458946267692793e-11
+          "unit_cost_usd": 1571.5963000000002,
+          "total_value_usd": 7.467601312114836e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -3475,6 +3482,576 @@
           "ledger_shortcut": "https://agroverse.shop/agl8"
         },
         {
+          "qr_code": "pk-UnHl7lBpTBlH",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-HOaNA1wKDoi1",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-T6PjmT6kxN09",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-RB6k9swUviwG",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-mCtkfhPhU8BK",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-DDRZ4LAfjYqp",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-reZoV5ltBwFD",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-BxUykgKZeX40",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-DaIKW8Lub7a5",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-w7X8Ji8bqMfp",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-5h_LyW0Ggge8",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-ZYIdgV-VYhvk",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-gXS5pgwAvNR6",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-BQhn_e2q64J3",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-RWGD_259CGY3",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-hiomF5XNIxlG",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-FVv9dt_vdgqm",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-Dm8FsWr6hWr3",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-fDfmXT1aG3vy",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-xXNke871qn-e",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-AYaWLpc6YFZs",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-uAjDCC7wR-0x",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-kRNjwo8Iqpwa",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-uIogqc4C5cZ-",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-PF1DMYbrF9wX",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-GS2vciUwr369",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk--12ayKFx5scz",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-3fxUqHUdArrv",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-eIdKUyv9Hc2-",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-H9jFJzB_k_kE",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-EHRbW6WoT3WO",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-bHJ1HvwtvRMV",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-pA1d3qERQzQy",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-Qq03eHDv8wNT",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-vLw6hq-IzA4X",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-bTTDYBwhgeS-",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-s5kljI4-RINW",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-OPw545EITkMb",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-66nqyTMN7iDs",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-cGghctFju8Dy",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-cIv-8QznFr52",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-EjyaX3GfUrrf",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-fXRdLuw4t23q",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-pcmsWLbwPrjr",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-GrhfN2pcc-_X",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-FIwuW2G_hRuU",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk--G2rt6cEWgXv",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-PsksmQYFVTdy",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-ou0EahRkkxMb",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-EZV5ZpkKtz7z",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-_znLAWWC89Ig",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-uOg88D1IsaH_",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-pQToDupE2ZaD",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-lZ4NBNEgGAfK",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-M2UwHKEfzGiL",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-X5gQISdlXvzl",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-QpIFS4HoUpD8",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-yJH88lmJASwT",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-IFHCC5IEmMgM",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-ljT4L86TIpOJ",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-aIOzQIN8eN8M",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-JiIAqpCMTsna",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-TiqZUXI2lObz",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-srdigstk7W5e",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-VylG2Yq-dar4",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-MLyFddTpWh1e",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-Ubh4H4ckYnF7",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-qytdpRBbOVjm",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-WTYlsr1XaTSt",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-LWmlCjQm3_4w",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-UP3UCSkQQf2U",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-LD1OeNzwCgVT",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-3ljjhKC3AEk_",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-_TNoRprgbCwR",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-SAbs8DKErxhj",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-kW9Dr8DAEJ5O",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-FgGGKCdJFijx",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-NTqCXKtd7yXC",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-Fd3q3S0Bq-6F",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-u0UDJKke8-Vy",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-ztJmAFd7WFgS",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-CaEJ4UNqpknL",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-J2aZSMGLlj1b",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-HaKpMdzM9ycZ",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-EpWV_YV1qJUX",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-VDKakvgCtd04",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-uv1UhjawJzo9",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-NEJv843YObrg",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-z6g9SWhL_ati",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-2QBKOeqIfVSG",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-DXDofYc0ESp7",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-FaSZxIBdebqe",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-h5qizrAWl76c",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-P3nkiL4k81h3",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-Lzs3a8k_5iMI",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
           "qr_code": "UAT_TEST_003",
           "status": "SAMPLE",
           "currency": "Ceremonial Cacao",
@@ -4133,6 +4710,18 @@
           "status": "ASSIGNED_TO_TREE",
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
           "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "pk-OEBpEYzFb7my",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
+        },
+        {
+          "qr_code": "pk-YiOGUB9t7zql",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+          "ledger_shortcut": "https://truesight.me/sunmint/bec"
         }
       ]
     },
@@ -11680,9 +12269,9 @@
   "totals": {
     "item_types": 117,
     "total_units": 20805.103267761744,
-    "total_value_usd": 37605.06,
+    "total_value_usd": 37702.06,
     "ledgers_processed": 16,
     "managers_count": 48,
-    "qr_codes_assigned": 1359
+    "qr_codes_assigned": 1456
   }
 }
