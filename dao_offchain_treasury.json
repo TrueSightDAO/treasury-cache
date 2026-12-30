@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T05:48:49.695Z",
+  "generated_at": "2026-12-30T06:48:33.701Z",
   "source": "treasury-cache-publisher",
   "trigger": "cron",
   "schema_version": 5,
@@ -12,8 +12,8 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7528.286909267378,
-      "total_value_usd": 7528.29,
+      "total_quantity": 7530.286909267378,
+      "total_value_usd": 7530.29,
       "ledgers": {
         "Main Ledger": 2764.0155729862217,
         "AGL6": 1369.5853362811577,
@@ -23,7 +23,7 @@
         "AGL14": 764.5,
         "SEF1": 16,
         "AGL15": 1198.2759999999994,
-        "BEC": 93.12,
+        "BEC": 95.12,
         "AGL16": 75.06999999999994
       }
     },
@@ -1643,7 +1643,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1572.059,
+      "unit_cost_usd": 1570.2816,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2035,10 +2035,10 @@
         },
         {
           "currency": "[BEC] USD",
-          "amount": 93.12,
+          "amount": 95.12,
           "ledger": "BEC",
           "unit_cost_usd": 1,
-          "total_value_usd": 93.12
+          "total_value_usd": 95.12
         },
         {
           "currency": "1 Gallon Zip Loc Bags",
@@ -2132,8 +2132,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1572.059,
-          "total_value_usd": 7.469799878710541e-11
+          "unit_cost_usd": 1570.2816,
+          "total_value_usd": 7.461354379970087e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -11679,8 +11679,8 @@
   ],
   "totals": {
     "item_types": 117,
-    "total_units": 20803.103267761744,
-    "total_value_usd": 37603.06,
+    "total_units": 20805.103267761744,
+    "total_value_usd": 37605.06,
     "ledgers_processed": 16,
     "managers_count": 48,
     "qr_codes_assigned": 1359
