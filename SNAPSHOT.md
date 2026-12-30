@@ -5,7 +5,7 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-30T02:48:38.318Z` |
+| Generated at | `2026-12-30T03:48:38.660Z` |
 | Trigger | `cron` |
 | Schema version | `5` |
 | Item types | 117 |
@@ -19,7 +19,7 @@
 
 | Currency | Inventory type | Unit format | Units | Unit cost USD | Total value USD | Ledgers |
 |---|---|---|---:|---:|---:|---|
-| USD | — | — | 7528.475179130374 | $1.00 | $7528.48 | AGL10: 347.83, AGL13: 392.06, AGL14: 764.5, AGL15: 1198.2759999999994, AGL16: 75.06999999999994, AGL6: 1369.5853362811577, AGL8: 507.83, BEC: 93.12, Main Ledger: 2764.2038428492174, SEF1: 16 |
+| USD | — | — | 7528.286909267378 | $1.00 | $7528.29 | AGL10: 347.83, AGL13: 392.06, AGL14: 764.5, AGL15: 1198.2759999999994, AGL16: 75.06999999999994, AGL6: 1369.5853362811577, AGL8: 507.83, BEC: 93.12, Main Ledger: 2764.0155729862217, SEF1: 16 |
 | Cacao Nibs Kraft Pouch - V2 | Packaging Material | Bulk | 2364 | $0.70 | $1662.65 | Main Ledger: 2364 |
 | AGL13 equity holdings | — | — | 2227.2402592375 | $1.00 | $2227.24 | AGL15: 2214.61, Main Ledger: 12.630259237499999 |
 | RMB (CNY, ¥) | — | — | 1000 | $0.15 | $150.00 | Main Ledger: 1000 |
@@ -53,7 +53,7 @@
 | Plastic Bag 12cm X 25cm - 500 grams capacity | — | — | 92 | $0.06 | $5.33 | Main Ledger: 92 |
 | Cacao Nibs (KG) - Ilheus, Brazil 2024 + 047-3175-3223 - San Francisco | Cacao Nib | Bulk | 74 | $42.08 | $3114.13 | Main Ledger: 74 |
 | USDT | — | — | 66.9280758999999 | $1.00 | $66.93 | Main Ledger: 66.9280758999999 |
-| USD - provisions for voting rights cash out | — | — | 64.44836674837791 | $1.00 | $64.45 | Main Ledger: 64.44836674837791 |
+| USD - provisions for voting rights cash out | — | — | 64.63663661137346 | $1.00 | $64.64 | Main Ledger: 64.63663661137346 |
 | Cacao Mass Bar (loose grams) - AGL2 | Cacao Mass | Bulk | 50 | $0.03 | $1.55 | Main Ledger: 50 |
 | Chocolate Mold from Rusty | — | — | 50 | $10.00 | $500.00 | Main Ledger: 50 |
 | Agroverse 81% Cacao Chocolate Bar 50g \| Vivi Cacao Nibs \| Kirsten 20261229 \| San Francisco - AGL13 | — | — | 42 | $1.51 | $63.36 | AGL13: 42 |
@@ -135,7 +135,7 @@
 | Winnowing and Cracking Machine from Rusty | — | — | 1 | $400.00 | $400.00 | Main Ledger: 1 |
 | Cacao Almonds KG - Organic | — | — | 0.6535149999999996 | $100.89 | $65.93 | Main Ledger: 0.6535149999999996 |
 | Caramelized Cacao Beans (KG) + CP340993299BR San Francisco AGL10 | — | — | 0.17 | $36.75 | $6.25 | AGL10: 0.17 |
-| ETH | — | — | 4.751602757091522e-14 | $1540.74 | $0.00 | Main Ledger: 4.751602757091522e-14 |
+| ETH | — | — | 4.751602757091522e-14 | $1543.04 | $0.00 | Main Ledger: 4.751602757091522e-14 |
 
 ## Per-ledger totals
 
