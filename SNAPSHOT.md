@@ -5,15 +5,15 @@
 
 | | |
 |---|---|
-| Generated at | `2026-12-30T17:48:38.911Z` |
+| Generated at | `2026-12-30T18:48:41.216Z` |
 | Trigger | `cron` |
 | Schema version | `5` |
 | Item types | 117 |
-| Total units | 20805.103267761744 |
-| Total value USD | $37702.06 |
+| Total units | 20804.103267761744 |
+| Total value USD | $37703.56 |
 | Ledgers processed | 16 |
 | Managers | 48 |
-| QR codes assigned | 1456 |
+| QR codes assigned | 1457 |
 
 ## Items (117, sorted by total quantity)
 
@@ -25,7 +25,7 @@
 | RMB (CNY, ¥) | — | — | 1000 | $0.15 | $150.00 | Main Ledger: 1000 |
 | Cacao Nibs Kraft Pouch | — | — | 866 | $0.34 | $294.44 | Main Ledger: 866 |
 | Cacao Nibs Kraft Pouch - 20250219006 | Packaging Material | Bulk | 530 | $0.68 | $357.99 | Main Ledger: 530 |
-| Cacao Tree To Be Planted | — | — | 468 | $-1.50 | $-702.00 | Main Ledger: 468 |
+| Cacao Tree To Be Planted | — | — | 467 | $-1.50 | $-700.50 | Main Ledger: 467 |
 | Brazilian Reis | — | — | 456.8999999999983 | $0.23 | $106.14 | AGL8: 236.89999999999827, Main Ledger: 220 |
 | Caramelized Cacao Kraft Pouch - Alibaba:269035810001023771 | Packaging Material | Bulk | 427 | $0.74 | $313.97 | AGL10: 1, Main Ledger: 426 |
 | Cacao Tree Planted - Unassigned | — | — | 412 | — | — | Main Ledger: 412 |
@@ -135,7 +135,7 @@
 | Winnowing and Cracking Machine from Rusty | — | — | 1 | $400.00 | $400.00 | Main Ledger: 1 |
 | Cacao Almonds KG - Organic | — | — | 0.6535149999999996 | $100.89 | $65.93 | Main Ledger: 0.6535149999999996 |
 | Caramelized Cacao Beans (KG) + CP340993299BR San Francisco AGL10 | — | — | 0.17 | $36.75 | $6.25 | AGL10: 0.17 |
-| ETH | — | — | 4.751602757091522e-14 | $1563.07 | $0.00 | Main Ledger: 4.751602757091522e-14 |
+| ETH | — | — | 4.751602757091522e-14 | $1562.80 | $0.00 | Main Ledger: 4.751602757091522e-14 |
 
 ## Per-ledger totals
 
@@ -149,7 +149,7 @@
 | AGL6 | 3 | 1385.5853362811577 |
 | AGL8 | 7 | 1178.7453227979981 |
 | BEC | 1 | 95.12 |
-| Main Ledger | 99 | 12351.572608682596 |
+| Main Ledger | 99 | 12350.572608682596 |
 | PP1 | 1 | 10 |
 | SEF1 | 2 | 313 |
 
@@ -180,7 +180,7 @@
 | Kirsten Ritschel | 30 | 1570.265108185 | 132 |
 | Linda Ford | 1 | 6 | 6 |
 | Lumin Earth Apothecary - Summer and Sierra | 2 | 72.91 | 2 |
-| Matheus Reis | 22 | 1271.585122798 | 236 |
+| Matheus Reis | 22 | 1271.585122798 | 237 |
 | Melinda Larios | 1 | 10 | 10 |
 | Micheal Johnson | 2 | 85 | — |
 | Miss Tomato - Asad | 1 | 10 | — |
@@ -198,7 +198,7 @@
 | Shannon Barlow - Ponderosa | 2 | 6 | — |
 | Shuar Design Boutique | 3 | 37 | 29 |
 | Sophia Truesight | 1 | 145 | 109 |
-| SunMint Tree Planting Contract - agl4 | 2 | 471 | — |
+| SunMint Tree Planting Contract - agl4 | 2 | 470 | — |
 | Tess Walkowski | 2 | 13 | 9 |
 | The Enchanted Forest Boutique - Chris and Monique | 3 | 116 | 10 |
 | The Whole Body Repair Clinic - Andrea / Leesa | 2 | 6 | 5 |
