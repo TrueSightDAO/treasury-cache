@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T17:48:38.911Z",
+  "generated_at": "2026-12-30T18:48:41.216Z",
   "source": "treasury-cache-publisher",
   "trigger": "cron",
   "schema_version": 5,
@@ -106,10 +106,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 468,
-      "total_value_usd": -702,
+      "total_quantity": 467,
+      "total_value_usd": -700.5,
       "ledgers": {
-        "Main Ledger": 468
+        "Main Ledger": 467
       }
     },
     {
@@ -1643,7 +1643,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1563.0701000000001,
+      "unit_cost_usd": 1562.8019000000002,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2139,8 +2139,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1563.0701000000001,
-          "total_value_usd": 7.427088196687321e-11
+          "unit_cost_usd": 1562.8019000000002,
+          "total_value_usd": 7.42581381682787e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -6598,6 +6598,12 @@
         {
           "qr_code": "2024OSCAR_20250826_NIBS_21",
           "status": "MINTED",
+          "currency": "8 Ounce Package Kraft Pouch - Ilheus, Brazil 2024",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "2024OSCAR_20250826_NIBS_22",
+          "status": "ASSIGNED_TO_TREE",
           "currency": "8 Ounce Package Kraft Pouch - Ilheus, Brazil 2024",
           "ledger_shortcut": "https://agroverse.shop/agl4"
         },
@@ -11781,10 +11787,10 @@
         },
         {
           "currency": "Cacao Tree To Be Planted",
-          "amount": 468,
+          "amount": 467,
           "ledger": "Main Ledger",
           "unit_cost_usd": -1.5,
-          "total_value_usd": -702
+          "total_value_usd": -700.5
         }
       ],
       "qr_codes": []
@@ -12268,10 +12274,10 @@
   ],
   "totals": {
     "item_types": 117,
-    "total_units": 20805.103267761744,
-    "total_value_usd": 37702.06,
+    "total_units": 20804.103267761744,
+    "total_value_usd": 37703.56,
     "ledgers_processed": 16,
     "managers_count": 48,
-    "qr_codes_assigned": 1456
+    "qr_codes_assigned": 1457
   }
 }
