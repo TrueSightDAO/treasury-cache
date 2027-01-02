@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T14:02:51Z",
+  "generated_at": "2027-01-02T12:43:31Z",
   "source": "update_buy_back_reserve_cache.py",
   "reserve": {
     "total_usd": 64.81,
