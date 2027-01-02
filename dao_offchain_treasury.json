@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:48:39.465Z",
+  "generated_at": "2027-01-02T00:48:40.411Z",
   "source": "treasury-cache-publisher",
   "trigger": "cron",
   "schema_version": 5,
@@ -12,10 +12,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 7652.110340202861,
-      "total_value_usd": 7652.11,
+      "total_quantity": 7662.110340202861,
+      "total_value_usd": 7662.11,
       "ledgers": {
-        "Main Ledger": 2885.8390039217047,
+        "Main Ledger": 2895.8390039217047,
         "AGL6": 1369.5853362811577,
         "AGL8": 507.83,
         "AGL13": 392.06,
@@ -106,10 +106,10 @@
       "unit_format": null,
       "gtin": null,
       "hs_code": null,
-      "total_quantity": 467,
-      "total_value_usd": -700.5,
+      "total_quantity": 465,
+      "total_value_usd": -697.5,
       "ledgers": {
-        "Main Ledger": 467
+        "Main Ledger": 465
       }
     },
     {
@@ -1643,7 +1643,7 @@
     {
       "currency": "ETH",
       "unit_weight_g": null,
-      "unit_cost_usd": 1546.6666,
+      "unit_cost_usd": 1527.8872000000001,
       "inventory_type": null,
       "unit_format": null,
       "gtin": null,
@@ -2139,8 +2139,8 @@
           "currency": "ETH",
           "amount": 4.751602757091522e-14,
           "ledger": "Main Ledger",
-          "unit_cost_usd": 1546.6666,
-          "total_value_usd": 7.34914528086137e-11
+          "unit_cost_usd": 1527.8872000000001,
+          "total_value_usd": 7.259913032044847e-11
         },
         {
           "currency": "Heat Sealer for Kraft Pouch",
@@ -4544,7 +4544,19 @@
           "ledger_shortcut": "https://agroverse.shop/agl13"
         },
         {
+          "qr_code": "2025_20261025_32",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
           "qr_code": "2025_20261025_34",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
+          "ledger_shortcut": "https://agroverse.shop/agl13"
+        },
+        {
+          "qr_code": "2025_20261025_36",
           "status": "ASSIGNED_TO_TREE",
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
           "ledger_shortcut": "https://agroverse.shop/agl13"
@@ -4622,6 +4634,12 @@
           "ledger_shortcut": "https://agroverse.shop/agl4"
         },
         {
+          "qr_code": "2024_20261027_16",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
           "qr_code": "2024_20261027_17",
           "status": "ASSIGNED_TO_TREE",
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
@@ -4665,6 +4683,12 @@
         },
         {
           "qr_code": "2024_20261027_24",
+          "status": "ASSIGNED_TO_TREE",
+          "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
+          "ledger_shortcut": "https://agroverse.shop/agl4"
+        },
+        {
+          "qr_code": "2024_20261027_25",
           "status": "ASSIGNED_TO_TREE",
           "currency": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
           "ledger_shortcut": "https://agroverse.shop/agl4"
@@ -11111,10 +11135,10 @@
       "items": [
         {
           "currency": "USD",
-          "amount": 145,
+          "amount": 155,
           "ledger": "Main Ledger",
           "unit_cost_usd": 1,
-          "total_value_usd": 145
+          "total_value_usd": 155
         }
       ],
       "qr_codes": [
@@ -11787,10 +11811,10 @@
         },
         {
           "currency": "Cacao Tree To Be Planted",
-          "amount": 467,
+          "amount": 465,
           "ledger": "Main Ledger",
           "unit_cost_usd": -1.5,
-          "total_value_usd": -700.5
+          "total_value_usd": -697.5
         }
       ],
       "qr_codes": []
@@ -12274,10 +12298,10 @@
   ],
   "totals": {
     "item_types": 117,
-    "total_units": 20829.103267761744,
-    "total_value_usd": 37728.55,
+    "total_units": 20837.103267761744,
+    "total_value_usd": 37741.55,
     "ledgers_processed": 16,
     "managers_count": 48,
-    "qr_codes_assigned": 1457
+    "qr_codes_assigned": 1461
   }
 }
